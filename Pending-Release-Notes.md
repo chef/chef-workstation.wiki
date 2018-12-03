@@ -1,8 +1,2 @@
-## New Features
--
-## Improvements
--
 ## Bug Fixes
--
-## Backward Incompatibilities
--
+- Fixed internal CI scripts that automatically post release notes to discord
