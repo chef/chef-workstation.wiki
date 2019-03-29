@@ -1,10 +1,14 @@
-# ChefDK 3.8 Release Notes
+# Chef Workstation 0.2.53 Release Notes
 
 ## Updated Components and Tools
 
+### ChefDK 3.8.14
+
+Chef Workstation now ships with ChefDK 3.8.14. Those changes included in these release notes. 
+
 ### InSpec 3.6.6
 
-ChefDK now ships with Inspec 3.6.6. See <https://github.com/inspec/inspec/releases/tag/v3.6.6> for more information on what's new.
+Chef Workstation now ships with Inspec 3.6.6. See <https://github.com/inspec/inspec/releases/tag/v3.6.6> for more information on what's new.
 
 ### Fauxhai 6.11.0
 
@@ -18,6 +22,7 @@ ChefDK now ships with Inspec 3.6.6. See <https://github.com/inspec/inspec/releas
 
 * `kitchen-digitalocean`: 0.10.1 -> 0.10.2
 * `mixlib-install`: 3.11.5 -> 3.11.11
+* `delivery-cli`: 0.5.0 -> 0.5.2
 
 ## Security Updates
 
