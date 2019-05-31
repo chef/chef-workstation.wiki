@@ -23,6 +23,14 @@ Rubygems has been updated from 2.7.8 to 2.7.9 to resolves the following CVEs:
 - CVE-2019-8324: Installing a malicious gem may lead to arbitrary code execution
 - CVE-2019-8325: Escape sequence injection vulnerability in errors
 
+### curl 7.65.0
+
+- CVE-2019-5435: Integer overflows in curl_url_set
+- CVE-2019-5436: tftp: use the current blksize for recvfrom()
+- CVE-2018-16890: NTLM type-2 out-of-bounds buffer read
+- CVE-2019-3822: NTLMv2 type-3 header stack buffer overflow
+- CVE-2019-3823: SMTP end-of-response out-of-bounds read
+
 ## Updated Components and Tools
 
 ### Chef 14.12.3
@@ -88,6 +96,8 @@ Push Jobs Client has been updated to 2.5.6, which includes significant optimizat
 
 ### Other updates
 
+* `openssl`: 1.0.2r -> 1.0.2s (bugfix only release)
+* `cacerts`: 2019-01-23 -> 2019-05-15
 * `kitchen-vagrant`: 1.5.1 -> 1.5.2
 * `mixlib-install`: 3.11.12 -> 3.11.18
 * `ohai`: 14.8.11 -> 14.8.12
