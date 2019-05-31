@@ -39,9 +39,15 @@ ChefDK now ships with InSpec 3.9.0. See [InSpec 3.9.0 release details](https://g
 
 Ruby has been updated from 2.5.3 to 2.5.5, which includes a large number of bug fixes.
 
-### Test Kitchen
+###Test Kitchen 1.25
 
-Test Kitchen has been updated to 1.25 which adds support for managing Chef Infra Client 15 on nodes. See [Accepting the Chef EULA](https://docs.chef.io/chef_license_accept.html#test-kitchen) for the various ways to accept the license.
+Test Kitchen has been updated to 1.25 with backports of many non-breaking Test Kitchen 2.0 features:
+
+* Support for accepting the Chef 15 license in Test Kitchen runs. See Accepting the Chef License for usage details.
+* A new --fail-fast command line flag for use with the concurency flag. With this flag set, Test Kitchen will immediatly fail when any converge fails instead of continuing to test additional instances.
+* The policyfile_path config option now accepts relative paths.
+* A new berksfile_path config option allows specifying Berkshelf files in non-standard locations.
+* Retries are now honored when using SSH proxies
 
 ### kitchen-hyperv
 
@@ -57,7 +63,11 @@ kitchen-ec2 has been updated to 2.5.0 with support for Amazon Linux 2.0 image se
 
 ### kitchen-dokken
 
-kitchen-dokken has been updated to 2.7.0 which adds support for a `pull_chef_image` boolean option that automatically updates the chef image that is installed. It defaults to `true` so that testing on latest and current always actually mean latest and current. It also adds the ability to disable user namespace mode when running privileged containers with a new `userns_host` config option. See the [README](https://github.com/someara/kitchen-dokken/blob/master/README.md) for more details.
+kitchen-dokken has been updated to 2.7.0:
+
+* The Chef Docker image is now pulled by default so that locally cached latest or curent container versions will be compared to those available on DockerHub. See the readme for instructions on reverting to the previous behavior.
+* User namespace mode can be disabled when running privileged containers with a new userns_host config option. See the readme for details.
+* You can now disable pulling the platform Docker images for local platform image testing or air gapped testing. See the readme for details.
 
 ### knife-vsphere
 
