@@ -1,6 +1,6 @@
 ## RHEL 8 Support Added
 
-ChefDK 4.3 now includes native packages for RHEL 8 with all builds now validated on RHEL 8 hosts.
+Chef Workstation now includes native packages for RHEL 8 with all builds now validated on RHEL 8 hosts.
 
 ## SLES 11 EOL
 
