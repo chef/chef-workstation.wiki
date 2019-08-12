@@ -1,13 +1,3 @@
-## RHEL 8 Support Added
-
-Chef Workstation now includes native packages for RHEL 8 with all builds now validated on RHEL 8 hosts.
-
-## SLES 11 EOL
-
-Packages will no longer be built for SUSE Linux Enterprise Server (SLES) 11 as SLES 11 exited the 'General Support' phase on March 31, 2019. See [Chef's Platform End-of-Life Policy](https://docs.chef.io/platforms.html#platform-end-of-life-policy) for more information on when Chef ends support for an OS release.
-
-## Updated Components
-
 ### Chef Infra Client
 
 Chef Infra Client has been updated from 15.1 to 15.2 with new and improved resources and support for RHEL 8. See the [Chef Infra Client 15.2 Release Notes](https://docs.chef.io/release_notes.html#chef-infra-client-15-2) for a complete list of new and improved functionality.
@@ -22,7 +12,7 @@ Chef InSpec has been updated from 4.7.3 to 4.10.4 with the following changes:
 - Added `sys_info.manufacturer` and `sys_info.model` resources
 - Added `ip6tables` resource
 
-### cookstyle
+### Cookstyle
 
 Cookstyle has been updated from 5.0 to 5.1.19 with twenty-four new Chef specific cops to detect, and in many cases, to auto-correct errors in your cookbook code. With the release of Cookstyle 5.1, we have started the process of replacing Foodcritic with Cookstyle. Cookstyle offers a modern configuration system, auto-correction, and a faster and more reliable engine thanks to RuboCop. We will continue to port useful rules from Foodcritic to Cookstyle, as well as add rules that were not possible in the legacy Foodcritic engine. See the [Cookstyle 5.1 Release Notes](https://github.com/chef/cookstyle/blob/master/RELEASE_NOTES.md#cookstyle-51) for a complete list of new rules.
 
