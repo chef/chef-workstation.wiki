@@ -14,9 +14,9 @@ We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin
 
 ## Software Updates
 
-### `chef -v`
+### `chef CLI`
 
-`chef -v` has been updated and should run much faster. Yay!
+`chef -v` commmand has been updated to run much faster. Yay!
 
 ### Chef Infra Client
 
