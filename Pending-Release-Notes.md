@@ -45,7 +45,7 @@ Chef Workstation App has been updated with the following changes:
 
 ### Cookstyle
 
-Cookstyle has been updated from 5.1.19 to 5.5.7. This includes 15 new Chef cops and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for, and makes disabling groups of cops simpler. See the [Cookstyle 5.5 Release Notes)(https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information.
+Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for, and makes disabling groups of cops simpler. See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of Cops and the [Cookstyle 5.5 Release Notes)(https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information on using the new departments.
 
 ### `kitchen-inspec`
 
