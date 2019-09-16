@@ -27,3 +27,11 @@ Cookstyle has been updated from 5.1.19 to 5.5.7. This includes 15 new Chef cops 
 Chef InSpec has been updated from 4.10.4 to 4.16.0 with a new way to provide inputs, configuration for Postfix mail transfer agents, configuration for plugins and more. See the [Chef InSpec 4.16.0 Release Notes](https://discourse.chef.io/t/chef-inspec-4-16-0-released/15818)
 
 ### Chef Workstation App
+
+Chef Workstation App has been updated with the following changes:
+
+* Updated all dialog windows to match the Chef design.
+* Removed the menu (file, edit, etc.) from Windows to match the style guide.
+* Fixed the About Chef Workstation Page links (Package Details, License Agreement, and Release Notes).
+* Fixed the update interval so it automatically notifies about new releases.
+* Fixed the Switch to channel button.
