@@ -1,17 +1,3 @@
-## Security Updates
-
-### Git
-
-Git has been updated from 2.14.1 to 2.23.0. This brings the latest git workflows to our users who do not have it installed another way, as well as fixing:
-
-* [CVE-2017-14867](https://www.cvedetails.com/cve/CVE-2017-14867/)
-
-### Git for Windows
-
-Git for Windows has been updated from 2.20.0 to 2.23.0. This includes the fix for:
-
-* [CVE-2019-1211](https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1211)
-
 ## New Software
 
 ### `kitchen-vcenter`
@@ -24,7 +10,7 @@ We now include the [`knife-azure`](https://github.com/chef/knife-azure) plugin f
 
 ### `knife-vcenter`
 
-We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for VMware REST API. This plugin gives knife the ability to create, bootstrap, and manage VMware vms.
+We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for VMware REST API. This plugin gives knife the ability to create, bootstrap, and manage VMware vms. 
 
 ## Software Updates
 
@@ -34,11 +20,18 @@ We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin
 
 ### Chef Infra Client
 
-Chef Infra Client has been updated from 15.2 to 15.3 with updated resources, a new way to write streamlined custom resources, and updated platform support! See the [Chef Infra Client 15.3 Release Notes](https://docs.chef.io/release_notes.html#chef-infra-client-15-3) for a complete list of new and improved functionality.
+Chef Infra Client has been updated from 15.2 to 15.3 with updated resources, a new way to write streamlined custom resources, and updated platform support! See the [Chef Infra Client 15.3 Release Notes](https://discourse.chef.io/t/chef-infra-client-15-3-14-released/15909) for a complete list of new and improved functionality.
 
 ### Chef InSpec
 
-Chef InSpec has been updated from 4.10.4 to 4.16.0 with a new way to provide inputs, configuration for Postfix mail transfer agents, configuration for plugins and more. See the [Chef InSpec 4.16.0 Release Notes](https://discourse.chef.io/t/chef-inspec-4-16-0-released/15818)
+Chef InSpec has been updated from 4.10.4 to 4.16.0 with the following changes:
+
+* A new `postfix_conf` has been added for inspecting Postfix configuration files.
+* A new `plugins` section has been added to the InSpec configuration file which can be used to pass secrets or other configurations into Chef InSpec plugins.
+* The `service` resource now includes a new `startname` property for determining which user is starting the Windows services.
+* The `groups` resource now properly gathers membership information on macOS hosts.
+
+See the [Chef InSpec 4.16.0 Release Notes](https://discourse.chef.io/t/chef-inspec-4-16-0-released/15818) for more information.
 
 ### Chef Workstation App
 
@@ -54,6 +47,19 @@ Chef Workstation App has been updated with the following changes:
 
 Cookstyle has been updated from 5.1.19 to 5.5.7. This includes 15 new Chef cops and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for, and makes disabling groups of cops simpler. See the [Cookstyle 5.5 Release Notes)(https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information.
 
+### `kitchen-inspec`
+
+`kitchen-inspec` has been updated from 1.1.0 to 1.2.0. This renames the `attrs`key to `input_files` and `attributes` key to `inputs` to match InSpec 4. The old names are still supported but issue a warning.
+
+### `knife-ec2`
+
+`knife-ec2` has been updated from 1.0.12 to 1.0.16. This resolves the following issues:
+
+* Fix argument error for --platform option [#609](https://github.com/chef/knife-ec2/pull/609) ([dheerajd-msys](https://github.com/dheerajd-msys))
+* Fix for Generate temporary keypair when none is supplied [#608](https://github.com/chef/knife-ec2/pull/608) ([kapilchouhan99](https://github.com/kapilchouhan99))
+* Color code fixes in json format output of knife ec2 server list [#606](https://github.com/chef/knife-ec2/pull/606) ([dheerajd-msys](https://github.com/dheerajd-msys))
+* Allow instances to be provisioned with source/dest checks disabled [#605](https://github.com/chef/knife-ec2/pull/605) ([kapilchouhan99](https://github.com/kapilchouhan99))
+
 ### Test Kitchen
 
 Test Kitchen has been updated from 2.2.5 to 2.3.2 with the following changes:
@@ -61,6 +67,35 @@ Test Kitchen has been updated from 2.2.5 to 2.3.2 with the following changes:
 * Add `keepalive_maxcount` setting for better control of ssh connection timeouts.
 * Add `lifecycle_hooks` information to `kitchen diagnose` output.
 
-### Train
+## Security Updates
 
-Train has been updated from 2.1.19 to 3.0.3. In addition to bug fixes this removed WinRM functionality out of the core code and moved it to a `train-winrm` gem. This gem is already included in Chef Workstation so existing WinRM functionality should continue to work.
+### Git
+
+Git has been updated from 2.14.1 to 2.23.0. This brings the latest git workflows to our users who do not have it installed another way, as well as fixing:
+
+* [CVE-2017-14867](https://www.cvedetails.com/cve/CVE-2017-14867/)
+
+### Git for Windows
+
+Git for Windows has been updated from 2.20.0 to 2.23.0. This includes the fix for:
+
+* [CVE-2019-1211](https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1211)
+
+### Nokogiri
+
+Nokogiri has been updated from 1.10.2 to 1.10.4 in order to resolve [CVE-2019-5477](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-5477)
+
+### OpenSSL
+
+OpenSSL has been updated from 1.0.2s to 1.0.2t in order to resolve [CVE-2019-1563](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-1563) and [CVE-2019-1547](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-1547).
+
+### Ruby
+
+Ruby has been updated from 2.6.3 to 2.6.4 in order to resolve [CVE-2012-6708](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-6708) and [CVE-2015-9251](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-9251).
+
+## Platform Support Updates
+
+### macOS 10.15 Support
+
+Chef Workstation is now validated against macOS 10.15 (Catalina). Additionally, Chef Workstation will no longer be validated against macOS 10.12.
+
