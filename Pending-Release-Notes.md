@@ -71,10 +71,10 @@ Test Kitchen has been updated from 2.2.5 to 2.3.2 with the following changes:
 
 ### Git
 
-Git has been updated from 2.20.0 to 2.23.0 on Windows and from 2.14.1 to 2.23.0 on non-Windows systemms. This brings the latest git workflows to our users who do not have it installed another way, as well as fixing:
+Git has been updated from 2.20.0 to 2.23.0 on Windows and from 2.14.1 to 2.23.0 on non-Windows systems. This brings the latest git workflows to our users who do not have it installed another way and fixes two CVEs:
 
-* [CVE-2017-14867](https://www.cvedetails.com/cve/CVE-2017-14867/)
-* [CVE-2019-1211](https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1211)
+* non-Windows systems: [CVE-2017-14867](https://www.cvedetails.com/cve/CVE-2017-14867/)
+* Windows systems: [CVE-2019-1211](https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1211)
 
 ### Nokogiri
 
