@@ -14,7 +14,7 @@ We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin
 
 ## Software Updates
 
-### `chef CLI`
+### `chef` CLI
 
 The `chef -v` command has been updated to run much faster. Yay!
 
@@ -46,6 +46,10 @@ Chef Workstation App has been updated with the following changes:
 ### Cookstyle
 
 Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for and makes disabling groups of cops simpler. See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of cops and the [Cookstyle 5.5 Release Notes)(https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information on using the new departments.
+
+### `kitchen-ec2`
+
+`kitchen-ec2` has been updated from 3.1.0 to 3.2.0. This adds support for Windows Server 2019 and adds the ability to look up security group by `subnet_filter` in addition to `subnet_id`.
 
 ### `kitchen-inspec`
 
