@@ -2,7 +2,7 @@
 
 ### `kitchen-vcenter`
 
-We now include the [`kitchen-vcenter`](https://github.com/chef/kitchen-vcenter) plugin for Test Kitchen. This is the official Chef Test Kitchen plugin for VMware REST API. This plugin gives Test Kitchen the ability to create, bootstrap, and test VMware vms.
+We now include the [`kitchen-vcenter`](https://github.com/chef/kitchen-vcenter) plugin for Test Kitchen. This is the official Chef Test Kitchen plugin for the VMware REST API. This plugin gives Test Kitchen the ability to create, bootstrap, and test VMware vms.
 
 ### `knife-azure`
 
@@ -10,17 +10,17 @@ We now include the [`knife-azure`](https://github.com/chef/knife-azure) plugin f
 
 ### `knife-vcenter`
 
-We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for VMware REST API. This plugin gives knife the ability to create, bootstrap, and manage VMware vms. 
+We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for the VMware REST API. This plugin gives Knife the ability to create, bootstrap, and manage VMware vms. 
 
 ## Software Updates
 
 ### `chef CLI`
 
-`chef -v` command has been updated to run much faster. Yay!
+The `chef -v` command has been updated to run much faster. Yay!
 
 ### Chef Infra Client
 
-Chef Infra Client has been updated from 15.2 to 15.3 with updated resources, a new way to write streamlined custom resources, and updated platform support! See the [Chef Infra Client 15.3 Release Notes](https://discourse.chef.io/t/chef-infra-client-15-3-14-released/15909) for a complete list of new and improved functionality.
+Chef Infra Client has been updated from 15.2 to 15.3 with updated resources, a new way to write streamlined custom resources, and updated platform support! See the [Chef Infra Client 15.3 Release Notes](https://discourse.chef.io/t/chef-infra-client-15-3-14-released/15909) for a complete list of the new and improved functionality.
 
 ### Chef InSpec
 
@@ -41,15 +41,15 @@ Chef Workstation App has been updated with the following changes:
 * Removed the menu (file, edit, etc.) from Windows to match the style guide.
 * Fixed the About Chef Workstation Page links (Package Details, License Agreement, and Release Notes).
 * Fixed the update interval so it automatically notifies about new releases.
-* Fixed the Switch to channel button.
+* Fixed the "Switch To Channel" button.
 
 ### Cookstyle
 
-Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for, and makes disabling groups of cops simpler. See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of Cops and the [Cookstyle 5.5 Release Notes)(https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information on using the new departments.
+Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for and makes disabling groups of cops simpler. See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of cops and the [Cookstyle 5.5 Release Notes)(https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information on using the new departments.
 
 ### `kitchen-inspec`
 
-`kitchen-inspec` has been updated from 1.1.0 to 1.2.0. This renames the `attrs`key to `input_files` and `attributes` key to `inputs` to match InSpec 4. The old names are still supported but issue a warning.
+`kitchen-inspec` has been updated from 1.1.0 to 1.2.0. This renames the `attrs` key to `input_files` and `attributes` key to `inputs` to match InSpec 4. The old names are still supported but issue a warning.
 
 ### `knife-ec2`
 
