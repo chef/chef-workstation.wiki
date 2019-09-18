@@ -92,6 +92,12 @@ OpenSSL has been updated from 1.0.2s to 1.0.2t in order to resolve [CVE-2019-156
 
 Ruby has been updated from 2.6.3 to 2.6.4 in order to resolve [CVE-2012-6708](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2012-6708) and [CVE-2015-9251](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-9251).
 
+## Removals
+
+### `chef verify`
+
+Removed the `chef verify` subcommand. This command has been deprecated with a warning for a long time and should not have been used by users. It is an internal command used to test the components included in Chef Workstation. Instead we extracted it to scripts ran by our CI system which is where it should have been the whole time.
+
 ## Platform Support Updates
 
 ### macOS 10.15 Support
