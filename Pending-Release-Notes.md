@@ -10,29 +10,7 @@ We now include the [`knife-azure`](https://github.com/chef/knife-azure) plugin f
 
 ### `knife-vcenter`
 
-We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for the VMware REST API. This plugin gives Knife the ability to create, bootstrap, and manage VMware vms. 
-
-### `knife-google`
-
-The knife-google plugin has been updated with support for bootstrapping Chef Infra Client 15 and also includes a new ``knife google image list command``, which lists project and public images. 
-
-For example `knife google image list --gce_project "chef-msys"`:
-
-  ```
-   NAME                             PROJECT        FAMILY         DISK SIZE  STATUS
-   kpl-w-image                      chef-msys      windows        60 GB      READY 
-   centos-6-v20190916               centos-cloud   centos-6       10 GB      READY 
-   centos-7-v20190916               centos-cloud   centos-7       10 GB      READY 
-   coreos-alpha-2261-0-0-v20190911  coreos-cloud   coreos-alpha   9 GB       READY 
-   coreos-beta-2247-2-0-v20190911   coreos-cloud   coreos-beta    9 GB       READY 
-   ....
-   ....
-   ....
-  ```
-
-### `knife-ec2`
-
-The `knife-ec2` plugin has been updated to generate a new SSH keypair if none is provided. Additionally the plugin now properly handles the `--platform` argument.
+We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for the VMware REST API. This plugin gives Knife the ability to create, bootstrap, and manage VMware vms.
 
 ## Software Updates
 
@@ -93,6 +71,24 @@ Test Kitchen has been updated from 2.2.5 to 2.3.2 with the following changes:
 
 * Add `keepalive_maxcount` setting for better control of ssh connection timeouts.
 * Add `lifecycle_hooks` information to `kitchen diagnose` output.
+
+### `knife-google`
+
+The knife-google plugin has been updated to 4.1.0 with support for bootstrapping Chef Infra Client 15 and also includes a new ``knife google image list command``, which lists project and public images. 
+
+For example `knife google image list --gce_project "chef-msys"`:
+
+  ```
+   NAME                             PROJECT        FAMILY         DISK SIZE  STATUS
+   kpl-w-image                      chef-msys      windows        60 GB      READY 
+   centos-6-v20190916               centos-cloud   centos-6       10 GB      READY 
+   centos-7-v20190916               centos-cloud   centos-7       10 GB      READY 
+   coreos-alpha-2261-0-0-v20190911  coreos-cloud   coreos-alpha   9 GB       READY 
+   coreos-beta-2247-2-0-v20190911   coreos-cloud   coreos-beta    9 GB       READY 
+   ....
+   ....
+   ....
+  ```
 
 ## Security Updates
 
