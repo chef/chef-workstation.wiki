@@ -45,7 +45,33 @@ Chef Workstation App has been updated with the following changes:
 
 ### Cookstyle
 
-Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for and makes disabling groups of cops simpler. See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of cops and the [Cookstyle 5.5 Release Notes](https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information on using the new departments.
+Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. The new departments make it easier to pick and choose which cops to scan for, and makes disabling groups of cops simpler. Instead of just "Chef" we now have the following departments:
+
+- `ChefDeprecations`: Cops that detect (and in many cases correct) deprecations that will prevent cookbooks from running on modern versions of Chef Infra Client.
+- `ChefStyle`: Cops that help with the format and readability of your cookbooks.
+- `ChefModernize`: Cops that help you modernize your cookbooks to better use functionality introduced in new Chef Infra Client Releases.
+- `ChefEffortless`: Cops that help with the migration to the Effortless pattern. These are disabled by default.
+
+You can run cookstyle with just a single department:
+
+```bash
+cookstyle --only ChefDeprecations
+```
+
+You can also exclude a specific group from the command line:
+
+```bash
+cookstyle --except ChefStyle
+```
+
+You can also add the following to your .rubocop.yml config to disable a specific department:
+
+```yaml
+ChefStyle:
+  Enabled: false
+```
+
+See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of cops included in Cookstyle 5.6
 
 Going forward Cookstyle will our sole Ruby and Chef Infra cookbook linting tool. With the release of Cookstyle 5.6 we're officially deprecating Foodcritic and will not be shipping Foodcritic in the next major release of Chef Workstation (April 2020). See our [Goodbye, Foodcritic blog post](https://blog.chef.io/goodbye-foodcritic/) for more information on why Cookstyle is replacing Foodcritic.
 
