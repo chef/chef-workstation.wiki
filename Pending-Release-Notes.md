@@ -42,7 +42,6 @@ Chef Workstation App has been updated with the following changes:
 * Fixed the About Chef Workstation Page links (Package Details, License Agreement, and Release Notes).
 * Fixed the update interval so it automatically notifies about new releases.
 * Fixed the "Switch To Channel" button.
-* The packaging method has been updated to reduce package sizes on macOS by 12%
 
 ### Cookstyle
 
