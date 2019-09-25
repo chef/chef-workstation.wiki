@@ -47,6 +47,8 @@ Chef Workstation App has been updated with the following changes:
 
 Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. This makes it easier to pick and choose which cops to scan for and makes disabling groups of cops simpler. See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of cops and the [Cookstyle 5.5 Release Notes)(https://discourse.chef.io/t/cookstyle-5-5-released-with-15-new-chef-cops/15878) for more information on using the new departments.
 
+Going forward Cookstyle will our sole Ruby and Chef Infra cookbook linting tool. With the release of Cookstyle 5.6 we're officially deprecating Foodcritic and will not be shipping Foodcritic in the next major release of Chef Workstation (April 2020). See our [Goodbye, Foodcritic blog post](https://blog.chef.io/goodbye-foodcritic/) for more information on why Cookstyle is replacing Foodcritic.
+
 ### `kitchen-ec2`
 
 `kitchen-ec2` has been updated from 3.1.0 to 3.2.0. This adds support for Windows Server 2019 and adds the ability to look up security group by `subnet_filter` in addition to `subnet_id`.
