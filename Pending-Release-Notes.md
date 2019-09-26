@@ -10,7 +10,7 @@ We now include the [`knife-azure`](https://github.com/chef/knife-azure) plugin f
 
 ### `knife-vcenter`
 
-We now include the [`knife-azure`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for the VMware REST API. This plugin gives Knife the ability to create, bootstrap, and manage VMware vms.
+We now include the [`knife-vcenter`](https://github.com/chef/knife-vcenter) plugin for Knife. This is the official Chef Knife plugin for the VMware REST API. This plugin gives Knife the ability to create, bootstrap, and manage VMware vms.
 
 ## Software Updates
 
@@ -58,7 +58,7 @@ You can run cookstyle with just a single department:
 cookstyle --only ChefDeprecations
 ```
 
-You can also exclude a specific group from the command line:
+You can also exclude a specific department from the command line:
 
 ```bash
 cookstyle --except ChefStyle
