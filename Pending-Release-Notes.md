@@ -45,12 +45,12 @@ Chef Workstation App has been updated with the following changes:
 
 ### Cookstyle
 
-Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and breaks the cops up into four more granular departments. The new departments make it easier to pick and choose which cops to scan for, and makes disabling groups of cops simpler. Instead of just "Chef" we now have the following departments:
+Cookstyle has been updated from 5.1.19 to 5.6.2. This update brings the total number of Chef cops to 94 and divides the cops into four separate departments. The new departments make it easier to search for specific cops and to enable and disable groups of cops. Instead of just "Chef", we now have the following departments:
 
 - `ChefDeprecations`: Cops that detect (and in many cases correct) deprecations that will prevent cookbooks from running on modern versions of Chef Infra Client.
-- `ChefStyle`: Cops that help with the format and readability of your cookbooks.
-- `ChefModernize`: Cops that help you modernize your cookbooks to better use functionality introduced in new Chef Infra Client Releases.
-- `ChefEffortless`: Cops that help with the migration to the Effortless pattern. These are disabled by default.
+- `ChefStyle`: Cops that will help you improve the format and readability of your cookbooks.
+- `ChefModernize`: Cops that will help you modernize your cookbooks by including features introduced in new releases of Chef Infra Client.
+- `ChefEffortless`: Cops that will help you migrate your cookbooks to the Effortless pattern. These are disabled by default.
 
 You can run cookstyle with just a single department:
 
@@ -64,16 +64,16 @@ You can also exclude a specific group from the command line:
 cookstyle --except ChefStyle
 ```
 
-You can also add the following to your .rubocop.yml config to disable a specific department:
+You can also disable a specific department by adding the following to your .rubocop.yml config:
 
 ```yaml
 ChefStyle:
   Enabled: false
 ```
 
-See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of cops included in Cookstyle 5.6
+See the [Cookstyle cops documentation](https://github.com/chef/cookstyle/blob/master/docs/cops.md) for a complete list of cops included in Cookstyle 5.6.
 
-Going forward Cookstyle will our sole Ruby and Chef Infra cookbook linting tool. With the release of Cookstyle 5.6 we're officially deprecating Foodcritic and will not be shipping Foodcritic in the next major release of Chef Workstation (April 2020). See our [Goodbye, Foodcritic blog post](https://blog.chef.io/goodbye-foodcritic/) for more information on why Cookstyle is replacing Foodcritic.
+Going forward, Cookstyle will be our sole Ruby and Chef Infra cookbook linting tool. With the release of Cookstyle 5.6, we're officially deprecating Foodcritic and will not be shipping Foodcritic in the next major release of Chef Workstation (April 2020). See our [Goodbye, Foodcritic blog post](https://blog.chef.io/goodbye-foodcritic/) for more information on why Cookstyle is replacing Foodcritic.
 
 ### `kitchen-ec2`
 
@@ -101,7 +101,7 @@ Test Kitchen has been updated from 2.2.5 to 2.3.2 with the following changes:
 
 ### `knife-google`
 
-The knife-google plugin has been updated to 4.1.0 with support for bootstrapping Chef Infra Client 15 and also includes a new ``knife google image list command``, which lists project and public images. 
+The knife-google plugin has been updated to 4.1.0 with support for bootstrapping Chef Infra Client 15 and also includes a new ``knife google image list command`` which lists project and public images. 
 
 For example `knife google image list --gce_project "chef-msys"`:
 
