@@ -2,7 +2,7 @@
 
 ### Updated Chef Command Line
 
-This release lays the ground work for massive speed improvements to the chef command. A new native binary chef command will allow us to slowly replace code with significantly faster native code. For this release we've moved the help command to this new native codebase, but you'll see more new code coming in future releases.
+This release lays the ground work for massive speed improvements to the chef command. A new native binary chef command will allow us to slowly replace code with significantly faster native code. For this release, we have moved the help command to this new native codebase, but you will see more new code coming in future releases.
 
 ### Chef Infra Client
 
@@ -15,7 +15,7 @@ Chef InSpec has been updated from 4.16 to 4.18 with the following changes:
 #### New Features
 
 - We have released our beta Chef InSpec plug-in for HashiCorp Vault. Check it out in our [inspec-vault GitHub repo](https://github.com/inspec/inspec-vault) and let us know what you think -- or better yet, start jumping in and contributing with us on it.
-- Waivers, our new beta feature, was added to InSpec! Waivers allows you to better manage compliance failures. We would love to hear your feedback on this! See the [InSpec Waivers documentation](https://www.inspec.io/docs/reference/waivers/) for more details.
+- Waivers, our new beta feature, was added to Chef InSpec! Waivers allows you to better manage compliance failures. We would love to hear your feedback on this! See the [InSpec Waivers documentation](https://www.inspec.io/docs/reference/waivers/) for more details.
 
 #### Improvements
 
