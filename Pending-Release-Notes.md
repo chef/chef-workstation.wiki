@@ -26,10 +26,6 @@ Chef InSpec has been updated from 4.16 to 4.18 with the following changes:
 
 Cookstyle has been updated from 5.6.2 to 5.9.3, which includes 13 new Chef cops, improved detection in existing cops, and improved autocorrection. See the [Cookstyle 5.7, 5.8, and 5.9 release notes](https://github.com/chef/cookstyle/blob/master/RELEASE_NOTES.md) for additional information on the new cops.
 
-### ChefSpec
-
-ChefSpec has been updated from 8.0.0 to 9.0.0
-
 ### knife-google
 
 knife-google was updated from 3.3.7 to 4.2.0 with support for bootstrapping nodes with Chef Infra Client 15 and adding multiple local SSD interfaces to a new instance.
@@ -40,15 +36,11 @@ knife-vsphere was updated from 4.0.1 to 4.0.3, which resolves a bug in determini
 
 ### knife-vcenter
 
-knife-vcenter was updated from 2.0.3 to 2.0.6.
-
-### knife-vsphere
-
-knife-vsphere was updated from 4.0.1 to 4.0.3.
+knife-vcenter was updated from 2.0.3 to 2.0.6 to fix vm clone operations.
 
 ### kitchen-digitalocean
 
-kitchen-digital has been updated from 0.10.4 to 0.10.5.
+kitchen-digital has been updated from 0.10.4 to 0.10.5 to add Debian-10 and FreeBSD-12 image aliases.
 
 ## Security Updates
 
