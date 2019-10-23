@@ -2,7 +2,7 @@
 
 ### Updated Chef Command Line
 
-This release lays the ground work for massive speed improvements to the chef command. A new native binary chef command will allow us to slowly replace code with significantly faster native code. For this release, we have moved the help command to this new native codebase, but you will see more new code coming in future releases.
+This release lays the ground work for massive speed improvements to the chef command. A new native binary chef command will allow us to slowly replace code with significantly faster native code. Stay tuned for more announcements in the coming months.
 
 ### Chef Infra Client
 
