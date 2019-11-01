@@ -34,4 +34,4 @@ The kitchen-inspec plugin has been updated to 1.3.1, which allows relative paths
 
 ## Security Updates
 
-- libxlst / libxml2 bumps
+- libxslt / libxml2 (details to come)
