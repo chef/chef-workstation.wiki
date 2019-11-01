@@ -6,7 +6,7 @@
 ## Notable Updates
 
 - The Workstation menu bar application supports dark mode on macOS.
-- The Workstation install size is now ~5% smaller! More improvements to come!
+- The Workstation install size is now ~4% smaller! More improvements to come!
 
 ## New Components
 
