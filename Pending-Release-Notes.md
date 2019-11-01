@@ -6,8 +6,6 @@
 ## Other Stuff
 - Smaller install size: 5% size reduction
 - workstation app now supports darkmode
-- kitchen-inspec 1.2.0 -> 1.3.1
-- test-kitchen 2.3.3 -> 2.3.4
 - libxlst / libxml2 bumps
 
 ## New Components
@@ -30,4 +28,7 @@ Fauxhai-ng has been updated to 7.5.1, which fixes missing `platform_family` data
 
 Test Kitchen has been updated to 2.3.4, which includes more robust code for finding the Chef binary on Windows and also improves some logging messages.
 
+### kitchen-inspec
+
+The kitchen-inspec plugin has been updated to 1.3.1, which allows relative paths in the GIT fetcher and resolves failures when using inputs.
 
