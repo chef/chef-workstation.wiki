@@ -1,12 +1,12 @@
-## Two critical regressions:
+## Two Important Regression Fixes:
 
-- Test Kitchen policyfiles provisioner failures
-- Chef command failed with some commands that require user input such as license acceptance or `chef exec`
+- Test Kitchen would fail when using Policyfiles on Windows.
+- Chef CLI commands that required user input such as `chef exec` or license acceptance would fail.
 
-## Other Stuff
-- Smaller install size: 5% size reduction
-- workstation app now supports darkmode
-- libxlst / libxml2 bumps
+# Notable Updates
+
+- The Workstation menu bar application now supports darkmode on macOS
+- The Workstation install size is now ~5% smaller with more improvements to come
 
 ## New Components
 
@@ -32,3 +32,6 @@ Test Kitchen has been updated to 2.3.4, which includes more robust code for find
 
 The kitchen-inspec plugin has been updated to 1.3.1, which allows relative paths in the GIT fetcher and resolves failures when using inputs.
 
+## Security Updates
+
+- libxlst / libxml2 bumps
