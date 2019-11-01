@@ -1,7 +1,7 @@
 ## Two Important Regression Fixes:
 
-- Test Kitchen now works with Policyfiles on Windows.
-- Chef CLI commands with user input such as `chef exec` or license acceptance succeed.
+- Fixes Test Kitchen, which once again works with Policyfiles on Windows.
+- Fixes Chef CLI commands, so once again commands with user input such as `chef exec` or license acceptance succeed.
 
 ## Notable Updates
 
