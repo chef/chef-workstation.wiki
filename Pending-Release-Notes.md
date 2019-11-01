@@ -3,7 +3,7 @@
 - Test Kitchen would fail when using Policyfiles on Windows.
 - Chef CLI commands that required user input such as `chef exec` or license acceptance would fail.
 
-# Notable Updates
+## Notable Updates
 
 - The Workstation menu bar application now supports darkmode on macOS
 - The Workstation install size is now ~5% smaller with more improvements to come
