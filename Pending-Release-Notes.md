@@ -12,7 +12,7 @@
 
 ### mdl
 
-Chef Workstation includes the `mdl` gem for linting markdown.
+Chef Workstation includes the [mdl](https://github.com/markdownlint/markdownlint) command line tool for linting markdown.
 
 ## Updated Components
 
