@@ -34,7 +34,7 @@ We updated the kitchen-inspec plugin to 1.3.1, which allows relative paths in th
 
 ## Security Updates
 
-libxlst was updated from 1.1.30 to 1.1.34 to resolve the vulnerabilities:
+libxlst was updated from 1.1.30 to 1.1.34 to resolve these vulnerabilities:
 
 - [CVE-2019-11068](https://www.cvedetails.com/cve/CVE-2019-11068/)
 - [CVE-2019-13117](https://www.cvedetails.com/cve/CVE-2019-13117/)
