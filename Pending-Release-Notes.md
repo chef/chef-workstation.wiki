@@ -41,6 +41,10 @@ knife-vcenter 2.0.8 ->  2.1.0
 
 knife-vsphere 4.0.5 -> 4.0.7
 
+## Performance Improvements
+
+This release of Chef Workstation ships with several optimizations to our Ruby installation that improve the performance of the included commands, especially on Windows systems. Expect to see more here in future releases.
+
 ## Smaller Installation Size
 
 We've continued to optimize Chef Workstation to reduce the install size. Chef Workstation 0.12 has ~5% fewer files than the 0.11 release. Stay tuned for further optimizations of our install footprint in the coming months.
