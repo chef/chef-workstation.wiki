@@ -24,7 +24,16 @@ Cookstyle comment to disable a cop:
 
 Foodcritic has been updated from 16.1.1 to 16.2.0. This release includes a fix for detecting incorrect notification actions and ships with updated Chef Infra Client Metadata. Keep in mind that Foodcritic is no longer being actively developed and users should migrate to Cookstyle instead.
 
-InSpec 4.18.0 -> 4.18.39
+## Chef InSpec
+
+Chef InSpec has been updated from 4.18.0 to 4.18.39. This release includes a large number of bug fixes to resources:
+
+- The `service` resource now includes a `startname` property for Windows and systemd services
+- The `nginx` resource now includes parsing support for wildcard, dot prefix, and regex
+- The `iis_app_pool` resource now handles empty app pools
+- The `filesystem` resource now supports devices with very long names
+- The `apt` better handles URIs and supports repos with an `arch`
+- The `oracledb_session` has received multiple fixes to make it work better
 
 kitchen-vcenter 2.5.2 -> 2.6.0
 
