@@ -20,7 +20,9 @@ Cookstyle comment to disable a cop:
 'node.normal[:foo] # cookstyle: disable ChefCorrectness/Bar'
 ```
 
-foodcritic 16.1.1 -> 16.2.0
+## foodcritic
+
+Foodcritic has been updated from 16.1.1 to 16.2.0. This release includes a fix for detecting incorrect notification actions and ships with updated Chef Infra Client Metadata. Keep in mind that Foodcritic is no longer being actively developed and users should migrate to Cookstyle instead.
 
 InSpec 4.18.0 -> 4.18.39
 
