@@ -1,10 +1,24 @@
 Chef 15.4.45 -> 15.5.15
 
-chef-sugar 5.0.4 -> 5.1.9
-
 chef-apply 0.4.6 -> 0.4.9
 
-cookstyle 5.10.13 -> 5.12.13
+## cookstyle 
+
+The Cookstyle cookbook linter has been updated from 5.10 to 5.12, which includes 14 new Chef cops for detecting deprecated and outdated cookbook code. This release also updates the underlying RuboCop engine used by Cookstyle which includes a large number of bug fixes that better detect violations and prevent false positives.
+
+This new release also allows you to use `cookstyle` specific comments in your cookbook code to enable or disable cops instead of the standard `rubocop` comments. We think that it will be easier to understand the cops that you intend to control if you use `cookstyle` comments. You can continue to use the existing `rubocop` comments, if you prefer them, since both types of comments will be honored by Cookstyle.
+
+Rubocop comment to disable a cop:
+
+```ruby
+'node.normal[:foo] # rubocop: disable ChefCorrectness/Bar'
+```
+
+Cookstyle comment to disable a cop:
+
+```ruby
+'node.normal[:foo] # cookstyle: disable ChefCorrectness/Bar'
+```
 
 foodcritic 16.1.1 -> 16.2.0
 
