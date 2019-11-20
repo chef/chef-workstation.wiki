@@ -1,22 +1,22 @@
+# Updated Components
+
 ## Chef Infra Client 
 
-The Chef Infra Client has been updated from 15.4.45 to 15.5.15 with updated helpers, Chefignore improments, a new chef_sleep resource, and updated resources:
+The Chef Infra Client has been updated from 15.4.45 to 15.5.15 with updated helpers, Chefignore improvements, and a new chef_sleep resource:
 
-### New Cookbook Helpers
+#### New Cookbook Helpers
 
 Chef Infra Client now includes a new `chef-utils` gem, which ships with a large number of helpers to make writing cookbooks easier. Many of these helpers existed previously in the `chef-sugar` gem. We have renamed many of the named helpers for consistency, while providing backwards compatibility with existing `chef-sugar` names. Existing cookbooks written with `chef-sugar` should work unmodified with any of these new helpers. Expect a Cookstyle rule in the near future to help you update existing `chef-sugar` code to use the newer built-in helpers.
 
 For more information all all of the new helpers available, see the [chef-utils readme](https://github.com/chef/chef/blob/master/chef-utils/README.md)
 
-### Chefignore Improvements
+#### Chefignore Improvements
 
 We've reworked how chefignore files are handled in `knife`, which has allowed us to close out a large number of long outstanding bugs. `knife` will now traverse all the way up the directory structure looking for a chefignore file. This means you can place a chefignore file in each cookbook or any parent directory in your repository structure. Additionally, we have made fixes that ensure that commands like `knife diff` and `knife cookbook upload` always honor your chefignore files.
 
-### New Resources
+#### chef_sleep Resource
 
-#### chef_sleep
-
-The `chef_sleep` resource can be used to sleep for a specified number of seconds during a Chef Infra Client run. This may be helpful to use with other commands that return a completed status before they are actually ready. In general, do not use this resource unless you truly need it.
+The new `chef_sleep` resource can be used to sleep for a specified number of seconds during a Chef Infra Client run. This may be helpful to use with other commands that return a completed status before they are actually ready. In general, do not use this resource unless you truly need it.
 
 Using with a Windows service that starts, but is not immediately ready:
 
@@ -32,17 +32,6 @@ chef_sleep 'wait for service start' do
   action :nothing
 end
 ```
-
-### Updated Resources
-
-#### systemd_unit / service
-
-The `systemd_unit` and `service` resources (when on systemd) have been updated to not re-enable services with an indirect status. Thanks [@jaymzh](https://github.com/jaymzh) for this fix.
-
-#### windows_firewall
-
-The `windows_firewall` resource has been updated to support passing in an array of profiles in the `profile` property. Thanks [@Happycoil](https://github.com/Happycoil) for this improvement.
-
 
 ## Cookstyle 
 
