@@ -1,6 +1,6 @@
 ## Chef Infra Client 
 
-The Chef Infra Client has been updated from 15.4.45 to 15.5.15.
+The Chef Infra Client has been updated from 15.4.45 to 15.5.15 with updated helpers, Chefignore improments, a new chef_sleep resource, and updated resources:
 
 ### New Cookbook Helpers
 
