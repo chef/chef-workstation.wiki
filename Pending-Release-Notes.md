@@ -66,6 +66,10 @@ Chef InSpec has been updated from 4.18.0 to 4.18.39. This release includes a lar
 - The `apt` better handles URIs and supports repos with an `arch`
 - The `oracledb_session` has received multiple fixes to make it work better
 
+## knife-ec2
+
+The `knife-ec2` plugin has been updated from 1.0.16 to 1.0.17, which includes a fix for an error when launching non-T2 type instances.
+
 ## Performance Improvements
 
 This release of Chef Workstation ships with several optimizations to our Ruby installation that improve the performance of the included commands, especially on Windows systems. Expect to see more here in future releases.
