@@ -41,8 +41,9 @@ Correct container env arg (env -> Env) to match driver config
 
 Updating google-api-client dependency to allow for v0.34
 
-## knife-ec2 1.0.17 -> 1.0.20
+## knife-ec2 1.0.17 -> 1.0.21
 
+Fix missing credential error for aws-profile #621 (dheerajd-msys)
 Mask AWS access keys data from logs #622 (vsingh-msys)
 Raises an error if password length is less than 8 chars #623 (kapilchouhan99)
  
