@@ -25,16 +25,30 @@ With the addition of these new departments, we've moved many cops out of the Che
 ## kitchen-azurerm 0.15.0
 
 kitchen-azurerm 0.14.9 -> 0.15.0
+https://github.com/test-kitchen/kitchen-azurerm/blob/master/CHANGELOG.md
 
 ## kitchen-dokken 2.8.0 -> 2.8.1
 
+Correct container env arg (env -> Env) to match driver config
+
 ## kitchen-google 2.0.0 -> 2.0.1
 
+Updating google-api-client dependency to allow for v0.34
+
 ## knife-ec2 1.0.17 -> 1.0.20
+
+Mask AWS access keys data from logs #622 (vsingh-msys)
+Raises an error if password length is less than 8 chars #623 (kapilchouhan99)
  
 ## knife-google 4.2.0 -> 4.2.1
 
+Updating google-api-client dependency to allow for v0.34
+
 ## knife-tidy 2.0.1 -> 2.0.6
+
+Fix cookbook_version_from_path failing when the org is named "cookbooks" #106 (tas50)
+Improve error message about search index being out of date #89 (jblaine)
 
 ## mixlib-install 3.11.21 -> 3.11.24
 
+Properly identify Windows 2019 hosts
