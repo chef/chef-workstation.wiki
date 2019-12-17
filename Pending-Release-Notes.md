@@ -1,4 +1,4 @@
-## Performance Improvements
+# Performance Improvements
 
 This release of Chef Workstation ships with several optimizations to our Ruby installation to improve the performance of loading the various commands bundled with Workstation. These improvements are particularly noticeable on non-SSD hosts and on Windows.
 
