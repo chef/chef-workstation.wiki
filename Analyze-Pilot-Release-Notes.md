@@ -10,7 +10,7 @@ https://downloads.chef.io/chef-workstation/0.13.35
     client_name     = 'cmyclient'
     # client_key must be a fully specified path
     client_key      = '/Users/myuser/.chef/chef-workstation.pem'
-    chef_server_url = 'https://my.chef.server/organizations/gtms'
+    chef_server_url = 'https://my.chef.server/organizations/myorg'
     ```
     - If your chef server uses a self-signed or untrusted certificate you can specify `--ssl-no-verify` to allow connections.
     - Once the command completes a detailed version of the report generated on stdout will be stored to `~/.chef-workstation`. A message at the end of the report will give a direct link. Any errors encountered will also be stored in that folder and will be linked.
