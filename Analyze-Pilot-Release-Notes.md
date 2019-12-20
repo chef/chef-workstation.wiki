@@ -15,7 +15,7 @@ https://downloads.chef.io/chef-workstation/0.13.35
     - If your chef server uses a self-signed or untrusted certificate you can specify `--ssl-no-verify` to allow connections.
     - Once the command completes a detailed version of the report generated on stdout will be stored to `~/.chef-workstation`. A message at the end of the report will give a direct link. Any errors encountered will also be stored in that folder and will be linked.
     - To generate a csv formatted report specify `--format csv`.
-    - `chef analyze report cookbooks` can also run Cookstyle against the reports and detail errors it finds that would prevent upgrading Chef Infra Client on nodes. Provide `--verify-upgrade` to run Cookstyle. This is disabled by default because it makes the reporting process take longer.
+    - `chef analyze report cookbooks` can also run Cookstyle against the cookbooks and detail errors it finds that would prevent upgrading Chef Infra Client on nodes. Provide `--verify-upgrade` to run Cookstyle. This is disabled by default because it makes the reporting process take longer.
 ## Improvements
 -
 ## Bug Fixes
