@@ -1,6 +1,6 @@
 ## Workstation App on Windows
 
-The Chef Workstation App is now installed by default on Windows and is no longer considered experimental. If you would like to run this application at boot to ensure your system stays up to date you can select this during the installation.
+The Chef Workstation App is now installed by default on Windows and is no longer considered experimental. If you would like to run this application at boot to ensure your system stays up to date, you can select this option during the installation.
 
 ## Smaller Size
 
@@ -18,7 +18,7 @@ knife-ec2 has been updated to 1.0.26 with multiple bug fixes for provisioning ne
 
 ### Cookstyle 5.19
 
-Cookstyle has been updated from 5.16 to 5.19. This new release contains 7 new Chef Cops and a large number of improvements to detection and autocorrection in existing cops:
+Cookstyle has been updated from 5.16 to 5.19. This new release contains 7 new Chef Cops and a large number of detection and autocorrection improvements for existing cops:
 
 #### ChefRedundantCode/GroupingMetadata
 
@@ -53,7 +53,7 @@ The ChefModernize/ExecuteSysctl detects the usage of execute to load sysctl valu
 
 #### ChefModernize/DslIncludeInResource
 
-The ChefModernize/DslIncludeInResource cop detects resources and providers that include either the Chef::DSL::Recipe or Chef::DSL::IncludeRecipe classes. Starting with Chef Infra Client 12.4+ this is done automatically for each resource and provider.
+The ChefModernize/DslIncludeInResource cop detects resources and providers that include either the Chef::DSL::Recipe or Chef::DSL::IncludeRecipe classes. Starting with Chef Infra Client 12.4+, this is done automatically for each resource and provider.
 
 #### ChefRedundantCode/AptRepositoryNotifiesAptUpdate
 
