@@ -4,7 +4,7 @@ The Chef Workstation App is now installed by default on Windows and is no longer
 
 ## Smaller Size
 
-We continue to optimize the size of the Chef Workstation package with this release taking up 6% less space on disk and containing nearly 2000 fewer files.
+We continue to optimize the size of the Chef Workstation package with this release taking up 9% less space on disk and containing nearly 5000 fewer files.
 
 ## Updated Components
 
