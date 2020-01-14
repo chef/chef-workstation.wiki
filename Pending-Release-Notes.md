@@ -1,8 +1,55 @@
-## New Features
--
-## Improvements
--
-## Bug Fixes
--
-## Backward Incompatibilities
--
+## Workstation App on Windows
+
+The Chef Workstation App is now installed by default on Windows and is no longer considered experimental. If you would like to run this application at boot to ensure your system stays up to date you can select this during the installation.
+
+## Cookstyle 5.19
+
+Cookstyle has been updated from 5.16 to 5.19. This new release contains 7 new Chef Cops and a large number of improvements to detection and autocorrection in existing cops:
+
+#### ChefRedundantCode/GroupingMetadata
+
+The `ChefRedundantCode/GroupingMetadata` cop removes the legacy `grouping` metadata from the metadata.rb file. This metadata was never consumed by any Chef Infra services and does not need to be defined.
+
+#### ChefStyle/OverlyComplexSupportsDependsMetadata
+
+The `ChefStyle/OverlyComplexSupportsDependsMetadata` cop cleans up overly complex methods of declaring `supports` or `depends` metadata via an array. This rule will detect and correct the array or each form of declaring this metadata when there are fewer than three items.
+
+**Overly complex metadata:**
+
+```ruby
+%w(windows apt).each |cb|
+  depends cb
+end
+```
+
+**Simpler form:**
+
+```ruby
+depends 'apt'
+depends 'windows'
+```
+
+#### ChefModernize/ResourceForcingCompileTime
+
+The ChefModernize/ResourceForcingCompileTime cop detects hostname, build_essential, chef_gem, and ohai_hint resources that are being set to run at compile-time by forcing an action on the resource block. These resources include compile-time properties which should be set to force the resources to run at compile-time.
+
+#### ChefModernize/ExecuteSysctl
+
+The ChefModernize/ExecuteSysctl detects the usage of execute to load sysctl values. Chef Infra Client 14.0+ includes the sysctl resource which should be used to idempotently add or remove sysctl values without the need for chaining file and execute resources.
+
+#### ChefModernize/DslIncludeInResource
+
+The ChefModernize/DslIncludeInResource cop detects resources and providers that include either the Chef::DSL::Recipe or Chef::DSL::IncludeRecipe classes. Starting with Chef Infra Client 12.4+ this is done automatically for each resource and provider.
+
+#### ChefRedundantCode/AptRepositoryNotifiesAptUpdate
+
+The ChefRedundantCode/AptRepositoryNotifiesAptUpdate cop detects apt_repository resources that notify an execute resource to run apt-get update. Updating apt cache is performed automatically when the apt_repository makes any updates to the repository config and doesn't need to be performed again afterward.
+
+#### ChefRedundantCode/AptRepositoryDistributionDefault
+
+The ChefRedundantCode/AptRepositoryDistributionDefault cop detects apt_repository resources that set the distribution property to node['lsb']['codename'] which is the default and does not need to be set in cookbook code.
+
+
+## Smaller Size
+
+We continue to optimize the size of the Chef Workstation package with this release taking up 6% less space on disk and containing nearly 2000 fewer files.
