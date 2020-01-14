@@ -2,7 +2,21 @@
 
 The Chef Workstation App is now installed by default on Windows and is no longer considered experimental. If you would like to run this application at boot to ensure your system stays up to date you can select this during the installation.
 
-## Cookstyle 5.19
+## Smaller Size
+
+We continue to optimize the size of the Chef Workstation package with this release taking up 6% less space on disk and containing nearly 2000 fewer files.
+
+## Updated Components
+
+### chef-vault
+
+The chef-vault gem has been updated to 4.0.1. This release includes bug fixes from [@MarkGibbons](https://github.com/MarkGibbons) and [@jeremy-clerc](https://github.com/jeremy-clerc) as well as a new way to update existing keys to sparse-mode by running `knife vault update --keys_mode sparse` thanks to [@jeunito](https://github.com/jeunito).
+
+### knife-ec2
+
+knife-ec2 has been updated to 1.0.26 with multiple bug fixes for provisioning new systems in EC2.
+
+### Cookstyle 5.19
 
 Cookstyle has been updated from 5.16 to 5.19. This new release contains 7 new Chef Cops and a large number of improvements to detection and autocorrection in existing cops:
 
@@ -49,9 +63,6 @@ The ChefRedundantCode/AptRepositoryNotifiesAptUpdate cop detects apt_repository 
 
 The ChefRedundantCode/AptRepositoryDistributionDefault cop detects apt_repository resources that set the distribution property to node['lsb']['codename'] which is the default and does not need to be set in cookbook code.
 
-## Smaller Size
-
-We continue to optimize the size of the Chef Workstation package with this release taking up 6% less space on disk and containing nearly 2000 fewer files.
 
 ## Security Updates
 
