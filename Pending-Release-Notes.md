@@ -16,6 +16,10 @@ The chef-vault gem has been updated to 4.0.1. This release includes bug fixes fr
 
 knife-ec2 has been updated to 1.0.26 with multiple bug fixes for provisioning new systems in EC2.
 
+### kitchen-ec2
+
+kitchen-ec2 has been updated to 3.3.0. This new version includes improvements to how we search for security groups by tags, improvements to the logic that detects usage of the chef Test Kitchen provisioner, and improvements to security group and spot instance logic. Thanks [@slapvanilla](https://github.com/slapvanilla) and [@bdwyertech](https://github.com/bdwyertech) for these enhancements.
+
 ### Cookstyle 5.19
 
 Cookstyle has been updated from 5.16 to 5.19. This new release contains 7 new Chef Cops and a large number of detection and autocorrection improvements for existing cops:
