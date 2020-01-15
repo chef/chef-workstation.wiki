@@ -18,7 +18,7 @@ knife-ec2 has been updated to 1.0.26 with multiple bug fixes for provisioning ne
 
 ### kitchen-ec2
 
-kitchen-ec2 has been updated to 3.3.0. This new version includes improvements to how we search for security groups by tags, improvements to the logic that detects usage of the chef Test Kitchen provisioner, and improvements to security group and spot instance logic. Thanks [@slapvanilla](https://github.com/slapvanilla) and [@bdwyertech](https://github.com/bdwyertech) for these enhancements.
+kitchen-ec2 has been updated to 3.3.0. This new version improves how we search for security groups by tags, improves the logic that detects usage of the chef Test Kitchen provisioner, and improves security group and spot instance logic. Thanks [@slapvanilla](https://github.com/slapvanilla) and [@bdwyertech](https://github.com/bdwyertech) for these enhancements.
 
 ### Cookstyle 5.19
 
