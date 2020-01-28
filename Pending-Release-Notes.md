@@ -21,10 +21,10 @@ Chef InSpec has been updated from 4.18.39 to 4.18.51 with the following improvem
   - The user resource can now check the last login date on Windows
   - Improved the fetchers to fail consistently 
 
-### Debian Support
+## Debian Support
 
 We now produce Chef Workstation packages for Debian 8 and 9.
 
-### macOS Binary Signing
+## macOS Binary Signing
 
 Each binary in the macOS Chef Workstation installation is now signed to improve the integrity of the Workstation installation and improve compatibility with future macOS updates.
