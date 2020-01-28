@@ -27,7 +27,4 @@ We now produce Chef Workstation packages for Debian 8 and 9.
 
 ### macOS Binary Signing
 
-Each binary in the macOS Chef Workstation installation is now signed to improve the integrity of the Workstation installation.
-
-
-mac os deep signining
+Each binary in the macOS Chef Workstation installation is now signed to improve the integrity of the Workstation installation and improve compatibility with future macOS updates.
