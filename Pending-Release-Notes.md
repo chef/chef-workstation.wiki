@@ -4,5 +4,5 @@
 
 ## Updated Components
 
-* Updated `win32-service` from `2.1.4` to `2.1.5`. Removes deprecation warnings being output on Windows about the `ffi` gem. Thank you @Dreweasland for this fix!
+* Updated `win32-service` from `2.1.4` to `2.1.5`. Removes deprecation warnings being output on Windows about the `ffi` gem. Thank you [@Dreweasland](https://github.com/Dreweasland) for this fix!
 
