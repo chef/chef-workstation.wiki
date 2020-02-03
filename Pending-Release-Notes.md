@@ -1,6 +1,6 @@
 ## Bug Fixes
 
-* Fixed an issue with the MacOS Catalina (10.15) notarization process. In Chef Workstation 0.15.6 users were seeing errors (similar to `terminated by signal SIGKILL (Forced quit)`) trying to run `chef install` and other tools. This is caused by a missing entitlement in our notarized packages. The required entitlement has been added and users should no longer see this issue.
+* Fixed an issue with the MacOS Catalina (10.15) notarization process. In Chef Workstation 0.15.6 users were seeing errors (similar to `terminated by signal SIGKILL (Forced quit)`) trying to run `chef install` and other tools. This error is caused when `ffi` attempts to load native bindings into insecure memory which is disabled by default in MacOS Catalina. We [added an entitlement](https://github.com/chef/chef-workstation/pull/909) to allow this loading.
 
 ## Updated Components
 
