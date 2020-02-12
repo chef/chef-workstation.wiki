@@ -26,7 +26,7 @@ command.exist? now conforms to POSIX standards. Thanks to [@PiQuer](https://gith
 
 ### Fauxhai 7.6
 
-Fauxhai has been updated to 7.6, with FreeBSD 12.1 data for use in ChefSpec thanks to [@nhuff](https://github.com/nhuff).
+Fauxhai has been updated to 7.6 with FreeBSD 12.1 data for use in ChefSpec. Thanks to [@nhuff](https://github.com/nhuff)!
 
 ###  kitchen-vcenter 2.6.2
 
