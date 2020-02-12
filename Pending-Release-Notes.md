@@ -36,9 +36,13 @@ kitchen-vcenter has been updated to 2.6.2 with a fix for failures when declaring
 
 knife-ec2 has been updated to 1.0.31 with a fix for SSH connection failures that occurred if the instance has no public DNS name.
 
-## chef-apply 4.1.5
+### chef-apply 4.1.5
 
 chef-apply has been updated to 4.1.5 to add the missing CHEFVAL001 error message.
+
+### ChefSpec 9.1
+
+ChefSpec has been updated to 9.1 with a new matcher `include_any_recipe` that allows you to write specs to ensure cookbooks aren't including recipes. Thanks [@jasonwbarnett](https://github.com/jasonwbarnett/). This release also fixes a bug mocking out the `Chef::Provider` class when a cookbook uses Poise's `resource_provider_mixin`. Thanks [@Annih](https://github.com/Annih/) for this fix.
 
 ## Platform Support
 
