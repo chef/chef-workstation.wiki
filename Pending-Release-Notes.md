@@ -1,6 +1,6 @@
 ## Improved Knife Performance
 
-We've optimized knife to provide a huge performance increase. Knife is now more than 3x faster of Windows and more than 4.5x faster on macOS.
+We've optimized knife to provide a huge performance increase. Knife commands are now more than 3x faster on Windows and more than 4.5x faster on macOS.
 
 ## Chef Workstation App Improvements
 
