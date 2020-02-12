@@ -36,6 +36,10 @@ kitchen-vcenter has been updated to 2.6.2 with a fix for failures when declaring
 
 knife-ec2 has been updated to 1.0.31 with a fix for SSH connection failures that occurred if the instance has no public DNS name.
 
+## chef-apply 4.1.5
+
+chef-apply has been updated to 4.1.5 to add the missing CHEFVAL001 error message.
+
 ## Platform Support
 
 Chef Workstation packages are now validated on Debian 10.
