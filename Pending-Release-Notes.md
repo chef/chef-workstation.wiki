@@ -1,28 +1,41 @@
-Knife is now significantly faster
+## Improved Knife Performance
 
-Windows:
+We've optimized knife to provide a huge performance increase. Knife is now more than 3x faster of Windows and more than 4.5x faster on macOS.
 
-Cold run: 19.5 -> 7.5 (62% reduction)
-2nd run: 19.2 -> 6.1 (68% reduction)
+## Chef Workstation App Improvements
 
-Mac:
+The Chef Workstation App now runs at boot and launches after installing Chef Workstation. We've also added a new preferences dialog that allows you to set Chef Workstation preferences without using the config file.
 
-Cold run: 12.5 -> 7.29 (42% reduction)
-2nd run: 6.2 -> 1.37 (78% reduction)
+## Updated Components
 
+### Chef Infra Client 15.8.23
 
-Debian 10 packages
+Chef Infra Client has been updated to 15.8.23 with updated resources, a new notify_group feature, and dozens of new helpers to make writing cookbooks easier than ever. Check the complete release notes for details on [docs.chef.io](https://docs.chef.io/release_notes.html#what-s-new-in-15-8)
 
-Chef Infra Client 15.8.23
+### Chef InSpec 4.18.85
 
-Fauxhai 7.6 with FreeBSD 12.1
+Chef InSpec has been updated from 4.18.51 to 4.18.85. This release includes a large number of bug fixes in addition to some great resource enhancements:
 
-InSpec 4.18.51 -> 4.18.85
+* The service resource features new support for yocto-based linux distributions. Thank you to [@michaellihs](https://github.com/michaellihs) for this addition!
+* The package resource now includes support for FreeBSD. Thank you to [@fzipi](https://github.com/fzipi) for this work!
+* We standardized the platform for the etc_hosts, virtualization, ini, and xml resources.
+* The oracledb_session resource works again due to a missing quote fix.
+* The groups resource on macOS no longer reports duplicates anymore.
+command.exist? now conforms to POSIX standards. Thanks to [@PiQuer](https://github.com/PiQuer)!
+* Changed the postfix_conf resource's supported platform to the broader unix. Thank you to [@fzipi](https://github.com/fzipi) for this fix!
 
-kitchen-vcenter 2.6.2 to fix defining the network to use
+### Fauxhai 7.6
 
-knife-ec2 1.0.31 to Fix for Train SSH Connection Error if public_dns_name returns nothing
+Fauxhai has been updated to 7.6, with FreeBSD 12.1 data for use in ChefSpec
 
-Chef Workstation App now starts at boot and launches after the install
+###  kitchen-vcenter 2.6.2
 
-Chef Workstation app includes a new preferences panel
+kitchen-vcenter has been updated to 2.6.2 with a fix for failures when declaring a network to use.
+
+### knife-ec2 1.0.31
+
+knife-ec2 has been updated to 1.0.31 with a fix for SSH connection failures that occurred if the instance has no public DNS name.
+
+## Platform Support
+
+Chef Workstation packages are now validated on Debian 10.
