@@ -4,7 +4,7 @@ We've optimized knife to provide a huge performance increase. Knife commands are
 
 ## Chef Workstation App Improvements
 
-The Chef Workstation App now runs at boot and launches after installing Chef Workstation. We've also added a new preferences dialog that allows you to set Chef Workstation preferences without using the config file.
+The Chef Workstation App now runs at boot and launches after installing Chef Workstation. We've also added a new preferences dialog on macOS that allows you to set Chef Workstation preferences without using the config file.
 
 ## Updated Components
 
@@ -28,9 +28,9 @@ command.exist? now conforms to POSIX standards. Thanks to [@PiQuer](https://gith
 
 Fauxhai has been updated to 7.6 with FreeBSD 12.1 data for use in ChefSpec. Thanks to [@nhuff](https://github.com/nhuff)!
 
-###  kitchen-vcenter 2.6.2
+###  kitchen-vcenter 2.6.4
 
-kitchen-vcenter has been updated to 2.6.2 with a fix for failures when declaring a network to use.
+kitchen-vcenter has been updated to 2.6.2 with multiple bug fixes when spinning up nodes in Test Kitchen.
 
 ### knife-ec2 1.0.31
 
