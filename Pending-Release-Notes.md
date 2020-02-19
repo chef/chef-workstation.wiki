@@ -26,7 +26,7 @@ command.exist? now conforms to POSIX standards. Thanks to [@PiQuer](https://gith
 
 ### Cookstyle 5.21.9
 
-Cookstyle has been updated from 5.20.0 to 5.21.9. This release adds 4 Chef Infra cops and improves many existing cops
+Cookstyle has been updated from 5.20.0 to 5.21.9. This release adds 4 Chef Infra cops and improves many existing cops:
 
 ##### ChefStyle/UnnecessaryOSCheck
 
