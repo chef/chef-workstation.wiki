@@ -61,7 +61,7 @@ Fauxhai has been updated to 7.6 with FreeBSD 12.1 data for use in ChefSpec. Than
 
 ###  kitchen-vcenter 2.6.4
 
-kitchen-vcenter has been updated to 2.6.2 with multiple bug fixes when spinning up nodes in Test Kitchen.
+kitchen-vcenter has been updated to 2.6.2 with multiple bug fixes when spinning up nodes in Test Kitchen. Thanks [@leotaglia](https://github.com/leotaglia/) and [@cattywampus](https://github.com/cattywampus/) for these fixes.
 
 ### knife-ec2 1.0.31
 
