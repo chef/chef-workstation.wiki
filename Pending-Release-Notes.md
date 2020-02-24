@@ -22,11 +22,11 @@ Chef InSpec has been updated from 4.18.51 to 4.18.85. This release includes a la
 * The oracledb_session resource works again due to a missing quote fix.
 * The groups resource on macOS no longer reports duplicates anymore.
 command.exist? now conforms to POSIX standards. Thanks to [@PiQuer](https://github.com/PiQuer)!
-* Changed the postfix_conf resource's supported platform to the broader unix. Thank you to [@fzipi](https://github.com/fzipi) for this fix!
+* We changed the postfix_conf resource's supported platform to the broader unix. Thank you to [@fzipi](https://github.com/fzipi) for this fix!
 
 ### Cookstyle 5.21.9
 
-Cookstyle has been updated from 5.20.0 to 5.21.9. This release adds 4 new Chef Infra cops and improves many existing cops:
+We updated Cookstyle from 5.20.0 to 5.21.9. This release adds 4 new Chef Infra cops and improves many existing cops:
 
 ##### ChefStyle/UnnecessaryOSCheck
 
@@ -38,7 +38,7 @@ The `ChefModernize/SimplifyAptPpaSetup` cop detects `apt_repository` resources t
 
 ##### ChefRedundantCode/StringPropertyWithNilDefault
 
-The `ChefRedundantCode/StringPropertyWithNilDefault` cop detects String type resource properties that set their default value to `nil`. All String type properties default to `nil` so this does not need to be set.
+The `ChefRedundantCode/StringPropertyWithNilDefault` cop detects String type resource properties that set their default value to `nil`. All String type properties default to `nil`, so this does not need to be set.
 
 ##### ChefRedundantCode/PropertySplatRegex
 
@@ -61,7 +61,7 @@ Fauxhai has been updated to 7.6 with FreeBSD 12.1 data for use in ChefSpec. Than
 
 ###  kitchen-vcenter 2.6.4
 
-kitchen-vcenter has been updated to 2.6.2 with multiple bug fixes when spinning up nodes in Test Kitchen. Thanks [@leotaglia](https://github.com/leotaglia/) and [@cattywampus](https://github.com/cattywampus/) for these fixes.
+kitchen-vcenter has been updated to 2.6.2. This update fixes multiple bugs from spinning up nodes in Test Kitchen. Thanks [@leotaglia](https://github.com/leotaglia/) and [@cattywampus](https://github.com/cattywampus/) for these fixes.
 
 ### knife-ec2 1.0.31
 
@@ -73,7 +73,7 @@ chef-apply has been updated to 4.1.5 to add the missing CHEFVAL001 error message
 
 ### ChefSpec 9.1
 
-ChefSpec has been updated to 9.1 with a new matcher `include_any_recipe` that allows you to write specs to ensure cookbooks aren't including recipes. Thanks [@jasonwbarnett](https://github.com/jasonwbarnett/). This release also fixes a bug mocking out the `Chef::Provider` class when a cookbook uses Poise's `resource_provider_mixin`. Thanks [@Annih](https://github.com/Annih/) for this fix.
+ChefSpec has been updated to 9.1 with a new matcher `include_any_recipe` that allows you to write specs to ensure that cookbooks aren't including recipes. Thanks [@jasonwbarnett](https://github.com/jasonwbarnett/). This release also fixes a bug mocking out the `Chef::Provider` class when a cookbook uses Poise's `resource_provider_mixin`. Thanks [@Annih](https://github.com/Annih/) for this fix.
 
 ## Platform Support
 
