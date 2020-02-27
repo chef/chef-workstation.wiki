@@ -2,7 +2,7 @@
 
 ### Chef Inspec
 
-Chef Inspec has been updated 4.18.97 to fix an issue in which custom resources in resource packs could not be created.
+Chef Inspec has been updated to 4.18.97 to fix an issue in which custom resources in resource packs could not be created.
 
 ### knife-ec2
 
@@ -10,4 +10,4 @@ knife-ec2 has been updated to 1.0.32 to fix a [regression](https://github.com/ch
 
 ### Markdown Lint
 
-Markdown Lint has been updated to 0.9.0. This release adds support for nested codeblocks as well as block quoted list items. Thank you [@jaymzh](https://github.com/jaymzh)!
+Markdown Lint has been updated to 0.9.0. This release adds support for nested code blocks as well as block quoted list items. Thank you [@jaymzh](https://github.com/jaymzh)!
