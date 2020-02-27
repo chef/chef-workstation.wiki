@@ -1,8 +1,13 @@
-## New Features
--
-## Improvements
--
-## Bug Fixes
--
-## Backward Incompatibilities
--
+## Updated Components
+
+### Chef Inspec
+
+Chef Inspec has been updated 4.18.97 to fix an issue in which custom resources in resource packs could not be created.
+
+### knife-ec2
+
+knife-ec2 has been updated to 1.0.32 to fix a [regression](https://github.com/chef/knife-ec2/pull/640) in profile support. Using profiles with `knife ec2 server create` is working correctly again.
+
+### Markdown Lint
+
+Markdown Lint has been updated to 0.9.0. This release adds support for nested codeblocks as well as block quoted list items.
