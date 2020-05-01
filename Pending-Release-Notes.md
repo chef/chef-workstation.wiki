@@ -43,6 +43,17 @@ See https://medium.com/rubyinside/whats-new-in-ruby-2-7-79c98b265502 for details
 ### Gems
 
 * bcrypt-pbkdf 1.1.0.rc1 - Fixes support for ed25519 keys in Train, which supports InSpec and the `chef` command line.
+* Chefstyle 1.0.2
+* Cookstyle 6 - a major version change for Cookstyle, with a significant update in the RuboCop engine including hundreds of bug fixes and new features. Over a dozen new cops have been added permitting detection and correction of issues in Chef Infra code! See release notes for [6.0.19](https://discourse.chef.io/t/cookstyle-6-0-19-released-with-9-new-chef-cops/16833), [6.1.6](https://discourse.chef.io/t/cookstyle-6-1-6-released-with-5-new-chef-cops/16861), [6.2.5](https://discourse.chef.io/t/cookstyle-6-2-5-released-with-2-new-chef-cops/16886), and [6.3.4](https://discourse.chef.io/t/cookstyle-6-3-4-released-with-2-new-chef-cops/16963)  
+* Fauxhai 8
+* kitchen-azurerm 0.17
+* kitchen-ec2 3.4
+* kitchen-openstack 5 (new addition)
+* kitchen-vcenter 2.7
+* knife-cloud 3
+* knife-vcenter 4
+* mixlib-install 3.12
+* Ohai 15.9
 
 ### Push Jobs Client
 
