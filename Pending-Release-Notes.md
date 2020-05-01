@@ -1,12 +1,12 @@
 ## Major Version Change
 
-Starting with this release Chef Workstation is switching to a date-based versioning scheme. The major number represents the year, the minor number represents the month, and the patch number represents the build number. For example `20.5.111` would refer to the May 2020 release at build number 111.
+Starting with this release, Chef Workstation is switching to a date-based versioning scheme. The major number represents the year, the minor number represents the month, and the patch number represents the build number. For example `20.5.111` would refer to the May 2020 release at build number 111.
 
 We decided to switch to a date-based version because Chef Workstation is a collection of tools meant to be used by humans and not machines. Dates are easier to communicate about and reference, whereas SemVer is easier to convey API changes and backward-incompatible changes.
 
-The Chef Workstation team introduced feature flags as a way of introducing new functionality or breaking changes alongside bundled tools updates. Feature flags will be documented in the release notes and Chef Workstation App tool.
+The Chef Workstation team introduced feature flags as a way of introducing new functionality or breaking changes alongside bundled tool updates. The Chef Workstation team will document feature flags in the release notes and Chef Workstation App tool.
 
-This change gives us the ability to change human-centric tools more rapidly than strict adherence to SemVer allowed us to. We will not break major tool flows (except in the scope of a feature flag) but rather we want users to always stay up to date on the latest release and consume iterative updates to their tooling.
+This change gives us the ability to change human-centric tools more rapidly than strict adherence to SemVer allowed us to. We will not break major tool flows (except in the scope of a feature flag) but rather we want users to always stay up-to-date on the latest release and consume iterative updates to their tooling.
 
 ## Breaking Changes
 
@@ -26,7 +26,7 @@ The embedded git client has been updated to 2.26.2 to resolve [CVE-2019-1348](ht
 
 Chef Infra Client has been updated to Chef 16 which adds tons of features while reducing size on disk by 30%. 
 
-Additionall `chef run` has been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Specify a YAML recipe in the same way you would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`).
+Additionally, `chef run` has been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`).
 
 See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details.
 
@@ -36,14 +36,13 @@ Chef InSpec has been updated to 4.18.108 which adds support for gem sources othe
 
 ### Ruby 2.7
 
-Chef Workstation's ruby installation has been updated to from Ruby 2.6 to Ruby 2.7, which includes many features available for use in resources and libraries.
+Chef Workstation's ruby installation has been updated from Ruby 2.6 to Ruby 2.7, which includes many features available for use in resources and libraries.
 
 See https://medium.com/rubyinside/whats-new-in-ruby-2-7-79c98b265502 for details on many of the new features.
 
 ### Gems
 
 * bcrypt-pbkdf 1.1.0.rc1 - Fixes support for ed25519 keys in Train, which supports InSpec and the `chef` command line.
-* 
 
 ### Push Jobs Client
 
