@@ -12,7 +12,7 @@ This change gives us the ability to change human-centric tools more rapidly than
 
 ### Foodcritic removal
 
-Foodcritic has been removed from Chef Workstation. Users should instead use `cookstyle` for their cookbook static code analysis.
+Foodcritic has been removed from Chef Workstation. Users should instead use `cookstyle` for their cookbook static code analysis. See the [blog post](https://blog.chef.io/goodbye-foodcritic/) for more details.
 
 ## Security Updates
 
@@ -22,26 +22,28 @@ The embedded git client has been updated to 2.26.2 to resolve [CVE-2019-1348](ht
 
 ## Updated Components
 
-### Ruby 2.7
-
-* Bundler 2
-* Rake 13
-
 ### Chef Infra Client 16
 
-Chef Infra Client has been updated to Chef 15 with **8** new resources, target mode prototype functionality, `ed25519` SSH key support, and more. See the [Chef Infra Client 15 Release Notes ](https://github.com/chef/chef/blob/master/RELEASE_NOTES.md#chef-infra-client-150293) for more details.
+Chef Infra Client has been updated to Chef 16 which adds tons of features while reducing size on disk by 30%. 
+
+Additionall `chef run` has been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Specify a YAML recipe in the same way you would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`).
+
+See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details.
 
 ### Inspec 4.18.108
 
-Chef InSpec has been updated to 4.3.2 which includes the new InSpec AWS resource pack with **59** new AWS resources, multi-region support, and named credentials support. This release also includes support for auditing systems that use `ed25519` SSH keys.
+Chef InSpec has been updated to 4.18.108 which adds support for gem sources other than Rubygems.org and adds extended support to the `virtualization` resources. See the Release Notes[1](https://discourse.chef.io/t/chef-inspec-4-18-104-released/16904)[2](https://discourse.chef.io/t/chef-inspec-4-18-108-released/16998) for more details.
 
-### YAML recipes
+### Ruby 2.7
 
-`chef run` has been updated to add support for YAML based recipes.
+Chef Workstation's ruby installation has been updated to from Ruby 2.6 to Ruby 2.7, which includes many features available for use in resources and libraries.
+
+See https://medium.com/rubyinside/whats-new-in-ruby-2-7-79c98b265502 for details on many of the new features.
 
 ### Gems
 
 * bcrypt-pbkdf 1.1.0.rc1 - Fixes support for ed25519 keys in Train, which supports InSpec and the `chef` command line.
+* 
 
 ### Push Jobs Client
 
