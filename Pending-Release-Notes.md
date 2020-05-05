@@ -26,7 +26,7 @@ The embedded git client has been updated to 2.26.2 to resolve [CVE-2019-1348](ht
 
 Chef Infra Client has been updated to Chef 16 which adds tons of features while reducing size on disk by 30%. 
 
-Additionally, `chef-run` and `chef install` have been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`).
+Additionally, `chef-run` and `chef` have been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`, `chef install`, etc.).
 
 See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details.
 
