@@ -49,7 +49,7 @@ Fauxhai has been updated from 7.6 to 8.1. Fauxhai is the engine that provides Ch
 * SUSE 11.4 / 12.1 / 12.2
 * Ubuntu 17.10
 
-### Chef InSpec 4.18.108
+### Chef InSpec 4.18.111
 
 Chef InSpec has been updated from 4.18.100 to 4.18.108. This update includes the following fixes and improvements:
 
@@ -64,21 +64,23 @@ The Chef CLI has been updated from 2.0 to 2.0.10. This fixes `chef update` to pr
 
 ### Test Kitchen
 
-#### Test Kitchen
+Test Kitchen itself has been updated to from 2.4.0 to 2.5.0. This release includes support for Ohai plugins stored in the `ohai` directory of cookbooks and also resolves failures using the PowerShell provisioner. Thanks [@SAPDanJoe](https://github.com/SAPDanJoe) and [@alanghartJC](https://github.com/alanghartJC) for these improvements.
 
-Test Kitchen has been updated to from 2.4.0 to 2.5.0. This release includes support for Ohai plugins stored in the `ohai` directory of cookbooks and also resolves failures using the PowerShell provisioner.
+#### Kitchen AzureRM
 
-#### Kitchen Azurerm
+The Kitchen AzureRM driver was updated from 0.15.1 to 1.0. This release includes several fixes that fixed failures running the driver. It also includes support for Azure Marketplace plans and Managed Service Identity (MSI). Thanks [@jasonwbarnett](https://github.com/jasonwbarnett), [@zanecodes](https://github.com/zanecodes), [@albertvaka](https://github.com/albertvaka), and [@KSerrania](https://github.com/KSerrania) for these improvements.
 
-The Kitchen AzureRM driver was updated from 0.15.1 to 1.0. This release includes several fixes that fixed failures running the driver. It also includes support for Azure Marketplace plans and Managed Service Identity (MSI).
+#### Kitchen Hyper-V
+
+The Kitchen Hyper-V has been updated from 0.5.3 to 0.5.4 which resolves failures getting the default VM Switch if there were spaces in the name. Thanks [@kdoores](http://github.com/kdoores) for this improvement.
 
 #### Kitchen DigitalOcean
 
-The Kitchen DigitalOcean drive has been updated from 0.10.5 to 0.10.6. This release adds slugs for RHEL 8 / Fedora 31 support and updates the default instance memory size to be a 1GB.
+The Kitchen DigitalOcean drive has been updated from 0.10.5 to 0.10.6. This release adds slugs for RHEL 8 / Fedora 31 support and updates the default instance memory size to be a 1GB. Thanks [@zmaupin](https://github.com/zmaupin) and [@tolland](https://github.com/tolland) for these improvements.
 
 #### Kitchen EC2
 
-The Kitchen EC2 driver has been updated from 3.3 to 3.4. This release lets the driver cleanly exit if the test instance was destroyed outside of the Test Kitchen run, either by automation or in the console.
+The Kitchen EC2 driver has been updated from 3.3 to 3.5. This release lets the driver cleanly exit if the test instance was destroyed outside of the Test Kitchen run, either by automation or in the console. Test Kitchen will also now select the subnet with the most available IPs to better distribute systems across multiple AZs. Thanks [@bdwyertech](http://github.com/bdwyertech) and [@kamaradclimber](http://github.com/kamaradclimber) for these improvements.
 
 #### Kitchen InSpec
 
@@ -87,6 +89,10 @@ The Kitchen InSpec verifier has been updated to allow setting Chef InSpec plugin
 #### Kitchen vCenter
 
 The Kitchen vCenter driver has been updates from 2.6.4 to 2.7.0 which adds the ability to define transformations for VM IPs that are used in 1:1 NAT environments. This release also includes improved fallback for DC lookups to use methods that may work with less privileged users. Thanks [@tecracer-theinen](https://github.com/tecracer-theinen) and [@jasonwbarnett](https://github.com/jasonwbarnett) for these improvements.
+
+#### Kitchen Dokken
+
+The Kitchen Dokken driver has been updated from 2.8.1 to 2.9.0. This release adds a new provisioning configuration `clean_dokken_sandbox` to allow not cleaning up the Chef Infra and Test Kitchen files between converges to speed up repeatedly converging systems. This defaults to true which maintains the existing behavior. Thanks [@chrisUsick](https://github.com/chrisUsick)
 
 ### Knife Plugins
 
