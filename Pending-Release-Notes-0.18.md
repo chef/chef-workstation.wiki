@@ -112,7 +112,9 @@ Knife EC2 has been updated from 1.0.32 to 1.0.36 which resolves failures bootstr
 
 ### Git
 
-Git was updated from 2.24.1 to 2.26.2 to fix CVE-2020-11008 and CVE-2020-5260.
+Git was updated from 2.24.1 to 2.26.2 to resolves the following CVEs:
+  - [CVE-2020-5260](https://www.ruby-lang.org/en/news/2020/03/31/heap-exposure-in-socket-cve-2020-5260/): Heap exposure vulnerability in the socket library
+  - [CVE-2020-11008](https://www.ruby-lang.org/en/news/2020/03/31/heap-exposure-in-socket-cve-2020-11008/): Heap exposure vulnerability in the socket library
 
 ### Ruby
 
