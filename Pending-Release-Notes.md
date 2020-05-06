@@ -22,7 +22,7 @@ The embedded git client has been updated to 2.26.2 to resolve [CVE-2019-1348](ht
 
 ### Rake
 
-Rake has been updated to 13.0.1 to resolve [CVE-2020-8130](https://github.com/advisories/GHSA-jppv-gw3r-w3q8).
+Rake was updated from 12.3.2 to 13.0.1 to resolve [CVE-2020-8130](https://github.com/advisories/GHSA-jppv-gw3r-w3q8).
 
 ## Updated Components
 
