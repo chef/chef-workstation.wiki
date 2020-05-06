@@ -108,16 +108,22 @@ Knife Azure was updated from 2.0.13 to 2.0.17, which resolves issues loading plu
 
 Knife EC2 has been updated from 1.0.32 to 1.0.36 which resolves failures bootstrapping nodes in classic EC2 and avoids attempting to bootstrap nodes using private DNS which may not be accessible from the node running the bootstrap command.
 
-# Security Updates
+## Security Updates
 
-## Git
+### Git
 
 Git was updated from 2.24.1 to 2.26.2 to fix CVE-2020-11008 and CVE-2020-5260.
 
-## Ruby
+### Ruby
 
-Ruby was updated from 2.6.5 to 2.6.6 to resolve CVE-2020-10663 and CVE-2020-10933.
+Ruby has been updated from 2.6.5 to 2.6.6 to resolve the following CVEs:
 
-## libarchive
+  - [CVE-2020-16255](https://www.ruby-lang.org/en/news/2020/03/19/json-dos-cve-2020-10663/): Unsafe Object Creation Vulnerability in JSON (Additional fix)
+  - [CVE-2020-10933](https://www.ruby-lang.org/en/news/2020/03/31/heap-exposure-in-socket-cve-2020-10933/): Heap exposure vulnerability in the socket library
 
-libarchive was updated from 3.4.0 to 3.4.2 to resolve CVE-2019-19221 and CVE-2020-9308.
+### libarchive
+
+libarchive has been updated from 3.4.0 to 3.4.2 to resolve multiple security vulnerabilities including the following CVEs:
+
+  - [CVE-2019-19221](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-19221): archive_wstring_append_from_mbs in archive_string.c has an out-of-bounds read because of an incorrect mbrtowc or mbtowc call
+  - [CVE-2020-9308](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-9308): archive_read_support_format_rar5.c in libarchive before 3.4.2 attempts to unpack a RAR5 file with an invalid or corrupted header
