@@ -63,7 +63,19 @@ See https://medium.com/rubyinside/whats-new-in-ruby-2-7-79c98b265502 for details
 
 TODO
 
-## Platform Support
+## Windows 10 Packages
 
-Chef Workstation packages are now validated on Windows 10.
+Chef Workstation packages are now created for Windows 10! See the [Workstation Downloads Page](https://downloads.chef.io/chef-workstation) for a complete list of platforms we produce packages for.
+
+## Updates to Homebrew Cask
+
+We moved Chef Workstation out of our custom tap and into the [core](https://github.com/Homebrew/homebrew-cask/pull/81618) homebrew casks. If you use Homebrew to keep your Chef Workstation version updated you will need to run the following:
+
+```
+brew update
+brew cask uninstall chef-workstation
+brew cask install chef-workstation
+```
+
+The `uninstall` command removes chef-workstation from our custom tap (previously installed with `brew cask install chef/chef/chef-workstation`) which allows the `install` command to install it from the list of core homebrew casks.
 
