@@ -14,6 +14,10 @@ This change gives us the ability to change human-centric tools more rapidly than
 
 Foodcritic has been removed from Chef Workstation. Users should instead use `cookstyle` for their cookbook static code analysis. See the [blog post](https://blog.chef.io/goodbye-foodcritic/) for more details.
 
+### chef-sugar removal
+
+TODO
+
 ## Security Updates
 
 ### Git
