@@ -24,6 +24,19 @@ TODO
 
 The embedded git client has been updated to 2.26.2 to resolve [CVE-2019-1348](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-11008).
 
+### OpenSSL
+
+OpenSSL was updated from 1.0.2u to 1.0.2v with the following message:
+> *) Implemented coordinate blinding for the generic implementations of both
+binary and prime elliptic curves to avoid leaking bits of the scalar and,
+potentially, bug attacks. A group of security researchers and
+cryptographers from academia and industry, listed below, reported a
+successful cache timing attack in OpenSSL 1.0.2u against specific prime and
+binary curves whose order or field length is close to a word boundary. They
+also provided the fix. This attack does not fit the OpenSSL threat model
+and so no CVE is assigned, but a fix is implemented nonetheless.
+[Diego F. Aranha, Akira Takahashi, Mehdi Tibouchi, Yuval Yarom]
+
 ### Rake
 
 Rake was updated from 12.3.2 to 13.0.1 to resolve [CVE-2020-8130](https://github.com/advisories/GHSA-jppv-gw3r-w3q8).
