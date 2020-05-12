@@ -12,7 +12,7 @@ This change gives us the ability to change human-centric tools more rapidly than
 
 ### chef-sugar removal
 
-Most of the helpers that chef-sugar introduced have been [included](https://docs.chef.io/release_notes/#cloud-helpers) in Chef Infra Client, and chef-sugar has stopped being included in Chef Infra Client. It should not be necessary to include the chef-sugar gem or cookbook on a node, therefore we stopped including it in Chef Workstation.
+With the introduction of chef-utils in Chef Infra Client 15 we now ship nearly 100 of the most important helpers from chef-sugar directly in the Chef Infra Client. Including these helpers is the right thing to do for users, and makes them easier to maintain. Now that this functionality is included, users no longer need to install the chef-sugar gem, or use the chef-sugar cookbook, and congruently we have removed it from Chef Workstation.
 
 ## Security Updates
 
