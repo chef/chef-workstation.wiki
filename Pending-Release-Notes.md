@@ -38,23 +38,19 @@ Rake was updated from 12.3.2 to 13.0.1 to resolve [CVE-2020-8130](https://github
 
 ### Chef Infra Client 16
 
-Chef Infra Client has been updated to Chef 16 which adds tons of features while reducing size on disk by 30%. 
+Chef Infra Client has been updated to Chef 16 which adds tons of features. See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details.
 
-Additionally, `chef-run` and `chef` have been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`, `chef install`, etc.).
+Additionally, 
 
-See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details.
+### Chef executables
+
+`chef-run` and `chef` have been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`, `chef install`, etc.).
+
+`chef generate cookbook` has also been updated to use the latest CentOS and Ubuntu releases in Test Kitchen and ChefSpec configuration files.
 
 ### Cookstyle 6.4
 
 Cookstyle has been updated from 6.3.4 to 6.4.4. This new release includes an updated RuboCop engine which includes a large number of autocorrection improvements and bug fixes. It also enables a `ChefModernize/FoodcriticComments`, encouraging users to migrate off Foodcritic, as well as documenting the target Chef version for each cop.
-
-### knife-acl removal
-
-The knife-acl plugin was moved into Chef Infra Client 16 and a separate plugin is no longer needed.
-
-### Ohai 16
-
-Ohai has been updated from 15.9.1 to 16.1.1. This adds new plugins for reading selinux, interrupts, and IPC information. It also updates the filesystem2, azure metadata, NIC, and DMI plugins.
 
 ### Ruby 2.7
 
@@ -74,9 +70,9 @@ See https://medium.com/rubyinside/whats-new-in-ruby-2-7-79c98b265502 for details
 Knife Azure has been updated from 2.0.17 to 3.0.0. This update adds support for Ruby 2.7 and Chef Infra Client 16.
 -->
 
-## Windows 10 Packages
+## Windows 10
 
-Chef Workstation packages are now created for Windows 10! See the [Workstation Downloads Page](https://downloads.chef.io/chef-workstation) for a complete list of platforms we produce packages for.
+Our Windows 10 Chef Workstation packages now receive an additional layer of testing to ensure they function as expected.
 
 ## Updates to Homebrew Cask
 
@@ -84,11 +80,10 @@ We moved Chef Workstation out of our custom tap and into the [core](https://gith
 
 ```
 brew update
-brew cask uninstall chef-workstation
-brew cask install chef-workstation
+brew cask reinstall chef-workstation
 ```
 
-The `uninstall` command removes chef-workstation installed from our custom tap (previously installed with `brew cask install chef/chef/chef-workstation`) which allows the following `install` command to install it from the list of core homebrew casks.
+The `reinstall` command removes chef-workstation installed from our custom tap (previously installed with `brew cask install chef/chef/chef-workstation`) installs it from the list of core homebrew casks.
 
 
 
