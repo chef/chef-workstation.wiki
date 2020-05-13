@@ -1,18 +1,18 @@
 ## Major Version Change
 
-Starting with this release, Chef Workstation is switching to a date-based versioning scheme. The major number represents the year, the minor number represents the month, and the patch number represents the build number. For example `20.5.111` would refer to the May 2020 release at build number 111.
+Starting with this release, Chef Workstation is switching to a date-based versioning scheme. The major number represents the year, the minor number represents the month, and the patch number represents the build number. For example, `20.5.111` would refer to the May 2020 release at build number 111.
 
-We decided to switch to a date-based version because Chef Workstation is a collection of tools meant to be used by humans and not machines. Dates are easier to communicate about and reference, whereas SemVer is easier to convey API changes and backward-incompatible changes.
+We decided to switch to a date-based version because Chef Workstation is a collection of tools meant to be used by humans and not machines. Dates are easier to relate and reference, whereas SemVer is easier to convey API changes and backward-incompatible changes.
 
 The Chef Workstation team introduced feature flags as a way of introducing new functionality or breaking changes alongside bundled tool updates. The Chef Workstation team will document feature flags in the release notes and Chef Workstation App tool.
 
-This change gives us the ability to change human-centric tools more rapidly than strict adherence to SemVer allowed us to. We will not break major tool flows (except in the scope of a feature flag) but rather we want users to always stay up-to-date on the latest release and consume iterative updates to their tooling.
+This change gives us the ability to change human-centric tools more rapidly than strict adherence to SemVer allowed us to. We will not break major tool flows (except in the scope of a feature flag), but rather we want users to always stay up-to-date on the latest release and consume iterative updates to their tooling.
 
 ## Breaking Changes
 
 ### chef-sugar removal
 
-With the introduction of chef-utils in Chef Infra Client 15 we now ship nearly 100 of the most important helpers from chef-sugar directly in the Chef Infra Client. Including these helpers is the right thing to do for users, and makes them easier to maintain. Now that this functionality is included, users no longer need to install the chef-sugar gem, or use the chef-sugar cookbook, and congruently we have removed it from Chef Workstation.
+With the introduction of chef-utils in Chef Infra Client 15, we now ship nearly 100 of the most important helpers from chef-sugar directly in Chef Infra Client. Including these helpers is the right thing to do for users, and makes them easier to maintain. Now that this functionality is included, users no longer need to install the chef-sugar gem or use the chef-sugar cookbook, and congruently we have removed it from Chef Workstation.
 
 ## Security Updates
 
@@ -38,13 +38,11 @@ Rake was updated from 12.3.2 to 13.0.1 to resolve [CVE-2020-8130](https://github
 
 ### Chef Infra Client 16
 
-Chef Infra Client has been updated to Chef 16 which adds tons of features. See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details.
-
-Additionally, 
+Chef Infra Client has been updated to Chef 16 which adds tons of features. See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details. 
 
 ### Chef executables
 
-`chef-run` and `chef` have been updated to add support for YAML based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`, `chef install`, etc.).
+`chef-run` and `chef` have been updated to add support for YAML-based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`, `chef install`, etc.).
 
 `chef generate cookbook` has also been updated to use the latest CentOS and Ubuntu releases in Test Kitchen and ChefSpec configuration files.
 
@@ -72,18 +70,18 @@ Knife Azure has been updated from 2.0.17 to 3.0.0. This update adds support for 
 
 ## Windows 10
 
-Our Windows 10 Chef Workstation packages now receive an additional layer of testing to ensure they function as expected.
+Our Windows 10 Chef Workstation packages now receive an additional layer of testing to ensure that they function as expected.
 
 ## Updates to Homebrew Cask
 
-We moved Chef Workstation out of our custom tap and into the [core](https://github.com/Homebrew/homebrew-cask/pull/81618) homebrew casks. If you use Homebrew to keep your Chef Workstation version updated you will need to run the following:
+We moved Chef Workstation out of our custom tap and into the [core](https://github.com/Homebrew/homebrew-cask/pull/81618) Homebrew casks. If you use Homebrew to keep your Chef Workstation version updated, you will need to run the following:
 
 ```
 brew update
 brew cask reinstall chef-workstation
 ```
 
-The `reinstall` command removes chef-workstation installed from our custom tap (previously installed with `brew cask install chef/chef/chef-workstation`) installs it from the list of core homebrew casks.
+The `reinstall` command removes chef-workstation if it was installed from our custom tap (previously installed with `brew cask install chef/chef/chef-workstation`), and installs it from the list of core Homebrew casks.
 
 
 
