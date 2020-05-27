@@ -34,6 +34,26 @@ and so no CVE is assigned, but a fix is implemented nonetheless.
 
 Rake was updated from 12.3.2 to 13.0.1 to resolve [CVE-2020-8130](https://github.com/advisories/GHSA-jppv-gw3r-w3q8).
 
+## Upgrade Lab
+
+Chef Upgrade Lab is a new process guide for upgrading nodes from legacy Chef Infra Client 12 to current Chef Infra Client 16 using a powerful set of new tools.
+
+### Upgrade Lab Guide
+
+The [Upgrade Lab Guide](https://docs.chef.io/workstation/upgrade_lab/) teaches users how to leverage the new tools in Chef Workstation to upgrade their older Chef Infra installations to the latest version. Users will learn how to query their existing infrastructure to identity a single node to upgrade, capture the state of that node to a local development workstation, iterate locally on cookbook changes to support the latest version of Chef Infra Client, deploy the updated cookbook to a new Chef Infra Server instance, and finally upgrade the installed version of Chef Infra Client on the node.
+
+### The new `report` command
+
+Use the new `chef report` command to analyze a Chef Infra Server and quickly get insight into which nodes and cookbooks are best suited for upgrading. The `chef report nodes` command lists all nodes on the server and describes which cookbooks are used by each node. The `chef report cookbooks` command lists cookbooks and the nodes that consume them, and can even analyse the cookbooks using `cookstyle` to look for potential upgrade issues in the recipes!
+
+### The new `capture` command
+
+`chef capture` is a powerful interactive CLI experience that analyzes a single node on the Chef Infra Server, then helps you locate the cookbooks it consumes, downloads the node data, and even creates a local Test Kitchen configuration. This enables you to start upgrading your cookbooks while running Chef Infra Client in a local virtual machine for rapid development.
+
+### VSCode Integration
+
+As you iterate on your cookbooks, you can make your changes directly in Visual Studio Code assisted by the Chef Infra Extension. It provides code completion and integration with cookstyle, including auto-correction of recipe code issues. 
+
 ## Updated Components
 
 ### Chef Infra Client 16
