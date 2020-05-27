@@ -38,7 +38,16 @@ Rake was updated from 12.3.2 to 13.0.1 to resolve [CVE-2020-8130](https://github
 
 ### Chef Infra Client 16
 
-Chef Infra Client has been updated to Chef 16 which adds tons of features. See the [Chef Infra Client 16 Release Notes ](https://docs.chef.io/release_notes/#whats-new-in-160) for more details. 
+Chef Infra Client has been updated to Chef 16. This release adds tons of new features and improvements, including these highlights:
+
+* Cookbook authors can now [write](https://docs.chef.io/release_notes/#yaml-recipes) simple recipes in YAML.
+* New resources for setting the client to run on an interval using native system schedulers.
+* New `windows_security_policy` and `windows_user_privlidge` resources.
+* Resource partials allow you to define reusable portions of code that can be included in multiple custom resources.
+* Built-in support for Chef Vault, so no need to depend on the `chef-vault` cookbook or gem.
+* Up to 33% smaller on disk! Faster performance on Windows!
+
+See the [Chef Infra Client 16 Release Notes](https://docs.chef.io/release_notes/#whats-new-in-160) for details on all the great new features and improvements, as well as breaking changes.
 
 ### Chef executables
 
@@ -48,25 +57,13 @@ Chef Infra Client has been updated to Chef 16 which adds tons of features. See t
 
 ### Cookstyle 6.4
 
-Cookstyle has been updated from 6.3.4 to 6.4.4. This new release includes an updated RuboCop engine which includes a large number of autocorrection improvements and bug fixes. It also enables a `ChefModernize/FoodcriticComments`, encouraging users to migrate off Foodcritic, as well as documenting the target Chef version for each cop.
+Cookstyle has been updated from 6.3.4 to 6.5.3. This new release includes an updated RuboCop engine which includes a large number of autocorrection improvements and bug fixes. It also enables a `ChefModernize/FoodcriticComments`, encouraging users to migrate off Foodcritic, as well as documenting the target Chef version for each cop.
 
 ### Ruby 2.7
 
-Chef Workstation's ruby installation has been updated from Ruby 2.6 to Ruby 2.7, which includes many features available for use in resources and libraries.
+Chef Workstation's ruby installation has been updated from Ruby 2.6 to Ruby 2.7.1, which includes many features available for use in resources and libraries.
 
 See https://medium.com/rubyinside/whats-new-in-ruby-2-7-79c98b265502 for details on many of the new features.
-
-<!--
-### Test Kitchen Plugins
-
-#### 
-
-### Knife Plugins
-
-#### Knife Azure 3.0
-
-Knife Azure has been updated from 2.0.17 to 3.0.0. This update adds support for Ruby 2.7 and Chef Infra Client 16.
--->
 
 ## Windows 10
 
