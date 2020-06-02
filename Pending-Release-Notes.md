@@ -65,7 +65,7 @@ Chef Infra Client has been updated to Chef 16. This release adds tons of new fea
 * New `windows_security_policy` and `windows_user_privlidge` resources.
 * Resource partials allow you to define reusable portions of code that can be included in multiple custom resources.
 * Built-in support for Chef Vault, so no need to depend on the `chef-vault` cookbook or gem.
-* Up to 33% smaller on disk! Faster performance on Windows!
+* Improved performance on Windows systems.
 
 See the [Chef Infra Client 16 Release Notes](https://docs.chef.io/release_notes/#whats-new-in-160) for details on all the great new features and improvements, as well as breaking changes.
 
