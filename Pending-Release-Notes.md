@@ -75,9 +75,9 @@ See the [Chef Infra Client 16 Release Notes](https://docs.chef.io/release_notes/
 
 `chef generate cookbook` has also been updated to use the latest CentOS and Ubuntu releases in Test Kitchen and ChefSpec configuration files.
 
-### Cookstyle 6.4
+### Cookstyle 6.7
 
-Cookstyle has been updated from 6.3.4 to 6.5.3. This new release includes an updated RuboCop engine which includes a large number of autocorrection improvements and bug fixes. It also enables a `ChefModernize/FoodcriticComments`, encouraging users to migrate off Foodcritic, as well as documenting the target Chef version for each cop.
+Cookstyle has been updated from 6.3.4 to 6.7.3. This new release includes 8 new Chef Infra cookbook cops as well as an updated RuboCop engine which includes a large number of autocorrection improvements and bug fixes. It also enables a `ChefModernize/FoodcriticComments`, encouraging users to migrate off Foodcritic and includes improved Chef Infra Client version documentation for each cop.
 
 ### Ruby 2.7
 
