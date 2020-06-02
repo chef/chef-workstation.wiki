@@ -1,6 +1,6 @@
 ## Major Version Change
 
-Starting with this release, Chef Workstation is switching to a date-based versioning scheme. The major number represents the year, the minor number represents the month, and the patch number represents the build number. For example, `20.5.111` would refer to the May 2020 release at build number 111.
+Starting with this release, Chef Workstation is switching to a date-based versioning scheme. The major number represents the year, the minor number represents the month, and the patch number represents the build number. For example, `20.6.111` would refer to the June 2020 release at build number 111.
 
 We decided to switch to a date-based version because Chef Workstation is a collection of tools meant to be used by humans and not machines. Dates are easier to relate and reference, whereas SemVer makes it easier to convey API changes and backward-incompatible changes.
 
