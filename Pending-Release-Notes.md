@@ -19,3 +19,8 @@ The `knife boostrap` command has been updated with several fixes and improvement
 ## chef CLI
 
 The chef CLI's `chef generate cookbook` command has been updated to generate a more complete `chefignore` file.
+
+## Platform Packages
+
+- Debian 8 packages are no longer being produced as Debian 8 is now end-of-life.
+- We now produce Windows 8 packages
