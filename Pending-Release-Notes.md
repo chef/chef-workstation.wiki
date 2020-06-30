@@ -41,7 +41,7 @@ The `knife boostrap` command has been updated with several fixes and improvement
 
 ### knife-tidy
 
-Knife Tidy has been updated from 2.0.12 to 2.0.15 which adds support for a `--keep-versions` command line flag. Specifying this keeps a minimum number of versions of each cookbook and defaults to `0`.
+Knife Tidy has been updated from 2.0.12 to 2.1.0 which adds support for a `--keep-versions` command line flag. Specifying this keeps a minimum number of versions of each cookbook and defaults to `0`.
 
 ### net-ssh
 
