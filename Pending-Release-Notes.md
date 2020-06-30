@@ -6,7 +6,7 @@ The chef CLI's `chef generate cookbook` command has been updated to generate a m
 
 ### Chefspec
 
-Chefspec was updated from 9.1 to 9.2 which now supports cookbooks that include ohai plugins in the 'ohai' directory. It also adds support for Chef 16's `after_resoruce`.
+Chefspec was updated from 9.1 to 9.2 which now supports cookbooks that include ohai plugins in the 'ohai' directory. It also adds support for Chef 16's `after_resource`.
 
 ### Cookstyle
 
@@ -32,7 +32,7 @@ Inspec was updated from 4.19 to 4.21. This new release includes the following im
 
 ### knife bootstrap
 
-The `knife boostrap` command has been updated with several fixes and improvements
+The `knife bootstrap` command has been updated with several fixes and improvements
 
 - knife bootstrap will now warn when bootstrapping a system using a validation key. Users should instead use validatorless bootstrapping with - knife bootstrap which generates node and client keys using the client key of the user bootstrapping the node. This method is far more secure as an org-wide validation key does not need to be distributed or rotated. Users can switch to validatorless bootstrapping by removing any validation_key entries in their config.rb (knife.rb) file.
 - Resolved an error bootstrapping Linux nodes from Windows hosts
