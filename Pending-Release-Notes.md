@@ -2,7 +2,7 @@
 
 ### Habitat CLI
 
-Starting in this release, Chef Workstation will include the Habitat CLI (`hab`). Our goal is for Chef Workstation to be the 1 package users need to manage their entire Chef Software infrastructure. 
+Starting in this release, Chef Workstation will include the Habitat CLI (`hab`). Our goal is to make Chef Workstation the one package that users need to manage their entire Chef Software infrastructure.
 
 If you have an existing `hab` installed in `/usr/bin` or `/usr/local/bin` we recommend removing that executable. Chef Workstation will rename it to `hab.orig` if it is present. However, Chef Workstation will not affect anything in an existing `/hab` folder. This folder includes keys, `.hart` packages, and service definitions. New `hab` releases will be included in future versions of Chef Workstation as they become available.
 
