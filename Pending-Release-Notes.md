@@ -2,9 +2,9 @@
 
 ### .chef Home Directory
 
-The first time the `chef` command is run it checks for the presence of the `~/.chef` directory. If it does not exist `chef` creates it. Some tools included in Chef Workstation raise an error if that directory does not exist so we are attempting to add more safeguards to ensure it exists.
+The first time you execute the `chef` command, it checks for the presence of the `~/.chef` directory. If it does not exist, `chef` creates it. Some tools included in Chef Workstation raise an error if that directory does not exist, so we are attempting to add more safeguards to ensure that it does.
 
-### Habitat version reporting
+### Habitat Version Reporting
 
 `chef -v` output has been updated to display the included Habitat version. We also updated the Chef Workstation App to include the Habitat version on the 'About' page.
 
@@ -26,23 +26,23 @@ We took a hard look at many of the terms we've historically used throughout the 
 
 Existing configuration options will continue to function for now, but will raise a deprecation warning and will be removed entirely from a future release of Chef Infra Client.
 
-This release includes the new `windows_firewall_profile` resource as well as updates 8 existing resources. It also includes improvements to `knife`. See the [release notes](https://docs.chef.io/release_notes/#whats-new-in-16338) for full details!
+This release includes the new `windows_firewall_profile` resource and updates eight existing resources. It also includes improvements to `knife`. See the [release notes](https://docs.chef.io/release_notes/#whats-new-in-16338) for full details!
 
-This update resolves failures negotiating protocol versions with the Chef Infra Server. It also improves log output on Windows systems in the hostname resource and adds support to the `archive_file` resource for pzstd compressed files.
+This update resolves failures from negotiating protocol versions with the Chef Infra Server. It also improves log output on Windows systems in the `hostname` resource and adds support to the `archive_file` resource for pzstd compressed files.
 
 ### Cookstyle
 
-Cookstyle has been updated from 6.12.6 to 6.14.7. This release includes 7 new cops, including ones to modernize resource writing and cleanup `macos_userdefaults` usage.
+Cookstyle has been updated from 6.12.6 to 6.14.7. This release includes seven new cops, including ones to modernize resource writing and clean up `macos_userdefaults` usage.
 
-### Inspec
+### Chef InSpec
 
-Inspec has been updated from 4.21.3 to 4.22.1. This release includes the following improvements:
+InSpec has been updated from 4.21.3 to 4.22.1. This release includes the following improvements:
 
-* The `=` character is now allowed for command line inputs
-* `apt-cdrom` repositories are now skipped when parsing out the list of apt repositories
-* Faulty profiles are now reported instead of causing a crash
-* Errors are no longer logged to stdout with the `html2` reporter
-* macOS Big Sur is now correctly identified as macOS
+* The `=` character is now allowed for command line inputs.
+* `apt-cdrom` repositories are now skipped when parsing out the list of apt repositories.
+* Faulty profiles are now reported instead of causing a crash.
+* Errors are no longer logged to stdout with the `html2` reporter.
+* macOS Big Sur is now correctly identified as macOS.
 
 ### knife-opc
 
@@ -50,8 +50,8 @@ Inspec has been updated from 4.21.3 to 4.22.1. This release includes the followi
 
 ### Test Kitchen
 
-Test Kitchen has been updated from 2.5.3 to 2.5.4. This update rolls back a change we introduced around fixing `root_path` usage. We're going to take another stab at fixing this and will include that in the next version of Chef Workstation.
+Test Kitchen has been updated from 2.5.3 to 2.5.4. This update rolls back a change we introduced around fixing `root_path` usage. We are going to take another stab at fixing this and will include that in the next version of Chef Workstation.
 
 #### kitchen-vcenter
 
-kitchen-vcenter has been updated from 2.7.0 to 2.7.8. This release adds the ability to customize the guest OS, as well as supporting data centers stored in folders. It also updates the vsphere interface gem (`rbvmomi`) to the latest major release.
+kitchen-vcenter has been updated from 2.7.0 to 2.7.8. This release adds the ability to customize the guest OS as well as supporting data centers stored in folders. It also updates the vSphere interface gem (`rbvmomi`) to the latest major release.
