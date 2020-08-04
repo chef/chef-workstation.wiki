@@ -30,6 +30,15 @@ This release includes the new `windows_firewall_profile` resource and updates ei
 
 This update resolves failures from negotiating protocol versions with the Chef Infra Server. It also improves log output on Windows systems in the `hostname` resource and adds support to the `archive_file` resource for pzstd compressed files.
 
+#### Knife Improvements
+
+* Ctrl-C can now be used to exit knife even when being prompted for input.
+* `knife bootstrap` will now properly error if attempting to bootstrap an AIX system using an account with an expired password.
+* `knife profile` commands will no longer error if an invalid profile was previously set.
+* The `-o` flag for `knife cookbook upload` can now be used on Windows systems.
+* `knife ssh` now once again accepts legacy DSS host keys although we highly recommend upgrading to a more secure key algorithm if possible.
+* Several changes were made to knife to that may prevent intermittent failures running cookbook commands
+
 ### Cookstyle
 
 Cookstyle has been updated from 6.12.6 to 6.14.7. This release includes seven new cops, including ones to modernize resource writing and clean up `macos_userdefaults` usage.
