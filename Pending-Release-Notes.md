@@ -1,10 +1,57 @@
-Tim: hey heads up I'm looking at merging knife-windows into the chef codebase in the release after next of Chef Infra Client (16.4). This will include some internal refactoring, the removal of a command we've marked deprecated for several years, and it will rename one of the winrm commands. That'll need to get noted in the release notes for the next Workstation and the knife-windows dependency can get dropped
-
-## New Features
--
 ## Improvements
--
-## Bug Fixes
--
-## Backward Incompatibilities
--
+
+### .chef Home Directory
+
+The first time the `chef` command is run it checks for the presence of the `~/.chef` directory. If it does not exist `chef` creates it. Some tools included in Chef Workstation raise an error if that directory does not exist so we are attempting to add more safeguards to ensure it exists.
+
+### Habitat version reporting
+
+`chef -v` output has been updated to display the included Habitat version. We also updated the Chef Workstation App to include the Habitat version on the 'About' page.
+
+### Chef Infra Client
+
+Chef Infra Client has been updated from 16.2.73 to 16.3.45.
+
+We took a hard look at many of the terms we've historically used throughout the Chef Infra Client configuration sub-system and came to the realization that we weren't living up to the words of our [Community Code of Conduct](https://community.chef.io/code-of-conduct/). From the code of conduct: "Be careful in the words that you choose. Be kind to others. Practice empathy". Terms such as blacklist and sanity don't meet that bar so we've chosen to rename these configuration options:
+
+* `automatic_attribute_blacklist` -> `blocked_automatic_attributes`
+* `default_attribute_blacklist` -> `blocked_default_attributes`
+* `normal_attribute_blacklist` -> `blocked_normal_attributes`
+* `override_attribute_blacklist` -> `blocked_override_attributes`
+* `automatic_attribute_whitelist` -> `allowed_automatic_attributes`
+* `default_attribute_whitelist` -> `allowed_default_attributes`
+* `normal_attribute_whitelist` -> `allowed_normal_attributes`
+* `override_attribute_whitelist` -> `allowed_override_attributes`
+* `enforce_path_sanity` -> `enforce_default_paths`
+
+Existing configuration options will continue to function for now, but will raise a deprecation warning and will be removed entirely from a future release of Chef Infra Client.
+
+This release includes the new `windows_firewall_profile` resource as well as updates 8 existing resources. It also includes improvements to `knife`. See the [release notes](https://docs.chef.io/release_notes/#whats-new-in-16338) for full details!
+
+This update resolves failures negotiating protocol versions with the Chef Infra Server. It also improves log output on Windows systems in the hostname resource and adds support to the `archive_file` resource for pzstd compressed files.
+
+### Cookstyle
+
+Cookstyle has been updated from 6.12.6 to 6.14.7. This release includes 7 new cops, including ones to modernize resource writing and cleanup `macos_userdefaults` usage.
+
+### Inspec
+
+Inspec has been updated from 4.21.3 to 4.22.1. This release includes the following improvements:
+
+* The `=` character is now allowed for command line inputs
+* `apt-cdrom` repositories are now skipped when parsing out the list of apt repositories
+* Faulty profiles are now reported instead of causing a crash
+* Errors are no longer logged to stdout with the `html2` reporter
+* macOS Big Sur is now correctly identified as macOS
+
+### knife-opc
+
+`knife-opc` has been updated from 0.4.4 to 0.4.6. This release fixes hydrate errors raised when running `knife opc user edit USERNAME`.
+
+### Test Kitchen
+
+Test Kitchen has been updated from 2.5.3 to 2.5.4. This update rolls back a change we introduced around fixing `root_path` usage. We're going to take another stab at fixing this and will include that in the next version of Chef Workstation.
+
+#### kitchen-vcenter
+
+kitchen-vcenter has been updated from 2.7.0 to 2.7.8. This release adds the ability to customize the guest OS, as well as supporting data centers stored in folders. It also updates the vsphere interface gem (`rbvmomi`) to the latest major release.
