@@ -9,7 +9,7 @@ Cookstyle has been updated from 6.14.7 to 6.15.5. This updates the Rubocop engin
 
 ### Chef InSpec
 
-InSpec has been updated from 4.22.1 to 4.22.8. This release adds a new `sensitive` parameter to mysql and postgres sessions that, when enabled, shows `REDACTED` in the command output. Thank you @fzipi!
+InSpec has been updated from 4.22.1 to 4.22.8. This release adds a new `sensitive` parameter to mysql and postgres sessions that, when enabled, shows `REDACTED` in the command output. Thank you [@fzipi](https://github.com/fzipi)!
 
 ### kitchen-vagrant
 
