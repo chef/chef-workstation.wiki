@@ -5,7 +5,7 @@
 Chef Infra Client has been updated from 16.3.45 to 16.4.38. This release resolves an issue with `knife bootstrap` that prevented bootstrapping Windows nodes from a non-Windows Workstation. It also updates 8 resources built-in resources.
 ### Cookstyle
 
-Cookstyle has been updated from 6.14.7 to 6.15.5. This updates the Rubocop engine to 0.89. This new release also enables several new Ruby cops that were relevant to cookbook design and disables several naming and code length cops that were not useful for cookbook code.
+Cookstyle has been updated from 6.14.7 to 6.15.5. This updates the Rubocop engine to 0.89. This new release also enabled several new Ruby cops that were helpful in writing quality cookbooks and disabled several naming and code length cops that were not helpful when writing cookbooks.
 
 ### Chef InSpec
 
@@ -20,6 +20,12 @@ kitchen-vagrant has been updated from 1.6.1 to 1.7.0. This release adds new `box
 Markdown Lint (`mdl`) has been updated from 0.9.0 to 0.10.0. This release updates Dockerfile to work with modern mdl, updates the minimum version of kramdown, and updates the minimum version of Rubocop to consume security fixes.
 
 ### Fauxhai
+
+https://github.com/chefspec/fauxhai/blob/master/CHANGELOG.md#v830-2020-08-13
+
+### chef-vault
+
+https://github.com/chef/chef-vault/blob/master/CHANGELOG.md#v406-2020-08-13
 
 ## Security
 
