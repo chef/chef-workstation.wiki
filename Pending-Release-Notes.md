@@ -2,8 +2,7 @@
 
 ### Chef Infra Client
 
-Chef Infra Client has been updated from 16.3.45 to 16.4.38. This release resolves an issue with `knife bootstrap` that prevented bootstrapping Windows nodes from a non-Windows Workstation. It also updates 8 resources and fixes a regression in running the `osx_profile` resource on macOS 10.15.
-
+Chef Infra Client has been updated from 16.3.45 to 16.4.38. This release resolves an issue with `knife bootstrap` that prevented bootstrapping Windows nodes from a non-Windows Workstation. It also updates 8 resources built-in resources.
 ### Cookstyle
 
 Cookstyle has been updated from 6.14.7 to 6.15.5. This updates the Rubocop engine to 0.89 and enables some new cops that we find useful while disabling some we do not find useful.
