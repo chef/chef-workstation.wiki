@@ -19,6 +19,8 @@ kitchen-vagrant has been updated from 1.6.1 to 1.7.0. This release adds new `box
 
 Markdown Lint (`mdl`) has been updated from 0.9.0 to 0.10.0. This release updates Dockerfile to work with modern mdl, updates the minimum version of kramdown, and updates the minimum version of Rubocop to consume security fixes.
 
+### Fauxhai
+
 ## Security
 
 ### CA Root Certificates
