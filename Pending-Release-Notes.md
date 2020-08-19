@@ -21,11 +21,11 @@ Markdown Lint (`mdl`) has been updated from 0.9.0 to 0.10.0. This release update
 
 ### Fauxhai
 
-https://github.com/chefspec/fauxhai/blob/master/CHANGELOG.md#v830-2020-08-13
+Fauxhai has been updated to 8.3.1 providing updated mocked Ohai platform data for use with ChefSpec. This release adds Debian 9.12 data, updates all Ubuntu releases to the latest patch releases, and updates CentOS 8 to be the 8.2 release. This release also deprecates several of the older platform versions so you may start to see additional platform deprecation warnings when running ChefSpec. To avoid these deprecations in the future make sure to specify just the major version of the platform when writing ChefSpec. For example, use Debian "10" instead of "10.3" to always use the latest version of Debian 10 data.
 
 ### chef-vault
 
-https://github.com/chef/chef-vault/blob/master/CHANGELOG.md#v406-2020-08-13
+Chef-vault has been updated to 4.0.6 to resolve errors when running some knife vault` commands.
 
 ## Security
 
