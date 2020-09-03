@@ -24,7 +24,7 @@ Chef Vault has been updated from 4.0.6 to 4.0.11. This release raises a warning 
 
 ### Cookstyle
 
-Cookstyle has been updated from 6.15.5 to 6.16.9. This release makes Cookstyle 16% faster, while also improving detection in many existing Chef cops. The RuboCop engine that powers Cookstyle has been updated to 0.90 with improvements to greatly speed up autocorrection while consuming less memory.
+Cookstyle has been updated from 6.15.5 to 6.16.10. This release makes Cookstyle 16% faster, while also improving detection in many existing Chef cops. The RuboCop engine that powers Cookstyle has been updated to 0.90 with improvements to greatly speed up autocorrection while consuming less memory. This release also fixes an issue where Cookstyle was not detecting invalid Ruby syntax.
 
 ### Chef InSpec
 
