@@ -23,22 +23,22 @@ Chef Vault has been updated from 4.0.6 to 4.0.11. This release raises a warning 
 
 ### Cookstyle
 
-Cookstyle has been updated from 6.15.5 to 6.16.9. This release makes Cookstyle 16% faster and more reliable. Rubocop has been updated to 0.90 which means many cops no longer have to detect issues twice in order to autocorrect, allowing for faster autocorrection with less memory usage.
+Cookstyle has been updated from 6.15.5 to 6.16.9. This release makes Cookstyle 16% faster, while also improving detection in many existing Chef cops. The RuboCop engine that powers Cookstyle has been updated to 0.90 with improvements to greatly speed up autocorrection while consuming less memory.
 
-### InSpec
+### Chef InSpec
 
-InSpec has been updated from 4.22.8 to 4.22.22. This release includes new `windows_firewall` and `windows_firewall_rule` resources, a `junit2` reporter, as well as numerous bug fixes and improvements.
+Chef InSpec has been updated from 4.22.8 to 4.22.22. This release includes new `windows_firewall` and `windows_firewall_rule` resources, a `junit2` reporter, as well as numerous bug fixes and improvements.
 
 ### Kitchen AzureRM
 
 Kitchen AzureRM has been updated from 1.0.0 to 1.2.0. This release includes:
-* Add support for deletion or preservation of resource group tags with a new `destroy_explicit_resource_group_tags` config that defaults to true ([@StylusEaterChef](https://github.com/StylusEaterChef))
-* Update the default password we generate to be 25 characters to avoid failures on newer Windows releases ([@StylusEaterChef](https://github.com/StylusEaterChef))
-* Multiple README and documentation fixes ([@StylusEaterChef](https://github.com/StylusEaterChef), [@Vasu1105](https://github.com/Vasu1105), [@jasonwbarnett](https://github.com/jasonwbarnett))
+* Support for deletion or preservation of resource group tags with a new `destroy_explicit_resource_group_tags` config that defaults to true
+* Default password generation has been increased to 25 characters to avoid failures on newer Windows releases
+* Multiple README and documentation fixes. Thanks [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ### Kitchen vCenter
 
-Kitchen vCenter has been updated from 2.7.9 to 2.7.12. This release allows folders to support nested paths ([cattywampus](https://github.com/cattywampus))
+Kitchen vCenter has been updated from 2.7.9 to 2.7.12. This release allows storing the images created by Test Kitchen in nested folders. Thanks [@cattywampus](https://github.com/cattywampus)!
 
 ## Platform Packages
 
