@@ -1,5 +1,9 @@
 ## Improvements
 
+### FIPS support
+
+Starting with this release we added FIPS support for Chef Workstation. This includes support for all the Ruby based tools (`knife`, `chef-client`, `kitchen`, etc.) but does not include support for some of our newer tools (Chef Workstation App, Upgrade Lab flow).
+
 ### Chef Infra Client
 
 Chef Infra Client has been updated from 16.4.38 to 16.4.41. This release:
