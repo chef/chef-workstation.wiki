@@ -2,20 +2,21 @@
 
 ### FIPS support
 
-Starting with this release we added FIPS support for Chef Workstation. This includes support for all the Ruby based tools (`knife`, `chef-client`, `kitchen`, etc.) but does not include support for some of our newer tools (Chef Workstation App, Upgrade Lab flow).
+Starting with this release, we added FIPS support for Chef Workstation. This includes support for all the Ruby-based tools, such as `knife`, `chef-client`, and `kitchen`, but does not include support for some of our newer tools, such as the Chef Workstation App and the Upgrade Lab flow.
 
 ### Chef Infra Client
 
 Chef Infra Client has been updated from 16.4.38 to 16.4.41. This release:
-* Resolves an error that would prevent ipaddress detection on Windows hosts
-* Fixed failures running the knife configure command
-* Refactored the timezone resource to properly load the existing timezone value in order to improve logging and the data exposed to Automate/handlers.
+
+- Resolves an error that would prevent ipaddress detection on Windows hosts
+- Fixes failures running the knife configure command
+- Refactors the `timezone` resource to properly load the existing timezone value in order to improve logging, and the data exposed to Chef Automate and handlers.
 
 ### chef-run
 
-`chef-run` has been updated to add support for YAML-based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`).
+`chef-run` has been updated to add support for YAML-based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a Ruby recipe, such as `chef run target chef_repo/recipes/my_recipe.yml`.
 
-NOTE: We incorrectly said we released this feature in Chef Workstation 20.6.62 but I did not pull in the updated dependency 😢
+NOTE: We incorrectly said we released this feature in Chef Workstation 20.6.62, but the updated dependency was not pulled for that release. 😢
 
 ### Chef Vault
 
@@ -32,9 +33,10 @@ Chef InSpec has been updated from 4.22.8 to 4.22.22. This release includes new `
 ### Kitchen AzureRM
 
 Kitchen AzureRM has been updated from 1.0.0 to 1.2.0. This release includes:
-* Support for deletion or preservation of resource group tags with a new `destroy_explicit_resource_group_tags` config that defaults to true
-* Default password generation has been increased to 25 characters to avoid failures on newer Windows releases
-* Multiple README and documentation fixes. Thanks [@jasonwbarnett](https://github.com/jasonwbarnett)!
+
+- Support for deletion or preservation of resource group tags with a new `destroy_explicit_resource_group_tags` config that defaults to `true`
+- Default password generation increased to 25 characters to avoid failures on newer Windows releases
+- Multiple README and documentation fixes. Thanks [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ### Kitchen vCenter
 
@@ -42,4 +44,4 @@ Kitchen vCenter has been updated from 2.7.9 to 2.7.12. This release allows stori
 
 ## Platform Packages
 
-* We now produce MacOS 11.0 (Big Sur) packages for Chef Workstation
+- We now produce macOS Big Sur (11.0) packages for Chef Workstation
