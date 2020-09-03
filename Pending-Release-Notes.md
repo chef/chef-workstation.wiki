@@ -11,7 +11,7 @@ Chef Infra Client has been updated from 16.4.38 to 16.4.41. This release:
 * Fixed failures running the knife configure command
 * Refactored the timezone resource to properly load the existing timezone value in order to improve logging and the data exposed to Automate/handlers.
 
-### `chef-run`
+### chef-run
 
 `chef-run` has been updated to add support for YAML-based recipes introduced in Chef Infra Client 16. Users can specify a YAML recipe in the same way that they would normally specify a ruby recipe (`chef run target chef_repo/recipes/my_recipe.yml`).
 
