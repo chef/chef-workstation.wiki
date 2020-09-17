@@ -35,6 +35,10 @@ Cookstyle has been updated from 6.16.10 to 6.17.7. This release includes 4 new c
 
 InSpec has been updated from 4.22.22 to 4.23.4. This release includes a `--no-diff` CLI option to suppress diff output for textual tests, a `--sort_results_by` CLI option to sort control output, and implements a sensitive mechanism to hide sensitive output.
 
+### kitchen-dokken
+
+The `kitchen-dokken` gem has been updated from 2.10.0 to 2.11.0. This release works with a newer Docker API and is Ruby 2.7 compatible.
+
 ### kitchen-inspec
 
 The `kitchen-inspec` gem has been updated from 2.0.0 to 2.2.1. This release includes the ability to disable input caching in InSpec.
