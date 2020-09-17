@@ -6,7 +6,7 @@ https://www.openssl.org/news/secadv/20200909.txt
 
 ```
 Changes between 1.0.2v and 1.0.2w [9 Sep 2020]
-  *) Due to the Raccoon attack static "DH" ciphersuites have been moved to the
+  *) Due to the Raccoon attack static "DH" cipher suites have been moved to the
      "weak-ssl-ciphers" list. Support for the "weak-ssl-ciphers" is not compiled
      in by default. Support can be added by configuring OpenSSL at compile time
      with the "enable-weak-ssl-ciphers" option.
@@ -14,7 +14,7 @@ Changes between 1.0.2v and 1.0.2w [9 Sep 2020]
      (CVE-2020-1968)
      [Matt Caswell]
   *) As a response to the Raccoon attack (CVE-2020-1968) the option
-     SSL_OP_SINGLE_ECDH_USE has been made the default and mandaotry (i.e. you
+     SSL_OP_SINGLE_ECDH_USE has been made the default and mandatory (i.e. you
      cannnot turn it off). This means that ephemeral ECDH secrets are never
      reused across TLS connections. While Raccoon only affects DH (not ECDH)
      this change has been made as a precautionary measure.
@@ -31,9 +31,9 @@ Recently we received reports that `chef.exe` was triggering users' anti-virus so
 
 Cookstyle has been updated from 6.16.10 to 6.17.7. This release includes 4 new cops to help identify more deprecations between Chef Infra Client 12 and 13. It also includes several minor performance and memory usage improvements to speed up Cookstyle scans.
 
-### InSpec
+### Chef InSpec
 
-InSpec has been updated from 4.22.22 to 4.23.4. This release includes a `--no-diff` CLI option to suppress diff output for textual tests, a `--sort_results_by` CLI option to sort control output, and implements a sensitive mechanism to hide sensitie output.
+InSpec has been updated from 4.22.22 to 4.23.4. This release includes a `--no-diff` CLI option to suppress diff output for textual tests, a `--sort_results_by` CLI option to sort control output, and implements a sensitive mechanism to hide sensitive output.
 
 ### kitchen-inspec
 
@@ -47,4 +47,4 @@ The `kitchen-vcenter` gem has been updated from 2.7.12 to 2.8.0. This release in
 
 ### Test Kitchen
 
-Test Kitchen has been updated from 2.7.0 to 2.8.0. This release fixes a bug when trying to use concurrency. Some plugins did not support concurrency and would raise an exception when ran concurrently. Plugins now run concurrently by default and known non-concurrent ones are being marked as such. In this case, that plugin will run serially. For example, the InSpec verifier is not concurrent. If used with the AWS provisioner the machines would be created in parallel but verified serially.
+Test Kitchen has been updated from 2.7.0 to 2.8.0. This release fixes a bug when trying to use concurrency. Some plugins did not support concurrency and would raise an exception when run concurrently. Plugins now run concurrently by default and known non-concurrent ones are being marked as such. In this case, that plugin will run serially. For example, the InSpec verifier is not concurrent. If used with the AWS provisioner the machines would be created in parallel but verified serially.
