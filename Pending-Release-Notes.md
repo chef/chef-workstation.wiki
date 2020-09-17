@@ -47,6 +47,10 @@ The `kitchen-inspec` gem has been updated from 2.0.0 to 2.2.1. This release incl
 
 The `kitchen-vcenter` gem has been updated from 2.7.12 to 2.8.0. This release includes the ability to enable IP customization using DHCP.
 
+## Performance Improvements
+
+We made updates to the `kitchen-azurerm` and various knife gems to autoload dependencies. This should reduce the startup time of these gems by not trying to load a gazillion files on program startup. If these performance improvements function well we plan to continue rolling this autoloading pattern to more gems to continue performance improvements.
+
 ## Bug Fixes
 
 ### Test Kitchen
