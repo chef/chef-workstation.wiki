@@ -41,7 +41,7 @@ The `kitchen-dokken` gem has been updated from 2.10.0 to 2.11.0. This release wo
 
 ### kitchen-inspec
 
-The `kitchen-inspec` gem has been updated from 2.0.0 to 2.2.1. This release includes the ability to disable input caching in InSpec.
+The `kitchen-inspec` gem has been updated from 2.0.0 to 2.2.1. This release includes the ability to disable input caching in InSpec, as well as a fix for using the `junit` reporter under Test Kitchen.
 
 ### kitchen-vcenter
 
@@ -55,4 +55,4 @@ We made updates to `kitchen-azurerm` and various knife gems to autoload dependen
 
 ### Test Kitchen
 
-Test Kitchen has been updated from 2.7.0 to 2.8.0. This release fixes a bug when trying to use concurrency. Some plugins did not support concurrency and would raise an exception when run concurrently. Plugins now run concurrently by default and known non-concurrent ones are being marked as such. In this case, that plugin will run serially. For example, the InSpec verifier is not concurrent. If used with the AWS provisioner the machines would be created in parallel but verified serially.
+Test Kitchen has been updated from 2.7.0 to 2.8.0. This release fixes a bug when trying to use concurrency. Some plugins did not support concurrency and would raise an exception when run concurrently. Plugins now run concurrently by default and known non-concurrent ones are being marked as such. In this case, that plugin will run serially. For example, the InSpec verifier is not concurrent. If used with the AWS driver (for example) the machines would be created in parallel but verified serially. 
