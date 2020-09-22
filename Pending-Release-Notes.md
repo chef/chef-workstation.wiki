@@ -2,30 +2,26 @@
 
 ### OpenSSL 1.0.2w
 
-https://www.openssl.org/news/secadv/20200909.txt
-
-```
-Changes between 1.0.2v and 1.0.2w [9 Sep 2020]
-  *) Due to the Raccoon attack static "DH" cipher suites have been moved to the
-     "weak-ssl-ciphers" list. Support for the "weak-ssl-ciphers" is not compiled
-     in by default. Support can be added by configuring OpenSSL at compile time
-     with the "enable-weak-ssl-ciphers" option.
-     This is not recommended.
-     (CVE-2020-1968)
-     [Matt Caswell]
-  *) As a response to the Raccoon attack (CVE-2020-1968) the option
-     SSL_OP_SINGLE_ECDH_USE has been made the default and mandatory (i.e. you
-     cannnot turn it off). This means that ephemeral ECDH secrets are never
-     reused across TLS connections. While Raccoon only affects DH (not ECDH)
-     this change has been made as a precautionary measure.
-     [Matt Caswell]
-```
+OpenSSL has been updated to 1.0.2w which includes a fix for [CVE-2020-1968](https://cve.mitre.org/cgi-bin/cvename.cgi?name=2020-1968).
 
 ### False Positive `chef.exe` Malware Detection
 
 Recently we received reports that `chef.exe` was triggering users' anti-virus software. We confirmed that we are shipping the latest security patches that we can and are not shipping malware to users. This is a false positive and we submitted a report as such to Microsoft. They corrected their security definitions and are no longer marking `chef.exe` as malware. We also submitted a false positive report to McAfee but have yet to hear back from them.
 
 ## Improvements
+
+### Chef Infra Client
+
+Chef Infra Client has been updated from 16.4.41 to 16.5.64. This release includes two new resources, updates to 10 existing resources, and the following CLI improvements:
+
+* The client license acceptance logic has been improved to provide helpful error messages when an incorrect value is passed and to accept license values in any text case.
+* A new `chef-client` process exit code of 43 has been added to signal that an invalid configuration was specified. Thanks [@NaomiReeves ](https://github.com/NaomiReeves)!
+* The `knife ssh` command no longer hangs when connecting to Windows nodes over SSH.
+* The `knife config` commands have been renamed to make them shorter and table output has been improved:
+    * `knife config get-profile` -> `knife config use`
+    * `knife config use-profile [NAME]` -> `knife config use [NAME]`
+    * `knife config list-profiles` -> `knife config list`
+    * `knife config get` -> `knife config show`
 
 ### Cookstyle
 
