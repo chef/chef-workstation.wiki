@@ -6,7 +6,9 @@ OpenSSL has been updated to 1.0.2w which includes a fix for [CVE-2020-1968](http
 
 ### False Positive `chef.exe` Malware Detection
 
-Recently we received reports that `chef.exe` was triggering users' anti-virus software. We confirmed that we are shipping the latest security patches that we can and are not shipping malware to users. This is a false positive and we submitted a report as such to Microsoft. They corrected their security definitions and are no longer marking `chef.exe` as malware. We also submitted a false positive report to McAfee but have yet to hear back from them.
+Recently we received reports that `chef.exe` was triggering users' anti-virus software. We confirmed that we are shipping the latest security patches that we can and are not shipping malware to users. This is a false positive and we submitted a report as such to Microsoft. They corrected their security definitions and are no longer marking `chef.exe` as malware. If you get errors trying to run the `chef` command in PowerShell or have issues starting the Chef Workstation shell shortcut, most likely Windows Defender already quarantined your `chef.exe` executable. You can either un-quarantine that file or reinstall Chef Workstation to fix this issue.
+
+We also submitted a false positive report to McAfee but have yet to hear back from them.
 
 ## Improvements
 
