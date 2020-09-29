@@ -52,7 +52,7 @@ The `kitchen-inspec` plugin has been updated from 2.0.0 to 2.2.1. This release i
 
 ### kitchen-vcenter
 
-The `kitchen-vcenter` gem has been updated from 2.7.12 to 2.8.0. This release includes the ability to enable IP customization using DHCP.
+The `kitchen-vcenter` gem has been updated from 2.7.12 to 2.8.2. This release includes the ability to enable IP customization using DHCP as well as minor performance improvements.
 
 ## Performance Improvements
 
