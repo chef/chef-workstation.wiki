@@ -14,7 +14,7 @@ We also submitted a false positive report to McAfee but have yet to hear back fr
 
 ### Chef Infra Client
 
-Chef Infra Client has been updated from 16.4.41 to 16.5.64. This release includes two new resources, updates to 10 existing resources, and the following CLI improvements:
+Chef Infra Client has been updated from 16.4.41 to 16.5.77. This release includes two new resources, updates to 10 existing resources, and the following CLI improvements:
 
 * The client license acceptance logic has been improved to provide helpful error messages when an incorrect value is passed and to accept license values in any text case.
 * A new `chef-client` process exit code of 43 has been added to signal that an invalid configuration was specified. Thanks [@NaomiReeves ](https://github.com/NaomiReeves)!
@@ -27,11 +27,11 @@ Chef Infra Client has been updated from 16.4.41 to 16.5.64. This release include
 
 ### Cookstyle
 
-Cookstyle has been updated from 6.16.10 to 6.17.7. This release includes 4 new cops to help identify more deprecations between Chef Infra Client 12 and 13. It also includes several minor performance and memory usage improvements to speed up Cookstyle scans.
+Cookstyle has been updated from 6.16.10 to 6.19.5. This release includes 8 new Chef Infra cops and 12 new Ruby cops to help you identify deprecations and invalid code in your cookbooks. It also includes several performance and memory usage improvements to speed up Cookstyle scans.
 
 ### Chef InSpec
 
-InSpec has been updated from 4.22.22 to 4.23.4. This release includes a `--no-diff` CLI option to suppress diff output for textual tests, a `--sort_results_by` CLI option to sort control output, and implements a sensitive mechanism to hide sensitive output.
+InSpec has been updated from 4.22.22 to 4.23.11. This release includes a `--no-diff` CLI option to suppress diff output for textual tests, a `--sort_results_by` CLI option to sort control output, and implements a sensitive mechanism to hide sensitive output.
 
 ### kitchen-dokken
 
@@ -47,7 +47,7 @@ The `kitchen-vcenter` gem has been updated from 2.7.12 to 2.8.0. This release in
 
 ## Performance Improvements
 
-We made updates to `kitchen-azurerm` and various knife gems to autoload dependencies. This should reduce the startup time of these gems by not trying to load a gazillion files on program startup. If these performance improvements function well, we plan to continue rolling this autoloading pattern to more gems to continue performance improvements.
+We made updates to `kitchen-azurerm` and Chef Infra Client, various knife gems to autoload dependencies. This should reduce the startup time of these gems by not trying to load a gazillion files on program startup. If these performance improvements function well, we plan to continue rolling this autoloading pattern to more gems to continue performance improvements.
 
 ## Bug Fixes
 
