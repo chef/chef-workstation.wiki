@@ -34,6 +34,23 @@ Cookstyle has been updated from 6.16.10 to 6.19.5. This release includes 8 new C
 
 InSpec has been updated from 4.22.22 to 4.23.11. This release includes a `--no-diff` CLI option to suppress diff output for textual tests, a `--sort_results_by` CLI option to sort control output, and implements a sensitive mechanism to hide sensitive output.
 
+### knife-opc
+
+The `knife-opc` plugin has been updated from 0.4.6 to 0.4.7. This release includes a new `--all-info` flag for use with the `knife opc user list` command. This flag provides additional details on each listed user.
+
+```
+antima_gupta:
+  display_name: Antima Gupta
+  email:        agupta@example.com
+  first_name:   Antima
+  last_name:    Gupta
+pivotal:
+  display_name: Chef Server Superuser
+  email:        root@localhost.localdomain
+  first_name:   Chef
+  last_name:    Server
+```
+
 ### kitchen-azurerm
 
 The `kitchen-azurerm` plugin has been updated from 1.2.0 to 1.4.0. This release includes multiple bug fixes as well as a new `use_fqdn_hostname` config option that forces using the instance's FQDN for all communication. 
