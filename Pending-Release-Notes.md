@@ -34,17 +34,17 @@ Cookstyle has been updated from 6.16.10 to 6.19.5. This release includes 8 new C
 
 InSpec has been updated from 4.22.22 to 4.23.11. This release includes a `--no-diff` CLI option to suppress diff output for textual tests, a `--sort_results_by` CLI option to sort control output, and implements a sensitive mechanism to hide sensitive output.
 
+### kitchen-azurerm
+
+The `kitchen-azurerm` plugin has been updated from 1.2.0 to 1.4.0. This release includes multiple bug fixes as well as a new `use_fqdn_hostname` config option that forces using the instance's FQDN for all communication. 
+
 ### kitchen-dokken
 
-The `kitchen-dokken` plugin has been updated from 2.10.0 to 2.11.0. This release works with a newer Docker API and is Ruby 2.7 compatible.
+The `kitchen-dokken` plugin has been updated from 2.10.0 to 2.11.0. This release works with newer Docker API releases and resolves Ruby 2.7 compatibility warnings.
 
 ### kitchen-inspec
 
 The `kitchen-inspec` plugin has been updated from 2.0.0 to 2.2.1. This release includes the ability to disable input caching in InSpec, as well as a fix for using the `junit` reporter under Test Kitchen.
-
-### `kitchen-azurerm` plugin has been updated from 1.2.0 to 1.4.0. This release includes multiple bug fixes as well as a new `use_fqdn_hostname` config option that forces using the instance's FQDN for all communication. 
-
-The 
 
 ### kitchen-vcenter
 
