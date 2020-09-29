@@ -36,7 +36,7 @@ InSpec has been updated from 4.22.22 to 4.23.11. This release includes a `--no-d
 
 ### knife-opc
 
-The `knife-opc` plugin has been updated from 0.4.6 to 0.4.7. This release includes a new `--all-info` flag for use with the `knife opc user list` command. This flag provides additional details on each listed user.
+The `knife-opc` plugin has been updated from 0.4.6 to 0.4.7. This release includes a new `--all-info` flag for use with the `knife opc user list` command. This flag provides additional details on each listed user:
 
 ```
 antima_gupta:
