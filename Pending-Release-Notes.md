@@ -2,13 +2,13 @@
 
 ### OpenSSL 1.0.2w
 
-OpenSSL has been updated to 1.0.2w which includes a fix for [CVE-2020-1968](https://cve.mitre.org/cgi-bin/cvename.cgi?name=2020-1968).
+OpenSSL has been updated to 1.0.2w, which includes a fix for [CVE-2020-1968](https://cve.mitre.org/cgi-bin/cvename.cgi?name=2020-1968).
 
 ### False Positive `chef.exe` Malware Detection
 
 Recently we received reports that `chef.exe` was triggering users' anti-virus software. We confirmed that we are shipping the latest security patches that we can and are not shipping malware to users. This is a false positive and we submitted a report as such to Microsoft. They corrected their security definitions and are no longer marking `chef.exe` as malware. If you get errors trying to run the `chef` command in PowerShell or have issues starting the Chef Workstation shell shortcut, most likely Windows Defender already quarantined your `chef.exe` executable. You can either un-quarantine that file or reinstall Chef Workstation to fix this issue.
 
-We also submitted a false positive report to McAfee but have yet to hear back from them.
+We also submitted a false positive report to McAfee, but have yet to hear back from them.
 
 ## Improvements
 
@@ -28,7 +28,7 @@ Chef Infra Client has been updated from 16.4.41 to 16.5.77. This release include
 
 ### Cookstyle
 
-Cookstyle has been updated from 6.16.10 to 6.19.5. This release includes 8 new Chef Infra cops and 12 new Ruby cops to help you identify deprecations and invalid code in your cookbooks. It also includes several performance and memory usage improvements to speed up Cookstyle scans.
+Cookstyle has been updated from 6.16.10 to 6.19.5. This release includes eight new Chef Infra cops and twelve new Ruby cops to help you identify deprecations and invalid code in your cookbooks. It also includes several performance and memory usage improvements to speed up Cookstyle scans.
 
 ### Chef InSpec
 
@@ -53,7 +53,7 @@ pivotal:
 
 ### kitchen-azurerm
 
-The `kitchen-azurerm` plugin has been updated from 1.2.0 to 1.4.0. This release includes multiple bug fixes as well as a new `use_fqdn_hostname` config option that forces using the instance's FQDN for all communication. 
+The `kitchen-azurerm` plugin has been updated from 1.2.0 to 1.4.0. This release includes multiple bug fixes, as well as a new `use_fqdn_hostname` config option that forces using the instance's FQDN for all communication. 
 
 ### kitchen-dokken
 
@@ -69,7 +69,7 @@ The `kitchen-inspec` plugin has been updated from 2.0.0 to 2.2.1. This release i
 
 ### kitchen-vcenter
 
-The `kitchen-vcenter` gem has been updated from 2.7.12 to 2.8.2. This release includes the ability to enable IP customization using DHCP as well as minor performance improvements.
+The `kitchen-vcenter` gem has been updated from 2.7.12 to 2.8.2. This release includes the ability to enable IP customization using DHCP, as well as minor performance improvements.
 
 ## Performance Improvements
 
@@ -83,4 +83,4 @@ The `chef install` command will no longer fail if a `Policyfile.lock.json` file 
 
 ### Test Kitchen
 
-Test Kitchen has been updated from 2.6.0 to 2.7.2. This release fixes a bug when trying to use concurrency. Some plugins did not support concurrency and would raise an exception when run concurrently. Plugins now run concurrently by default and known non-concurrent ones are being marked as such. In this case, that plugin will run serially. For example, the InSpec verifier is not concurrent. If used with the AWS driver (for example) the machines would be created in parallel but verified serially. 
+Test Kitchen has been updated from 2.6.0 to 2.7.2. This release fixes a bug when trying to use concurrency. Some plugins did not support concurrency and would raise an exception when run concurrently. Plugins now run concurrently by default, and known non-concurrent ones are being marked as such. In this case that plugin will run serially. For example, the InSpec verifier is not concurrent. If used with the AWS driver (for example) the machines would be created in parallel but verified serially. 
