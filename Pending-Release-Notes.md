@@ -52,6 +52,10 @@ We made updates to `kitchen-azurerm` and Chef Infra Client, various knife gems t
 
 ## Bug Fixes
 
+### Chef CLI
+
+The `chef install` command will no longer fail if a `Policyfile.lock.json` file exists, but no `Policyfile.rb` exists.
+
 ### Test Kitchen
 
 Test Kitchen has been updated from 2.6.0 to 2.7.1. This release fixes a bug when trying to use concurrency. Some plugins did not support concurrency and would raise an exception when run concurrently. Plugins now run concurrently by default and known non-concurrent ones are being marked as such. In this case, that plugin will run serially. For example, the InSpec verifier is not concurrent. If used with the AWS driver (for example) the machines would be created in parallel but verified serially. 
