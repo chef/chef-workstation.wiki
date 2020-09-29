@@ -36,11 +36,15 @@ InSpec has been updated from 4.22.22 to 4.23.11. This release includes a `--no-d
 
 ### kitchen-dokken
 
-The `kitchen-dokken` gem has been updated from 2.10.0 to 2.11.0. This release works with a newer Docker API and is Ruby 2.7 compatible.
+The `kitchen-dokken` plugin has been updated from 2.10.0 to 2.11.0. This release works with a newer Docker API and is Ruby 2.7 compatible.
 
 ### kitchen-inspec
 
-The `kitchen-inspec` gem has been updated from 2.0.0 to 2.2.1. This release includes the ability to disable input caching in InSpec, as well as a fix for using the `junit` reporter under Test Kitchen.
+The `kitchen-inspec` plugin has been updated from 2.0.0 to 2.2.1. This release includes the ability to disable input caching in InSpec, as well as a fix for using the `junit` reporter under Test Kitchen.
+
+### `kitchen-azurerm` plugin has been updated from 1.2.0 to 1.4.0. This release includes multiple bug fixes as well as a new `use_fqdn_hostname` config option that forces using the instance's FQDN for all communication. 
+
+The 
 
 ### kitchen-vcenter
 
