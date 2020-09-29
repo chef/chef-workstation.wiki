@@ -42,6 +42,10 @@ The `kitchen-azurerm` plugin has been updated from 1.2.0 to 1.4.0. This release 
 
 The `kitchen-dokken` plugin has been updated from 2.10.0 to 2.11.0. This release works with newer Docker API releases and resolves Ruby 2.7 compatibility warnings.
 
+### kitchen-ec2
+
+The `kitchen-ec2` plugin has been updated from 3.7.1 to 3.7.2. This release now avoids beta releases of Red Hat when searching for AMIs to converge.
+
 ### kitchen-inspec
 
 The `kitchen-inspec` plugin has been updated from 2.0.0 to 2.2.1. This release includes the ability to disable input caching in InSpec, as well as a fix for using the `junit` reporter under Test Kitchen.
