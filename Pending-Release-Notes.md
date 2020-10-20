@@ -8,7 +8,7 @@ Ruby has been updated to 2.7.2, which includes a fix for [CVE-2020-25613](https:
 
 Chef Infra Client has been updated from 16.5.77 to 16.6.14. This release adds support for Microsoft's `pwsh` (commonly known as PowerShell Core) in addition to its previous support for `PowerShell`. The `powershell_script` resource includes a new `interpreter` property that accepts either `powershell` or `pwsh`, the `powershell_out` and `powershell_exec` custom resource helpers have been updated with a new argument that accepts either `:pwsh` or `:powershell`, and the `powershell_exec` helper now supports the 32-bit version of Windows.
 
-This release also improves the Target Mode feature by converting the majority of Ohai plugins to run remotely, adds a new `chef_client_config` resource, and fixed various bugs.
+This release also improves the Target Mode feature by converting the majority of Ohai plugins to run remotely, adds a new `chef_client_config` resource, and fixes various bugs.
 
 ### Cookstyle
 
