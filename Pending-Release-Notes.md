@@ -4,7 +4,7 @@ Ruby has been updated to 2.7.2, which includes a fix for [CVE-2020-25613](https:
 
 ## Improvements
 
-Install time on Windows reduced by 2/3!
+Install times on Windows systems are now 2.5x faster.
 
 ### Chef Workstation Powershell Shortcut
 
