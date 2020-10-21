@@ -36,7 +36,10 @@ The ChefDeprecations/UseYamlDump cop detects cookbooks that use the .to_yaml met
 
 The `kitchen-ec2` gem has been updated from 3.7.2 to 3.8.0. This release allows multiple IP addresses to be specified when creating a security group and fixes a bug when creating spot instances.
 
-
 ### Kitchen Dokken
 
 The `kitchen-dokken` gem has been updated from 2.11.0 to 2.11.1 This release improves how kitchen-dokken determines if containers are available for connections.
+
+### knife-ec2
+
+The `knife-ec2` plugin has been updated from 2.0.4 to 2.0.6. This release fixes an error that would occur when using the `--server-connect-attribute private_ip_address` flag.
