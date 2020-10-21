@@ -22,15 +22,15 @@ Cookstyle has been updated from 6.19.5 to 6.21.1. This release includes an updat
 
 #### Lint/RedundantSafeNavigation
 
-The Lint/RedundantSafeNavigation cop detects redundant save navigation operators in order to simplify code. For example attrs&.respond_to?(:[]) can be simplified to just attrs.respond_to?(:[]) because respond_to? will not error even if attrs is not defined.
+The `Lint/RedundantSafeNavigation` cop detects redundant save navigation operators in order to simplify code. For example `attrs&.respond_to?(:[])` can be simplified to just `attrs.respond_to?(:[])` because `respond_to?` will not error even if `attrs` is not defined.
 
 #### ChefCorrectness/OctalModeAsString
 
-The ChefCorrectness/OctalModeAsString cop detects mode properties that incorrectly use a string to represent an octal value. We highly recommend using strings that contain a base 10 mode value, but even if you want to use octal values, they can't be passed as strings.
+The `ChefCorrectness/OctalModeAsString` cop detects mode properties that incorrectly use a string to represent an octal value. We highly recommend using strings that contain a base 10 mode value, but even if you want to use octal values, they can't be passed as strings.
 
 #### ChefDeprecations/UseYamlDump
 
-The ChefDeprecations/UseYamlDump cop detects cookbooks that use the .to_yaml method. Chef Infra Client 16.5 introduced performance enhancements to Ruby library loading and due to the underlying implementation of Ruby's .to_yaml method, it does not automatically load the yaml library. We recommend using YAML.dump() instead, which is functionally equivalent, and also properly loads the yaml library.
+The `ChefDeprecations/UseYamlDump` cop detects cookbooks that use the .to_yaml method. Chef Infra Client 16.5 introduced performance enhancements to Ruby library loading and due to the underlying implementation of Ruby's `.to_yaml` method, it does not automatically load the YAML library. We recommend using `YAML.dump()` instead, which is functionally equivalent, and also properly loads the YAML library.
 
 ### Kitchen EC2
 
