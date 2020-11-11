@@ -6,15 +6,15 @@ TODO
 
 ### fauxhai
 
-8.3.1 to 8.4.0
+The `fauxhai` library is updated from 8.3.1 to 8.4.0 and includes new support for CentOS 7.8, RedHat 7.8 and openSUSE 15.2 as well as several updates.
 
 ### Cookstyle
 
-6.21.1 to 7.1.2 (check this)
+6.21.1 to 7.1.2
 
 ### Chef InSpec
 
-4.23.11 to 4.23.15
+Chef InSpec is updated from 4.23.11 to 4.23.15. A bug fix included ensuring that waiver expiration data is always populated.
 
 ### Kitchen Vagrant
 
