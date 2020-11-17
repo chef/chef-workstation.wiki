@@ -18,6 +18,8 @@ Chef InSpec is updated from 4.23.11 to 4.23.15. A bug fix included ensuring that
 
 ### chef-vault
 
+We've updated the release of `chef-vault` to 4.1. Chef Vault 4.1 properly handles escape strings in secrets and greatly improves performance for users with large numbers of secrets. Thanks for the performance work [@Annih](https://github.com/Annih)!
+
 ### Kitchen Vagrant
 
 The `kitchen-vagrant` plugin is updated from version 1.7.1 to 1.7.2 with a bug fix to no longer stop with an error when updating a Vagrant box that has not yet been downloaded.
