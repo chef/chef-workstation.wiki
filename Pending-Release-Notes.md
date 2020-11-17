@@ -2,7 +2,7 @@
 
 ### fauxhai
 
-The `fauxhai` library is updated from 8.3.1 to 8.4.0 and includes new support for CentOS 7.8, RedHat 7.8, and openSUSE 15.2 as well as several updates.
+The `fauxhai` library is updated from 8.3.1 to 8.4.0 and includes new support for CentOS 7.8, RedHat 7.8, and openSUSE 15.2 as well as updates to existing platform data for Chef Infra Client 16.6.
 
 ### Cookstyle
 
