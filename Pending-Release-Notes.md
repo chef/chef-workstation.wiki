@@ -10,11 +10,13 @@ The `fauxhai` library is updated from 8.3.1 to 8.4.0 and includes new support fo
 
 ### Cookstyle
 
-6.21.1 to 7.1.2
+6.21.1 to 7.2.1
 
 ### Chef InSpec
 
 Chef InSpec is updated from 4.23.11 to 4.23.15. A bug fix included ensuring that waiver expiration data is always populated.
+
+### chef-vault
 
 ### Kitchen Vagrant
 
