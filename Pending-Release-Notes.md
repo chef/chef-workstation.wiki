@@ -4,9 +4,11 @@
 
 Foodcritic was deprecated in September, 2019 and we are removing it in this release. In its place, Chef Workstation comes with Cookstyle, which has over 200 Chef Infra-specific rules. Foodcritic commands now result in an error message directing users to Cookstyle.
 
+See our [Goodbye, Foodcritic](https://blog.chef.io/goodbye-foodcritic/) blog post for more details.
+
 ### Stove Removal
 
-We've removed the Stove binary, which was included in Chef Workstation, but not added to the default path. We added Stove's functionality of to pruning files from artifacts uploaded to Supermarket (such as test files) to the `knife supermarket share` command.  You no longer need `stove` to upload artifacts to Supermarket.
+We've removed the Stove binary, which was included in Chef Workstation, but not added to the default path. We added Stove's functionality of pruning files from artifacts uploaded to Supermarket (such as test files) to the `knife supermarket share` command. You no longer need `stove` to upload trimmed artifacts to Supermarket.
 
 ### Red Hat 6 EOL
 
