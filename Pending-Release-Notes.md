@@ -2,7 +2,7 @@
 
 ### Foodcritic Removal
 
-Foodcritic was deprecated in September, 2019 and we are removing it in this release. In its place, Chef Workstation comes with Cookstyle, which has over 200 Chef Infra-specific rules. Foodcritic commands now result in an error message directing users to Cookstyle.
+Foodcritic was deprecated in September 2019 and we are removing it in this release. In its place, Chef Workstation comes with Cookstyle, which has over 200 Chef Infra-specific rules. Foodcritic commands now result in an error message directing users to Cookstyle.
 
 See our [Goodbye, Foodcritic](https://blog.chef.io/goodbye-foodcritic/) blog post for more details.
 
@@ -44,4 +44,4 @@ The Kitchen Google driver for Test Kitchen was updated from 2.0.3 to 2.1.0. This
 
 ### Fauxhai 
 
-Fauxhai was updated from 8.4 to 8.6. Fauxhai provides mock Ohai system configuration data for using in ChefSpec unit tests. This release adds AIX 7.2 and macOS 11.0 platform data and deprecated the macOS 10.13 data.
+Fauxhai was updated from 8.4 to 8.6. Fauxhai provides mock Ohai system configuration data for use in ChefSpec unit tests. This release adds AIX 7.2 and macOS 11.0 platform data and deprecated the macOS 10.13 data.
