@@ -14,9 +14,9 @@ Red Hat 6 / CentOS 6 became end-of-life November 30th, 2020 so we have removed p
 
 See Red Hat's [6.0 End of Maintenance Phase FAQ page](https://access.redhat.com/articles/4665701) for additional details.
 
-## Boostrapping Improvements
+## Windows Bootstrap Improvements
 
-List out fixes from knife 16.7 here
+We've improved how Windows nodes are bootstrapped when using the `knife bootstrap` command. The `knife bootstrap` `--secret` flag is now respected on Windows hosts, allowing for the proper setup of nodes to use encrypted data bags. Thanks for reporting this issue [@AMC-7](https://github.com/AMC-7)! Additionally, during the bootstrap we now force connections to use TLS 1.2, preventing failures on Windows 2012-2016. Thanks for this improvement [@TimothyTitan](https://github.com/TimothyTitan)!
 
 ## Updated Components
 
