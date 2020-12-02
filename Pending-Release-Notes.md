@@ -34,12 +34,12 @@ The bundled git client has been updated from 2.28 to 2.29.2. See the [git 2.29.0
 
 ### Test Kitchen
 
-Test Kitchen has been updated from 2.7.2 to 2.8.0.
+Test Kitchen has been updated from 2.7.2 to 2.8.0. This release improves how we execute commands on Windows hosts in order to avoid failures executing commands that are too long for the windows command line. Thanks for this fix [@ramereth](https://github.com/ramereth)!
 
 ### Kitchen Google
 
-The Kitchen Google driver for Test Kitchen has been updated from 2.0.3 to 2.1.0.
+The Kitchen Google driver for Test Kitchen has been updated from 2.0.3 to 2.1.0. This release adds a new `network_ip` config for an IPv4 internal IP address to assign to the instance. If not specified, an unused internal IP is automatically assigned. Thanks [@eReGeBe](https://github.com/eReGeBe) for this new feature!
 
 ### Fauxhai 
 
-Fauxhai has been updated from 8.4 to 8.6. Fauxhai provides mock Ohai system configuration data for use when writing ChefSpec unit tests.
+Fauxhai has been updated from 8.4 to 8.6. Fauxhai provides mock Ohai system configuration data for use when writing ChefSpec unit tests. This release adds AIX 7.2 and macOS 11.0 platform data and deprecated the macOS 10.13 data.
