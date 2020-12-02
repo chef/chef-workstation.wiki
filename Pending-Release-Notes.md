@@ -22,15 +22,15 @@ We've improved how Windows nodes are bootstrapped when using the `knife bootstra
 
 ###  Chef Infra Client 
 
-Chef Infra Client has been updated from 16.6 to 16.7.
+Chef Infra Client has been updated from 16.6 to 16.7. This new release includes significant performance improvements to Windows resources as well as extensive bug fixes throughout the codebase.
 
 ### Habitat 
 
-Habitat has been updated from 1.6.56 to 1.6.181.
+Habitat has been updated from 1.6.56 to 1.6.181 with a large number of studio and supervisor improvements.
 
 ### git
 
-The bundled git client has been updated from 2.28 to 2.29.2.
+The bundled git client has been updated from 2.28 to 2.29.2. See the [git 2.29.0 release notes](https://raw.githubusercontent.com/git/git/master/Documentation/RelNotes/2.29.0.txt) for the most significant new functionality introduced with this release of git.
 
 ### Test Kitchen
 
