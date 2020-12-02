@@ -4,15 +4,28 @@ In Sept 2019 we announced the deprecation of Foodcritic in favor of our Cookstyl
 
 Additionally, we've removed the Stove binary, which was included in Chef Workstation, but not added to the default path. The main historical advantage of `stove` over `knife supermarket share` was the pruning of files from the artifacts that were uploaded to Supermarket such as test files. This functionality was added to the `knife supermarket share` command so `stove` is no longer necessary for uploading artifacts. 
 
+## Boostrapping Improvements
 
-Chef Infra Client 16.7.61
+List out fixes from knife 16.7 here
 
-git 2.28 -> 2.29.2
+## Updated Components
 
-Test Kitchen 2.7.2 -> 2.8
+###  Chef Infra Client 
 
-Habitat 1.6.56 -> 1.6.181
+Chef Infra Client has been updated from 16.6 to 16.7.
 
+### Habitat 
+
+Habitat has been updated from 1.6.56 to 1.6.181.
+
+### git
+
+The bundled git client has been updated from 2.28 to 2.29.2.
+
+### Test Kitchen
+
+Test Kitchen has been updated from 2.7.2 to 2.8.0.
+###
 Fauxhai 8.4 -> 8.6
 
 kitchen-google 2.0.3 -> 2.1.0
