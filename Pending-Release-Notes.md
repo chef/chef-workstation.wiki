@@ -1,8 +1,16 @@
 ## Breaking Changes
 
+### Foodcritic Removal
+
 In Sept 2019 we announced the deprecation of Foodcritic in favor of our Cookstyle cookbook linting tool. In this release of Chef Workstation we will no longer bundle the Foodcritic utility. Since the deprecation of Foodcritic we've added over 200 Chef Infra-specific rules to Cookstyle, far surpassing the functionality of Foodcritic. Running the Foodcritic command will now result in an error message pointing the user to Cookstyle instead.
 
-Additionally, we've removed the Stove binary, which was included in Chef Workstation, but not added to the default path. The main historical advantage of `stove` over `knife supermarket share` was the pruning of files from the artifacts that were uploaded to Supermarket such as test files. This functionality was added to the `knife supermarket share` command so `stove` is no longer necessary for uploading artifacts. 
+### Stove Removal
+
+We've removed the Stove binary, which was included in Chef Workstation, but not added to the default path. The main historical advantage of `stove` over `knife supermarket share` was the pruning of files from the artifacts that were uploaded to Supermarket such as test files. This functionality was added to the `knife supermarket share` command so `stove` is no longer necessary for uploading artifacts. 
+
+### Red Hat 6 EOL
+
+Red Hat 6 / CentOS 6 became end-of-life November 30th, 2020 so we have removed platform support for RHEL 6 from our build matrix and will no longer publish packages. If you require Chef Workstation on a RHEL platform you'll need to upgrade to Red Hat or CentOS 7/8.
 
 ## Boostrapping Improvements
 
