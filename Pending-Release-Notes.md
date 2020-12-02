@@ -12,6 +12,8 @@ We've removed the Stove binary, which was included in Chef Workstation, but not 
 
 Red Hat 6 / CentOS 6 became end-of-life November 30th, 2020 so we have removed platform support for RHEL 6 from our build matrix and will no longer publish packages. If you require Chef Workstation on a RHEL platform you'll need to upgrade to Red Hat or CentOS 7/8.
 
+See Red Hat's [6.0 End of Maintenance Phase FAQ page](https://access.redhat.com/articles/4665701) for additional details.
+
 ## Boostrapping Improvements
 
 List out fixes from knife 16.7 here
