@@ -25,9 +25,11 @@ The bundled git client has been updated from 2.28 to 2.29.2.
 ### Test Kitchen
 
 Test Kitchen has been updated from 2.7.2 to 2.8.0.
-###
-Fauxhai 8.4 -> 8.6
 
-kitchen-google 2.0.3 -> 2.1.0
+### Kitchen Google
 
-Removal of Stove and Foodcritic
+The Kitchen Google driver for Test Kitchen has been updated from 2.0.3 to 2.1.0.
+
+### Fauxhai 
+
+Fauxhai has been updated from 8.4 to 8.6. Fauxhai provides mock Ohai system configuration data for use when writing ChefSpec unit tests.
