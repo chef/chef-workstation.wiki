@@ -12,7 +12,7 @@ Chef Infra Client has been updated to 16.8.14 with many improvements to built in
 Chef InSpec has been updated to 4.24.8 including the following improvements:
 
 - An unset `HOME environment variable will not cause execution failures
-- You can use wildcards in `platform-name` and `release` in InSpec profiles
+- You can use wildcards in `platform-name` and `release` in InSpec profiles. Thanks for this improvement [@yarick](https://github.com/yarick)
 - The support for arrays in the `WMI` resource, so it can return multiple objects
 - The `package` resource on Windows properly escapes package names. Thanks for this improvement [@ramereth](https://github.com/ramereth)!
 - The `grub_conf` resource succeeds even if without a `menuentry` in the grub config
