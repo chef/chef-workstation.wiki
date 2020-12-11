@@ -1,8 +1,11 @@
-## Knife Fixes
+## Chef Infra Client 16.8.14
+
+Chef Infra Client has been updated to 16.8.14 with many improvements to built in resources as well as the following improvements to the `knife` CLI:
 
 - `knife bootstrap` with the `--forward-agent` no longer results in an error. Thanks for fixing this [@drbrain](https://github.com/drbrain)!
 - `knife ssh` with the `--no-host-key-verify` option no longer shows a deprecation warning. Thanks for reporting this issue [@bipinbachhao-lilly](https://github.com/bipinbachhao-lilly)
-- `knife ssh` with the `--ssh-password` option no longer results in an error. Thanks for reporting this issue [@evandam](https://github.com/evandam)
+- `knife ssh` with the `--ssh-password` option no longer results in an error. Thanks for reporting this issue [@evandam](https://github.com/evandam)!
+- `knife ssh` with the `--sudo` flag will no longer silently fail. Thanks for fixing this [@rveznaver](https://github.com/rveznaver)!
 
 ## Chef InSpec
 
@@ -17,13 +20,13 @@ Chef InSpec has been updated to 4.24.8 including the following improvements:
 
 ## Cookstyle
 
-   cookstyle (7.2.1)
-    cookstyle (7.3.11)
+Cookstyle has been updated to 7.3.11 which includes an updated RuboCop, 2 additional Chef Infra cops, and a large number of improvements to existing cops.
+
+See the [Cookstyle 7.3.11 Release Notes](https://github.com/chef/cookstyle/blob/master/RELEASE_NOTES.md#cookstyle-73) for details.
 
 ## Kitchen-dokken
 
-    kitchen-dokken (2.11.1)
-    kitchen-dokken (2.11.2)
+Kitchen Dokken has been updated to 2.11.2 to resolve failures converging a node for the second time.
 
 ## Chef Workstation App
 
