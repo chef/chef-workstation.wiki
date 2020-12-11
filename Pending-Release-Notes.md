@@ -1,7 +1,8 @@
-## Knife Updates
+## Knife Fixes
 
-   train (3.3.27)
-    train (3.4.1)
+- `knife bootstrap` with the `--forward-agent` no longer results in an error. Thanks for fixing this [@drbrain](https://github.com/drbrain)!
+- `knife ssh` with the `--no-host-key-verify` option no longer shows a deprecation warning. Thanks for reporting this issue [@bipinbachhao-lilly](https://github.com/bipinbachhao-lilly)
+- `knife ssh` with the `--ssh-password` option no longer results in an error. Thanks for reporting this issue [@evandam](https://github.com/evandam)
 
 ## Chef InSpec
 
