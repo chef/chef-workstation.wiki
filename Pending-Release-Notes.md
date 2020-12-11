@@ -26,7 +26,7 @@ See the [Cookstyle 7.3.11 Release Notes](https://github.com/chef/cookstyle/blob/
 
 ## Kitchen-dokken
 
-Kitchen Dokken has been updated to 2.11.2 to resolve failures converging a node for the second time.
+Kitchen Dokken has been updated to 2.11.2 to resolve failures creating containers during the Test Kitchen converge. Thanks for reporting this issue [@emeshuris](https://github.com/emeshuris)
 
 ## Chef Workstation App
 
