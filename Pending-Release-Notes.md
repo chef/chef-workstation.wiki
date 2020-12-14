@@ -35,4 +35,4 @@ We've improved the Chef Workstation menu bar app to make getting started with Ch
 
 - The menu bar app now includes links in the menu bar to the Chef Documentation site as well as Learn Chef, making it easier to find documentation for Chef products. 
 - The Release Notes now display on the Chef Documentation site to improve the formatting and readability.
-- The first launch of the Chef Workstation App now creates the `.chef` directory so this doesn't have to be done by hand.
+- The first launch of the Chef Workstation App now creates the `.chef` directory and a sample `credential` file so this doesn't have to be done by hand.
