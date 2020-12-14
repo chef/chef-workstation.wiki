@@ -33,6 +33,6 @@ Kitchen Dokken has been updated to 2.11.2 to resolve failures from creating cont
 
 We've improved the Chef Workstation menu bar app to make getting started with Chef Infra easier:
 
-- The menu bar app now includes links in the menu bar to the Chef Documentation site as well as Learn Chef, making it easier to find documentation for Chef products. 
-- The Release Notes now display on the Chef Documentation site to improve the formatting and readability.
-- The first launch of the Chef Workstation App now creates the `.chef` directory in the user's home directory as well as a sample `credential` file so this doesn't have to be done by hand.
+- We added links to the Chef Documentation and Learn Chef sites on the app menu bar, making it easier to find documentation for Chef products. 
+- Workstation Release Notes are on the Chef Documentation site, making them easier to find and read.
+- The first time it launches, Chef Workstation creates the `.chef` directory with a sample `credential` file in the user's home directory (if you don't already have them), making the set-up process one step easier.
