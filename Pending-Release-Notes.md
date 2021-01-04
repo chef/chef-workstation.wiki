@@ -2,7 +2,10 @@
 
 ### Chef InSpec
 
-Chef InSpec has been updated from 4.24.8 to 4.24.26
+Chef InSpec has been updated from 4.24.8 to 4.24.26. This release includes several behind the scenes updates as well as a few useful resource updates:
+- The `parse_config` resource now accepts `[` and `]` characters, which allows access to settings that contain dots. Thanks [@rgeissert](https://github.com/rgeissert)! ([#5252](https://github.com/inspec/inspec/pull/5252))
+- The `mssql_session` resource expands its platform support to include macOS and Linux since the `sqlcmd` utility is now available on those platforms. Thanks [@kclinden](https://github.com/kclinden)! ([#5366](https://github.com/inspec/inspec/pull/5366))
+
 
 ### Cookstyle
 
