@@ -1,22 +1,38 @@
 ## Updated Components
 
-cookstyle (7.3.11)
-    cookstyle (7.5.3)
+### Chef InSpec
 
-fauxhai-ng (8.6.0)
-    fauxhai-ng (8.7.0)
+Chef InSpec has been updated from 4.24.8 to 4.24.26
 
-    inspec (4.24.8)
-    inspec (4.24.26)
+### Cookstyle
 
-    knife-ec2 (2.1.0)
-    knife-ec2 (2.1.1)
+Cookstyle has been updated from 7.3 to 7.5. This new release updates the RuboCop engine that powers Cookstyle, in order to improve detection and autocorrect of Ruby code. The new release also offers several improvements to existing Chef Infra cops:
 
-    test-kitchen (2.8.0)
-    test-kitchen (2.9.0)
+- The `Chef/RedundantCode/UnnecessaryNameProperty` has been improved to detect additional cases where an unnecessary name property is defined in a resource.
+- Trailing whitespace in files is once again detected by enabling the renamed `Layout/TrailingEmptyLines` cop. Thanks for reporting this issue [@mvangoor](https://github.com/mvangoor)!
+- The `Chef/Deprecations/DeprecatedChefSpecPlatform` cop has been updated to detect newly deprecated platforms in Fauxhai when used in ChefSpec tests.
 
-git 2.26.2 to 2.29.2
+### Test Kitchen
+
+Test Kitchen has been updated from 2.8.0 to 2.9.0. This new release improves connecting to Windows hosts over WinRM from Linux systems. Connections are now made using `xfreerdp` to avoid CredSSP error messages that previously occurred. If you're currently using the previous `rdesktop` solution you'll need to install `xfreerdp`. This solution works out of the box without configuration, making it easier to test Windows guests on Linux hosts. Thanks [@ramereth](https://github.com/ramereth)!
+
+
+### knife-ec2
+
+The knife-ec2 plugin for Amazon EC2 has been updated from 2.1.0 to 2.1.1 to properly report the instance name when running `knife ec2 server list`. Thanks for reporting this issue [@isaitgirl](https://github.com/isaitgirl)!
+
+### Fauxhai 
+
+Fauxhai was updated from 8.6 to 8.7. Fauxhai provides mock Ohai system configuration data for use in ChefSpec unit tests. This release marked several legacy OS datasets as deprecated. The mocked data for these platforms will be removed from Fauxhai in the April 2021 release:
+
+- openSUSE 15.1
+- Redhat 7.6
+- CentOS 7.6
+- Linux Mint 18.3
+- All Amazon Linux 201X releases except 2018.03
+
+To detect and update ChefSpec tests using this legacy data run Cookstyle against your cookbooks.
 
 ## Backward Incompatibilities
 
-- opscode-pushy-client / knife-push are no longer included
+The Chef Push Client and knife-push plugin are no longer included in Chef Workstation. Chef Push Jobs became EOL on Dec 31, 2020.
