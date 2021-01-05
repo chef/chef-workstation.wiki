@@ -1,5 +1,13 @@
 ## Updated Components
 
+## Knife
+
+Chef Infra Client has been updated to 16.9 with the following improvements to the `knife` command:
+
+- The `knife bootstrap` command now properly formats the `trusted_certs_dir` configuration value on Windows hosts. Thanks for this fix [@axelrtgs](https://github.com/axelrtgs)
+- The `knife bootstrap` command now only specifies the ssh option `-o IdentitiesOnly=yes` if keys are present. Thanks for this fix [@drbrain](https://github.com/drbrain)
+- The `knife status` command with the `-F json` flag no longer fails if cloud nodes have no public IP
+
 ### Chef InSpec
 
 Chef InSpec has been updated from 4.24.8 to 4.24.26. This release includes several behind the scenes updates as well as a few useful resource updates:
