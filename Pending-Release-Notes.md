@@ -1,6 +1,6 @@
 ## Updated Components
 
-## Knife
+### Knife
 
 Chef Infra Client has been updated to 16.9 with the following improvements to the `knife` command:
 
