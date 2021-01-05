@@ -26,6 +26,10 @@ Cookstyle has been updated from 7.3 to 7.5. This new release updates the RuboCop
 - Trailing whitespace in files is once again detected by enabling the renamed `Layout/TrailingEmptyLines` cop. Thanks for reporting this issue [@mvangoor](https://github.com/mvangoor)!
 - The `Chef/Deprecations/DeprecatedChefSpecPlatform` cop has been updated to detect newly deprecated platforms in Fauxhai when used in ChefSpec tests.
 
+### ChefSpec
+
+Missing dependency errors running ChefSpec tests have been resolved. Thanks for the report [@y0y0z](https://github.com/y0y0z)!
+
 ### Test Kitchen
 
 Test Kitchen has been updated from 2.8.0 to 2.9.0. This new release improves connecting to Windows hosts over WinRM from Linux systems. Connections are now made using `xfreerdp` to avoid CredSSP error messages that previously occurred. If you're currently using the previous `rdesktop` solution you'll need to install `xfreerdp`. This solution works out of the box without configuration, making it easier to test Windows guests on Linux hosts. Thanks [@ramereth](https://github.com/ramereth)!
