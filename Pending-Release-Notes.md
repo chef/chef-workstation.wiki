@@ -2,11 +2,11 @@ This release of Chef Workstation includes a small number of bug fixes and improv
 
 ## Chef Infra Client
 
-Chef Infra Client has been updated from 16.9.16 to 16.9.20, which resolves issues installing packages on newer FreeBSD releases and resolves errors using the audit cookbook for compliance scans.
+Chef Infra Client has been updated from 16.9.16 to 16.9.20, which resolves issues from installing packages on newer FreeBSD releases and resolves errors from using the audit cookbook for compliance scans.
 
 ## Chef InSpec 
 
-Chef InSpec has been updated from 4.24.26 to 4.24.32, which reduces the size of some report data to avoid failures pushing reports larger than 4MB to Automate.
+Chef InSpec has been updated from 4.24.26 to 4.24.32, which reduces the size of some report data to avoid failures from pushing reports larger than 4MB to Chef Automate.
 
 ## kitchen-google
 
@@ -14,4 +14,4 @@ The kitchen-google plugin has been updated to use the latest version of Google's
 
 ## knife-ec2
 
-The knife-ec2 plugin has been updated to resolve an error where an EBS volume would be created when using the `ephemeral` option instead of attaching an ephemeral volume. Thanks for reporting this issue [@DoctorOgg](https://github.com/DoctorOgg)
+The knife-ec2 plugin has been updated to resolve an error where an EBS volume would be created when using the `ephemeral` option instead of attaching an ephemeral volume. Thanks for reporting this issue [@DoctorOgg](https://github.com/DoctorOgg)!
