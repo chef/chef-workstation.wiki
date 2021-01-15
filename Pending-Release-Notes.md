@@ -14,4 +14,4 @@ The kitchen-google plugin has been updated to use the latest version of Google's
 
 ## knife-ec2
 
-The knife-ec2 plugin has been updated to resolve an error where an EBS volume would be created when using the `ephemeral` option instead of attaching an ephemeral volume. Thanks for reporting this issue [@DoctorOgg](https://github.com/DoctorOgg)!
+The knife-ec2 plugin has been updated to resolve an error where an EBS volume would be created when using the `ephemeral` option instead of attaching an ephemeral volume and to resolve failures when bootstrapping Windows nodes if a password has not been provided. Thanks for reporting these issues [@DoctorOgg](https://github.com/DoctorOgg) and [@jerseyfoxcom](https://github.com/jerseyfoxcom)!
