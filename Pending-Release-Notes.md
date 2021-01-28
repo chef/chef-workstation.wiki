@@ -63,3 +63,7 @@ lifecycle:
 ## Kitchen Inspec Verifier
 
 The kitchen-inspec verifier plugin has been updated from 2.2.2 to 2.3.0. This new release improves performance by setting the `backend_cache` config to `true` by default.
+
+## Chef CLI
+
+The Chef CLI has been updated to allow `chef generate` to properly create files in subdirectories.
