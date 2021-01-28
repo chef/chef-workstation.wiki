@@ -36,7 +36,7 @@ Test Kitchen now allows you to upload files from your workstation to the test no
 ```yaml
 provisioner:
   name: chef_zero
-  uploads
+  uploads:
     "foo.cfg": "/etc/foo.cfg"
 ```
 
@@ -59,3 +59,7 @@ lifecycle:
 ### Bug Fixes
 
 - Resolved `uninitialized constant Kitchen::Loader::YAML::Psych` error - [@dwmarshall](https://github.com/dwmarshall)
+
+## Kitchen Inspec Verifier
+
+The kitchen-inspec verifier plugin has been updated from 2.2.2 to 2.3.0. This new release improves performance by setting the `backend_cache` config to `true` by default.
