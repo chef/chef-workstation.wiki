@@ -1,4 +1,8 @@
-#### Alma Linux Support
+### Knife Bootstrapping Without Sudo
+
+The `knife boostrap` command now supports elevating privileges on systems without `sudo` by using the `su` command instead. Use the new `--su-user` and `--su-password` flags to specify credentials for `su`.
+
+### Alma Linux Support
 
 Chef Infra Client and Chef Workstation now support [Alma Linux](https://almalinux.org/), a new open-source RHEL fork produced by the CloudLinux team.
 
