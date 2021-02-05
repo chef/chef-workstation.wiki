@@ -12,7 +12,7 @@ Chef Infra Client and Chef Workstation now support [Alma Linux](https://almalinu
 
 Chef Infra Client 16.10 and later now maps the `alma-linux` `platform` to the `rhel` `platform_family` value.
 
-In Chef Workstation we've also added support for testing cookbooks on Alma Linux with new [Alma Linux 8 Vagrant Images](https://app.vagrantup.com/bento/boxes/almalinux-8) for use in Test Kitchen on VirtualBox, Parallels, and VMware. You can use these images today in Test Kitchen by specifying this new box in your config as follows:
+In Chef Workstation, we've also added support for testing cookbooks on Alma Linux with new [Alma Linux 8 Vagrant Images](https://app.vagrantup.com/bento/boxes/almalinux-8) for use in Test Kitchen on VirtualBox, Parallels, and VMware. You can use these images today in Test Kitchen by specifying this new box in your config as follows:
 
 ```yaml
 platforms:
@@ -25,5 +25,5 @@ When using Test Kitchen's `vcenter` driver, you can now specify `administrator_p
 
 ### Updated Cookstyle
 
-Cookstyle has been updated from 7.5 to 7.7. This new release includes an updated RuboCop engine for improved detection and autocorrect. It also enables RuboCop's `Lint/DeprecatedConstants` cop to detect deprecated `TRUE`, `FALSE`, and `NIL` constant values.
+Cookstyle has been updated from 7.5 to 7.7. This new release includes an updated RuboCop engine for improved detection and autocorrection. It also enables RuboCop's `Lint/DeprecatedConstants` cop to detect deprecated `TRUE`, `FALSE`, and `NIL` constant values.
 
