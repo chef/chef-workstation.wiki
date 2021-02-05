@@ -18,3 +18,7 @@ In Chef Workstation we've also added support for testing cookbooks on Alma Linux
 platforms:
   - name: almalinux-8
 ```
+
+### Kitchen vCenter Windows Improvements
+
+When using Test Kitchen's `vcenter` driver, you can now specify `administrator_password` to set the password on a Windows test instance's `Administrator` account. Thanks for this enhancement [@lomeroe](https://github.com/lomeroe)!
