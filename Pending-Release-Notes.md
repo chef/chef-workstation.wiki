@@ -36,3 +36,10 @@ Cookstyle has been updated from 7.5 to 7.7. This new release includes an updated
 ### Amazon Linux 2 Packages
 
 We now produce Chef Workstation packages for Amazon Linux 2. You can find these packages at [downloads.chef.io](https://downloads.chef.io/tools/workstation?os=amazon).
+
+### Security
+
+We've updated the version of `curl` packaged with Chef Workstation to 7.75 to resolve the following curl CVEs:
+- [CVE-2020-8286](https://nvd.nist.gov/vuln/detail/CVE-2020-8286)
+- [CVE-2020-8285](https://nvd.nist.gov/vuln/detail/CVE-2020-8285)
+- [CVE-2020-8284](https://nvd.nist.gov/vuln/detail/CVE-2020-8284)
