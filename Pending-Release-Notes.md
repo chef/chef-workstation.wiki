@@ -4,7 +4,7 @@ Chef Workstation now ships with Chef Infra Client 16.10. This new release includ
 
 ### Policyfiles Improvements
 
-We've improved how Policyfiles are handled in the `chef` command. Now running `chef install` when a `Policyfile.lock` is not present will generate that file and install the cookbooks instead of producing an error. This mirrors the behavior of `bundle install` and other dependency management tools. We think this will make it easier to manage Chef Infra cookbooks in CI pipelines where a lock may or may not be generated yet. Thanks for reporting this issue [@coderanger](https://github.com/coderanger)!
+We've improved how Policyfiles are handled in the `chef` command. Now running `chef install` when a `Policyfile.lock` is not present will generate the lock file and install the cookbooks instead of producing an error. This mirrors the behavior of `bundle install` and other dependency management tools. We think this will make it easier to manage Chef Infra cookbooks in CI pipelines where a lock may or may not be generated yet. Thanks for reporting this issue [@coderanger](https://github.com/coderanger)!
 
 We've also resolved a failure that would occur when testing cookbooks that use Policyfiles in ChefSpec. Thanks for reporting this issue [@ElfoLiNk](https://github.com/ElfoLiNk)!
 
