@@ -2,6 +2,12 @@
 
 Chef Workstation now ships with Chef Infra Client 16.10. This new release includes expanded AWS Metadata support including IMDSv2 support, Alma Linux support, and resource updates. See the [Chef Infra Client 16.10 Release Notes](https://docs.chef.io/release_notes_client/#whats-new-in-1610) for more details on everything new in this release. 
 
+### Policyfiles Improvements
+
+We've improved how Policyfiles are handled in the `chef` command. Now running `chef install` when a `Policyfile.lock` is not present will generate that file and install the cookbooks instead of producing an error. This mirrors the behavior of `bundle install` and other dependency management tools. We think this will make it easier to manage Chef Infra cookbooks in CI pipelines where a lock may or may not be generated yet. Thanks for reporting this issue [@coderanger](https://github.com/coderanger)!
+
+We've also resolved a failure that would occur when testing cookbooks that use Policyfiles in ChefSpec. Thanks for reporting this issue [@ElfoLiNk](https://github.com/ElfoLiNk)!
+
 ### Knife Bootstrapping Without Sudo
 
 The `knife boostrap` command now supports elevating privileges on systems without `sudo` by using the `su` command instead. Use the new `--su-user` and `--su-password` flags to specify credentials for `su`.
