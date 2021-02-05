@@ -33,3 +33,6 @@ When using Test Kitchen's `vcenter` driver, you can now specify `administrator_p
 
 Cookstyle has been updated from 7.5 to 7.7. This new release includes an updated RuboCop engine for improved detection and autocorrection. It also enables RuboCop's `Lint/DeprecatedConstants` cop to detect deprecated `TRUE`, `FALSE`, and `NIL` constant values.
 
+### Amazon Linux 2 Packages
+
+We now produce Chef Workstation packages for Amazon Linux 2 with full Amazon Linux 2 validation.
