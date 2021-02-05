@@ -35,4 +35,4 @@ Cookstyle has been updated from 7.5 to 7.7. This new release includes an updated
 
 ### Amazon Linux 2 Packages
 
-We now produce Chef Workstation packages for Amazon Linux 2 with full Amazon Linux 2 validation.
+We now produce Chef Workstation packages for Amazon Linux 2. You can find these packages at [downloads.chef.io](https://downloads.chef.io/tools/workstation?os=amazon).
