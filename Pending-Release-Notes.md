@@ -22,3 +22,8 @@ platforms:
 ### Kitchen vCenter Windows Improvements
 
 When using Test Kitchen's `vcenter` driver, you can now specify `administrator_password` to set the password on a Windows test instance's `Administrator` account. Thanks for this enhancement [@lomeroe](https://github.com/lomeroe)!
+
+### Updated Cookstyle
+
+Cookstyle has been updated from 7.5 to 7.7. This new release includes an updated RuboCop engine for improved detection and autocorrect. It also enables RuboCop's `Lint/DeprecatedConstants` cop to detect deprecated `TRUE`, `FALSE`, and `NIL` constant values.
+
