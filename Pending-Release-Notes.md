@@ -1,8 +1,3 @@
-## New Features
--
-## Improvements
--
-## Bug Fixes
--
-## Backward Incompatibilities
--
+## Kitchen vCenter driver
+
+The Kitchen vCenter driver has been updated to prevent failures running on Windows hosts.
