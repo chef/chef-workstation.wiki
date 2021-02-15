@@ -4,7 +4,7 @@ We've improved the performance of many of the included command-line tools in Che
 
 ## Test Kitchen
 
-The Kitchen vCenter driver has been updated to prevent failures running on Windows hosts.
+The Kitchen vCenter driver has been updated to prevent failures while running on Windows hosts.
 
 The Kitchen Azure driver now includes support for setting the public IP SKU with a new `public_ip_sku` driver configuration option thanks to [@simonjefford](https://github.com/simonjefford)! For example:
 
@@ -20,7 +20,7 @@ platforms:
       public_ip_sku: Standard
 ```
 
-To learn more about this configuration option see the [Azure Public IP Documentation](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-public-ip-address-upgrade?tabs=option-upgrade-powershell%2Coption-migrate-powershell)
+To learn more about this configuration option, see the [Azure Public IP Documentation](https://docs.microsoft.com/en-us/azure/virtual-network/virtual-network-public-ip-address-upgrade?tabs=option-upgrade-powershell%2Coption-migrate-powershell).
 
 ## Chef-CLI
 
@@ -32,4 +32,4 @@ Several potential race conditions in Berkshelf have been resolved. This may impr
 
 ## Cookstyle
 
-Cookstyle has been updated with the latest RuboCop engine for improved code issue detection and correction. Additionally, RuboCop's `Lint/ErbNewArguments` cop has been enabled to detect deprecated usage of the Erb class in libraries.
+Cookstyle has been updated with the latest RuboCop engine for improved code issue detection and correction. Additionally, RuboCop's `Lint/ErbNewArguments` cop has been enabled to detect deprecated usage of the ERB class in libraries.
