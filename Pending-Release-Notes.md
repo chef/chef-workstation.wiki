@@ -14,8 +14,41 @@ Chef Infra Client has been updated to 16.10.17. This release resolves two bugs:
 
 ## Test Kitchen
 
-kitchen-inspec 2.4
-kitchen-openstack to 6.0
+Several Test Kitchen plugins have been updated to improve the overall Test Kitchen experience:
+
+### Improved Windows Reliability
+
+Windows detection for Chef Infra Client installations is now more reliable.
+
+### InSpec Plugin Configuration
+
+A new `plugin_config` config option has been added to the `inspec` verifier for passing configs to InSpec plugins. Thanks [@tecracer-theinen](http://github.com/tecracer-theinen)!
+
+Example plugin config in a `kitchen.yml`:
+
+```yaml
+verifier:
+  name: inspec
+  plugin_config:
+    example_plugin_name:
+      example_setting: "Example value"
+```
+
+### Azure Storage Account Types
+
+The `storage_account_type` config option in the `azurerm` plugin is now honored. This allows you to set `storage_account_type: Standard_LRS` to use non-SSD disks in Azure. Thanks for this fix [@reasland](https://github.com/reasland) and [@Dreweasland](https://github.com/Dreweasland)!
+
+### Cloud-Init With OpenStack
+
+The `openstack` Test Kitchen driver now includes a new `cloud_config` config option that allows you to pass config options to `cloud-init` for setting up systems before Chef Infra Client runs. Thanks for this improvement [@JimScadden](http://github.com/JimScadden)
+
+An example of setting the hostname at provision time:
+
+```yaml
+driver_config:
+  cloud_config:
+    hostname: my-hostname
+```
 
 ## Cookstyle
 
