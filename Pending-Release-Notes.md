@@ -12,7 +12,7 @@ kitchen-openstack to 6.0
 
 ## Cookstyle
 
-cookstyle to 7.8.3
+Cookstyle has been updated to provide links to our new Cookstyle cop documentation on docs.chef.io.
 
 ## Security
 
