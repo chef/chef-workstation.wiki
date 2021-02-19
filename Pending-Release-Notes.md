@@ -64,4 +64,4 @@ OpenSSL has been upgraded to 1.0.2y to resolve the following CVEs:
 
 ## Platform Updates
 
-We are no longer producing packages of Chef Workstation for macOS 10.13.
+With the release of macOS 11 we will no longer produce packages for macOS 10.13 systems. See our [Platform End-of-Life Policy](https://docs.chef.io/platforms/#platform-end-of-life-policy) for details on the platform lifecycle.
