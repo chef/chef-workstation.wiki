@@ -22,7 +22,7 @@ Windows detection for Chef Infra Client installations is now more reliable.
 
 ### InSpec Plugin Configuration
 
-A new `plugin_config` config option has been added to the `inspec` verifier for passing configs to InSpec plugins. Thanks [@tecracer-theinen](http://github.com/tecracer-theinen)!
+A new `plugin_config` config option has been added to the `inspec` verifier for passing configs to InSpec plugins. Thanks for this improvement [@tecracer-theinen](http://github.com/tecracer-theinen)!
 
 Example plugin config in a `kitchen.yml`:
 
