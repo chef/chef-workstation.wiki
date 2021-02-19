@@ -52,7 +52,7 @@ driver_config:
 
 ## Cookstyle
 
-Cookstyle has been updated to provide links to our new Cookstyle cop documentation on docs.chef.io.
+Cookstyle has been updated to provide links to our new Cookstyle cop documentation on [docs.chef.io](https://docs.chef.io/).
 
 ## Security
 
