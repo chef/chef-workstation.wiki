@@ -40,7 +40,7 @@ The `storage_account_type` config option in the `azurerm` plugin is now honored.
 
 ### Cloud-Init With OpenStack
 
-The `openstack` Test Kitchen driver now includes a new `cloud_config` config option that allows you to pass config options to `cloud-init` for setting up systems before Chef Infra Client runs. Thanks for this improvement [@JimScadden](http://github.com/JimScadden)
+The `openstack` Test Kitchen driver now includes a new `cloud_config` config option that allows you to pass config options to `cloud-init` for setting up systems before Chef Infra Client runs. Thanks for this improvement [@JimScadden](http://github.com/JimScadden)!
 
 An example of setting the hostname at provision time:
 
