@@ -1,8 +1,1 @@
-## New Features
--
-## Improvements
--
-## Bug Fixes
--
-## Backward Incompatibilities
--
+- Now auto upgrades from DK on Linux (window/mac) already did
