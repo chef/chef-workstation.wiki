@@ -1,1 +1,2 @@
 - Now auto upgrades from DK on Linux (window/mac) already did
+- git 2.30.1
