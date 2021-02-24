@@ -1,3 +1,4 @@
 - Now auto upgrades from DK on Linux (window/mac) already did
 - git 2.30.1
 - yard removed
+- kitchen-dokken 2.12.0
