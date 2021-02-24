@@ -4,3 +4,4 @@
 - kitchen-dokken 2.12.0
 - kitchen-inspec with regression fix
 - inspec 4.26.13
+- kitchen-azurerm 1.5.3
