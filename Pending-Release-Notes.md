@@ -2,3 +2,5 @@
 - git 2.30.1
 - yard removed
 - kitchen-dokken 2.12.0
+- kitchen-inspec with regression fix
+- inspec 4.26.13
