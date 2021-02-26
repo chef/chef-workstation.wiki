@@ -17,9 +17,15 @@ InSpec has been updated to 4.26.13 with two bug fixes:
 
 Several Test Kitchen plugins have been updated to improve the overall testing experience:
 
+### AzureRM
+
 The `azurerm` Test Kitchen driver has been updated to improve backwards compatibility in the `public_ip_sku` configuration option with previous driver release.
 
+### InSpec
+
 A regression in the Test Kitchen `inspec` has been resolved, which would cause failures when setting custom reporters.
+
+### Dokken
 
 The Test Kitchen `dokken` driver/provisioner has been updated with a new `docker_registry` configuration option for specifying a Docker Registry other than DockerHub.
 
