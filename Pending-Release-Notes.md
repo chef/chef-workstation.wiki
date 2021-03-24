@@ -1,3 +1,8 @@
+## Bug Fixes
+
+- We resolved a failure running our embedded `curl` on macOS systems.
+- The `chef-run` command has been updated to allow using symbols in resources defined on the command-line
+
 ## Improvements
 
 ### kitchen-dokken
@@ -10,7 +15,7 @@ The Test Kitchen `azurerm` driver has been updated to use unique instance names 
 
 ### Cookstyle
 
-Cookstyle has been updated from 7.8.0 to 7.9.0. This release includes an updated RuboCop engine with improved detection and autocorrection capabilities.
+Cookstyle has been updated from 7.8 to 7.9. This release includes an updated RuboCop engine with improved detection and autocorrection capabilities.
 
 ### Chef Infra Client
 
@@ -18,10 +23,24 @@ Chef Infra Client has been updated to 16.11, with minor bug fixes. See the [Chef
 
 ### Chef InSpec
 
-## Bug Fixes
+Chef InSpec has been updated from 4.26.13 to 4.29.3
 
-- We resolved a failure running our embedded `curl` on macOS systems.
-- The `chef-run` command has been updated to allow using symbols in resources defined on the command-line
+#### New Features
+
+- The JSON metadata pass-through configuration has been moved from the Automate reporter to the JSON Reporter
+- Added the option to filter out empty profiles from reports.
+- Exposed the `conf_path`, `content`, and `params` properties to the `auditd_conf` resource.
+- Added the ability to specify `--user` when connecting to docker containers.
+
+#### Bug Fixes
+
+- Fixed the `crontab` resource when passing a username to AIX.
+- Stopped a backtrace from occurring when using `cmp` to compare `nil` with a non-existing file.
+- The apt resource now correctly fetches all package repositories using the `-name` flag in an environment where ZSH is the user's default shell.
+- The `--controls` option in `inspec exec` now correctly filters the controls by name.
+- Updates how InSpec profiles are created with GCP or AWS providers so they use `inputs` instead of `attributes`.
+- `inspec exec` will now fetch profiles via Git regardless of the name of the default branch.
+
 
 ## Security
 
