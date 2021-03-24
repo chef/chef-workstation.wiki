@@ -18,4 +18,4 @@
 * docker-api (2.1.0)
 * git 2.30.2 (cve)
 * fixed curl on macOS
-* insped 4.28.0 
+* inspec 4.28.0 
