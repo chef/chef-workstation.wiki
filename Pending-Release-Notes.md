@@ -2,6 +2,7 @@
 
 - We resolved a failure running our embedded `curl` on macOS systems.
 - We updated the `chef-run` command to allow using symbols in resources defined on the command-line.
+- We resolved frozen string errors that could occur in Test Kitchen.
 
 ## Improvements
 
