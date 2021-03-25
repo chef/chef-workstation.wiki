@@ -1,8 +1,9 @@
 ## Bug Fixes
 
-- We resolved a failure running our embedded `curl` on macOS systems.
+- We resolved a failure running our embedded `curl` on macOS systems. Thanks for reporting this [@kmf](https://github.com/kmf).
 - We updated the `chef-run` command to allow using symbols in resources defined on the command-line.
-- We resolved frozen string errors that could occur in Test Kitchen.
+- We resolved frozen string errors that could occur in Test Kitchen. Thanks for the help with this [@tbugfinder](https://github.com/tbugfinder).
+- [@signe](https://github.com/signe) fixed fetching the validation key from AWS S3 with `knife ec2`.
 
 ## Improvements
 
