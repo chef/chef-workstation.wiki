@@ -1,9 +1,7 @@
 Chef Infra Client 16.12.3 -> 16.13.16
 
-
     chef-apply (0.6.3)
     chef-apply (0.6.7)
-
 
     chef-cli (4.0.0)
     chef-cli (4.0.1)
@@ -24,7 +22,7 @@ Chef Infra Client 16.12.3 -> 16.13.16
     kitchen-ec2 (3.9.0)
 
     train (3.5.5)
-    train (3.6.2)
+    train (3.7.0)
 
     train-aws (0.1.60)
     train-aws (0.2.0)
