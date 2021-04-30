@@ -32,4 +32,5 @@ Chef InSpec has been updated from 4.29.3 to 4.36.4
     kitchen-ec2 (3.9.0)
 
 
-Requires Ubuntu 18.04+
+- Requires Ubuntu 18.04+
+- openssl 1.1.1 on macOS for TLS 1.3
