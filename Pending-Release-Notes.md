@@ -30,3 +30,6 @@ Chef InSpec has been updated from 4.29.3 to 4.36.4
 
     kitchen-ec2 (3.8.0)
     kitchen-ec2 (3.9.0)
+
+
+Requires Ubuntu 18.04+
