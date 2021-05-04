@@ -11,11 +11,11 @@ We removed two legacy Chef Workflow (Delivery) commands in the chef-cli (Chef Wo
 
 ### Knife Changes
 
-### Renamed knife opc org commands
+#### Renamed knife opc org commands
 
 We've rewritten our knife-opc plugin and merged it into the main knife codebase. As part of this rewrite, the `knife opc org` commands have been renamed to `knife org`, and several of the user commands have merged into the existing `knife user` commands.
 
-#### Renamed Commands
+##### Renamed Commands
 
 - knife opc org create -> knife org create
 - knife opc org delete -> knife org delete
@@ -25,7 +25,7 @@ We've rewritten our knife-opc plugin and merged it into the main knife codebase.
 - knife opc org user add -> knife org user add
 - knife opc org user remove -> knife org user remove
 
-#### User Commands Now in Knife User
+##### User Commands Now in Knife User
 
 - knife opc user create -> knife user create
 - knife opc user delete -> knife user delete
@@ -34,9 +34,9 @@ We've rewritten our knife-opc plugin and merged it into the main knife codebase.
 - knife opc user password -> knife user password
 - knife opc user show -> knife user show
 
-### Simplified knife user create syntax
+#### Simplified knife user create syntax
 
-The `knife user create` command previously required passing the user's display name, first name, last name, e-mail, and password in order as arguments. Only the e-mail and password values are actually required by Chef Infra Server so simplified the syntax to allow passing just the required values. New flags have been introduced for each of the values and only the `--email` and `--password` flags are now required. The existing positional argument syntax will continue to work with a warning message, but will be removed in a future release.
+The `knife user create` command previously required passing the user's display name, first name, last name, e-mail, and password in order as arguments. Only the e-mail and password values are actually required by Chef Infra Server so we've simplified the syntax to allow passing just the required values. New flags have been introduced for each of the values and only the `--email` and `--password` flags are now required. The existing positional argument syntax will continue to work with a warning message, but will be removed in a future release.
 
 ### Fauxhai updated to 9.0
 
