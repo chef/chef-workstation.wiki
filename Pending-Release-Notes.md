@@ -29,11 +29,13 @@ Chef InSpec has been updated from 4.29.3 to 4.36.4
 
 ## Test Kitchen
 
-    kitchen-digitalocean (0.11.2)
-    kitchen-digitalocean (0.12.0)
+### Digital Ocean
 
-    kitchen-ec2 (3.8.0)
-    kitchen-ec2 (3.9.0)
+The `kitchen-digitalocean` driver has been updated to remove support for legacy platform values that no longer exist on Digital Ocean: `CoreOS`, `Ubuntu17`, `CentOS6` and to add support for `RancherOS`. A new getting started guide has also been added to the Test Kitchen docs at https://kitchen.ci/docs/drivers/digitalocean/.
+
+### Amazon AWS
+
+The `kitchen-ec2` driver for Amazon AWS has been updated to support GP3 EBS volume types on instances and to properly cleanup EBS volumes on termination on RHEL-based platforms. Thanks for the GP3 fix [@bdwyertech](https://github.com/bdwyertech)!
 
 # Platform Support
 
