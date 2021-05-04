@@ -1,4 +1,4 @@
-## Improvements
+## Breaking Changes
 
 ### Chef CLI
 
@@ -9,9 +9,34 @@ We removed two legacy Chef Workflow (Delivery) commands in the chef-cli (Chef Wo
 - `chef generate cookbook --workflow` now warns that the `--workflow` flag is no longer supported and generates a Chef cookbook—without the Chef Workflow build-cookbook.
 - `chef generate build-cookbook` now alerts that build-cookbook generation is no longer supported and exits with an error.
 
-### Cookstyle updated to 7.10.1
+### Knife Changes
 
-This update improves offense detection and autocorrelation in Ruby code.
+### Renamed knife opc org commands
+
+We've rewritten our knife-opc plugin and merged it into the main knife codebase. As part of this rewrite, the `knife opc org` commands have been renamed to `knife org`, and several of the user commands have merged into the existing `knife user` commands.
+
+#### Renamed Commands
+
+- knife opc org create -> knife org create
+- knife opc org delete -> knife org delete
+- knife opc org edit -> knife org edit
+- knife opc org list -> knife org list
+- knife opc org show -> knife org show
+- knife opc org user add -> knife org user add
+- knife opc org user remove -> knife org user remove
+
+#### User Commands Now in Knife User
+
+- knife opc user create -> knife user create
+- knife opc user delete -> knife user delete
+- knife opc user edit -> knife user edit
+- knife opc user list -> knife user list
+- knife opc user password -> knife user password
+- knife opc user show -> knife user show
+
+### Simplified knife user create syntax
+
+The `knife user create` command previously required passing the user's display name, first name, last name, e-mail, and password in order as arguments. Only the e-mail and password values are actually required by Chef Infra Server so simplified the syntax to allow passing just the required values. New flags have been introduced for each of the values and only the `--email` and `--password` flags are now required. The existing positional argument syntax will continue to work with a warning message, but will be removed in a future release.
 
 ### Fauxhai updated to 9.0
 
@@ -64,6 +89,12 @@ cookstyle -a --only Chef/Deprecations/DeprecatedChefSpecPlatform
 - Ubuntu 14.04
 - Windows 20008 R2
 
+## Improvements
+
+### Chef Infra Client 17
+
+Chef Workstation now includes Chef Infra Client 17 with the new Compliance Phase and many other improvements. For a complete list of what's new see the [Chef Infra Client 17.0 Release Notes](https://docs.chef.io/release_notes_client/#whats-new-in-170) and our [Chef Infra Client 17 Launch Webinar](https://www.youtube.com/watch?v=cj29Io6vrCI).
+
 ## Chef InSpec
 
 Chef InSpec has been updated from 4.29.3 to 4.36.4 with the following improvements and bug fixes:
@@ -95,6 +126,10 @@ The `kitchen-digitalocean` driver update removes support for legacy platform val
 ### Amazon AWS Driver Update
 
 The Amazon AWS `kitchen-ec2` driver update adds support for GP3 EBS volume types on instances and proper cleanup of EBS volumes on termination on RHEL-based platforms. Thanks for the GP3 fix [@bdwyertech](https://github.com/bdwyertech)!
+
+### Cookstyle updated to 7.10.1
+
+This update improves offense detection and autocorrelation in Ruby code.
 
 ## Platform Support
 
