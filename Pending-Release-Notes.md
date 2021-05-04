@@ -35,9 +35,6 @@ Chef InSpec has been updated from 4.29.3 to 4.36.4
     kitchen-ec2 (3.8.0)
     kitchen-ec2 (3.9.0)
 
-
-- Requires Ubuntu 18.04+
-
 # Platform Support
 
 Ubuntu 16.04 packages will no longer be produced for Chef Workstation as Ubuntu 16.04 became EOL at the end of April 2021.
