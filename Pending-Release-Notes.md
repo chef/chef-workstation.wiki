@@ -104,3 +104,7 @@ Ruby has been updated to 2.7.3, which provides a large number of bug fixes and a
 
 - [CVE-2021-28966](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-28966)
 - [CVE-2021-28966](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-28966)
+
+## git 2.31.1
+
+The embedded git client in Chef Workstation has been updated to 2.31.1 to resolve [CVE-2021-21300](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-21300)
