@@ -8,10 +8,6 @@ We have also removed two of the legacy Chef Workflow (Delivery) commands in the 
 - `chef generate cookbook --workflow` will now warn that the `--workflow` flag is no longer supported and generate a cookbook without a Chef Workflow build-cookbook instead.
 - `chef generate build-cookbook` will warn that build-cookbook generation is no longer supported and exit with an error.
 
-## Chef Infra Client
-
-Chef Infra Client has been updated from 16.12.3 to 16.13.16
-
 ## Cookstyle
 
 Cookstyle has been updated from 7.10.0 to 7.10.1, which improves offense detection and autocorrelation in Ruby code.
