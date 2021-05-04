@@ -1,28 +1,36 @@
-# Improvements
+## Improvements
 
-## Chef CLI
+### Chef CLI
 
-The `chef shell-init` CLI command has been improved to not updated the `SHELL` env variable with the Chef Workstation path if it is already in the PATH variable.
+The `chef shell-init` CLI command checks for the Chef Workstation PATH variable before adding it, ensuring that it appears only once in your PATH.
 
-We have also removed two of the legacy Chef Workflow (Delivery) commands in the chef-cli since Chef Workflow is EOL as of December 2020.
-- `chef generate cookbook --workflow` will now warn that the `--workflow` flag is no longer supported and generate a cookbook without a Chef Workflow build-cookbook instead.
-- `chef generate build-cookbook` will warn that build-cookbook generation is no longer supported and exit with an error.
+We removed two legacy Chef Workflow (Delivery) commands in the chef-cli (Chef Workflow reached end-of-life status in December 2020):
 
-## Cookstyle
+- `chef generate cookbook --workflow` now warns that the `--workflow` flag is no longer supported and generates a Chef cookbook—without the Chef Workflow build-cookbook.
+- `chef generate build-cookbook` now alerts that build-cookbook generation is no longer supported and exits with an error.
 
-Cookstyle has been updated from 7.10.0 to 7.10.1, which improves offense detection and autocorrelation in Ruby code.
+### Cookstyle updated to 7.10.1
 
-## Fauxhai
+This update improves offense detection and autocorrelation in Ruby code.
 
-The Fauxhai engine used to mock Ohai data in ChefSpec tests has been updated to 9.0. This release removes all previously deprecated Fauxhai definitions which have alerted during their use over the last year. These platforms have been removed either due to the platform reaching end-of-life status with the vendor or newer minor releases of the platform being available in Fauxhai.
+### Fauxhai updated to 9.0
 
-In general, make sure to write ChefSpec tests that reference the major version (or no version at all) of the platform so that Fauxhai can automatically pick the latest version. Allowing Fauxhai to best chose the version of the minor or major platform release ensures your specs continue to run as new platforms are released and older Fauxhai data is removed.
+The Fauxhai engine mocks Ohai data in ChefSpec tests. The 9.0 release removes all the deprecated Fauxhai definitions—the ones that warned you of their impending deprecation every time you used them this past year. 
 
-To automatically migrate ChefSpec tests to use newer platforms you use the [Chef/Deprecations/DeprecatedChefSpecPlatform](https://docs.chef.io/workstation/cookstyle/chef_deprecations_deprecatedchefspecplatform/) Cookstyle cop, which will autocorrect many specs:
+The Fauxhai community team removed platforms that:
 
-`cookstyle -a --only Chef/Deprecations/DeprecatedChefSpecPlatform`
+- have reached end-of-life status and are no longer supported.
+- have newer minor release versions available in Fauxhai.
 
-### Platforms Removed
+The best practice for referencing platforms in ChefSpec tests is to use a platform's major version or no version at all, which lets Fauxhai automatically pick the latest version. This practice ensures that your specs will continue to run, even as new platforms are released and older ones are removed.
+
+To automatically migrate ChefSpec tests to use newer platforms, use the [Chef/Deprecations/DeprecatedChefSpecPlatform](https://docs.chef.io/workstation/cookstyle/chef_deprecations_deprecatedchefspecplatform/) Cookstyle cop. This cop will autocorrect many specs. Run it with:
+
+```ruby
+cookstyle -a --only Chef/Deprecations/DeprecatedChefSpecPlatform`
+```
+
+### Fauxhai Platforms Removed
 
 - AIX 6.1
 - Amazon Linux 2015.03
@@ -62,13 +70,13 @@ Chef InSpec has been updated from 4.29.3 to 4.36.4 with the following improvemen
 
 ### New Features
 
-- Added the selinux resource which includes support for modules and booleans.
+- Added the SELinux resource, which includes support for modules and booleans.
 - Added the pattern input option for DSL and metadata inputs.
 - Added the `members_array` property for group & groups resources.
 - Train now reads the username and port from the `.ssh/config` file and will use these values if present.
 - Added the new `--reporter-include-source` CLI option, which includes the source code of the controls in the output of the CLI reporter. 
 - Added ability to pass inputs to InSpec shell using input file and cli.
-- Commands can now be set to timeout using the [command resource](https://docs.chef.io/inspec/resources/command/) or the [`--command-timeout`](https://docs.chef.io/inspec/cli/) option in the CLI. Commands timeout by default after one hour.
+- Commands can now be set to timeout using the [command resource](https://docs.chef.io/inspec/resources/command/) or the [`--command timeout`](https://docs.chef.io/inspec/cli/) option in the CLI. Commands timeout by default after one hour.
 - Added the [`--docker-url`](https://docs.chef.io/inspec/cli/) CLI option, which can be used to specify the URI to connect to the Docker Engine.
 - Added support for targeting Linux and Windows containers running on Docker for Windows.
 
@@ -80,27 +88,27 @@ Chef InSpec has been updated from 4.29.3 to 4.36.4 with the following improvemen
 
 ## Test Kitchen
 
-### Digital Ocean
+### Digital Ocean Driver Update
 
-The `kitchen-digitalocean` driver has been updated to remove support for legacy platform values that no longer exist on Digital Ocean: `CoreOS`, `Ubuntu17`, `CentOS6` and to add support for `RancherOS`. A new getting started guide has also been added to the Test Kitchen docs at https://kitchen.ci/docs/drivers/digitalocean/.
+The `kitchen-digitalocean` driver update removes support for legacy platform values that no longer exist on Digital Ocean: `CoreOS`, `Ubuntu17`, `CentOS6` and it adds support for `RancherOS`. The Test Kitchen docs have a new [Digital Ocean getting started guide](https://kitchen.ci/docs/drivers/digitalocean/).
 
-### Amazon AWS
+### Amazon AWS Driver Update
 
-The `kitchen-ec2` driver for Amazon AWS has been updated to support GP3 EBS volume types on instances and to properly cleanup EBS volumes on termination on RHEL-based platforms. Thanks for the GP3 fix [@bdwyertech](https://github.com/bdwyertech)!
+The Amazon AWS `kitchen-ec2` driver update adds support for GP3 EBS volume types on instances and proper cleanup of EBS volumes on termination on RHEL-based platforms. Thanks for the GP3 fix [@bdwyertech](https://github.com/bdwyertech)!
 
-# Platform Support
+## Platform Support
 
 Ubuntu 16.04 packages will no longer be produced for Chef Workstation as Ubuntu 16.04 became EOL at the end of April 2021.
 
-# Security
+## Security Updates
 
-## Ruby 2.7.3
+### Ruby updated to 2.7.3
 
-Ruby has been updated to 2.7.3, which provides a large number of bug fixes and also resolves the following CVEs:
+This Ruby version provides a large number of bug fixes and resolves the following CVEs:
 
 - [CVE-2021-28966](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-28966)
 - [CVE-2021-28966](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-28966)
 
-## git 2.31.1
+### git updated to 2.31.1
 
-The embedded git client in Chef Workstation has been updated to 2.31.1 to resolve [CVE-2021-21300](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-21300)
+This update to the embedded git client in Chef Workstation resolves [CVE-2021-21300](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2021-21300)
