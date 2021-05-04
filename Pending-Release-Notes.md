@@ -26,8 +26,8 @@ The best practice for referencing platforms in ChefSpec tests is to use a platfo
 
 To automatically migrate ChefSpec tests to use newer platforms, use the [Chef/Deprecations/DeprecatedChefSpecPlatform](https://docs.chef.io/workstation/cookstyle/chef_deprecations_deprecatedchefspecplatform/) Cookstyle cop. This cop will autocorrect many specs. Run it with:
 
-```ruby
-cookstyle -a --only Chef/Deprecations/DeprecatedChefSpecPlatform`
+```
+cookstyle -a --only Chef/Deprecations/DeprecatedChefSpecPlatform
 ```
 
 ### Fauxhai Platforms Removed
