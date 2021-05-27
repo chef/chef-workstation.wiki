@@ -27,3 +27,7 @@ Cookstyle has been updated from 7.10 to 7.13.
 ## Security
 
 macOS builds of Chef Workstation now ship with OpenSSL 1.1.1, which enabled TLS 1.3 communication with Chef services such as Supermarket, Chef Infra Server, and Chef Habitat Builder.
+
+## Known Issues
+
+Chef Workstation 21.5.420 introduced a regression causing failures when running some knife commands. We are currently working towards a fix for this issue, which we hope to ship in the next release of Chef Workstation. If you encounter failures running knife commands please install [Chef Workstation 21.4.365](https://downloads.chef.io/tools/workstation/stable?v=21.4.365)
