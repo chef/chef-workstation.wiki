@@ -23,7 +23,7 @@ Chef InSpec has been updated from 4.36.4 to 4.37.20 with the following bug fixes
 - Modified the windows_feature resource to indicate if a feature is enabled rather than just available.
 - `inspec detect --no-color` returns color-free output 
 
-### Chef Habitat
+### Chef Habitat 1.6.319
 
 The Chef Habitat CLI has been updated from 1.6.288 to 1.6.319 with performance and stability improvements.
 
@@ -35,7 +35,7 @@ The Chef CLI has been updated to 5.1. This new release includes a new `--yaml` f
 
 The Knife CLI has been updated from 17.0 to 17.2, which includes several fixes for failures running knife commands.
 
-### Cookstyle
+### Cookstyle 7.13
 
 Cookstyle has been updated from 7.10 to 7.13 with the following improvements:
 
