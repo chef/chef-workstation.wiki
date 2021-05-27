@@ -1,7 +1,29 @@
-* Chef 17.1
-* chef CLI 5.0.1 -> 5.1.0
-* cookstyle 7.10.1 -> 7.12.6
-* inspec 4.36.4 -> 4.37.20
-* knife 17.0.42 -> 17.2.11
-* macos builds now use openssl 1.1.1 for TLS 1.3 support
-* hab bump from 1.6.288 to 1.6.319
+## Updated Tools
+
+### Chef Infra Client 17.1
+
+The Chef Infra Client
+
+### Chef InSpec 4.37.20
+
+Chef InSpec has been updated from 4.36.4 to 4.37.20
+
+### Chef Habitat
+
+The Chef Habitat CLI has been updated from 1.6.288 to 1.6.319 with performance and stability improvements.
+
+### Chef CLI 5.1
+
+The Chef CLI has been updated to 5.1 
+
+### Knife 17.2
+
+The Knife CLI has been updated from 17.0 to 17.2
+
+### Cookstyle
+
+Cookstyle has been updated from 7.10 to 7.13.
+
+## Security
+
+macOS builds of Chef Workstation now ship with OpenSSL 1.1.1, which enabled TLS 1.3 communication with Chef services such as Supermarket, Chef Infra Server, and Chef Habitat Builder.
