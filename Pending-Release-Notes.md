@@ -1,8 +1,4 @@
-## New Features
--
-## Improvements
--
 ## Bug Fixes
--
-## Backward Incompatibilities
--
+
+- Failures running `knife org user add` are resolved.
+- Failures running `knife configure` are resolved.
