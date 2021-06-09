@@ -6,7 +6,7 @@
 
 ### Ruby 3.0
 
-Ruby has been updated from 2.7.2 to 3.0.1. The Ruby 3.0 release includes improved performance and aligns Chef Workstation with the release of Ruby in Chef Infra Client 17.
+Ruby has been updated from 2.7.3 to 3.0.1. The Ruby 3.0 release includes improved performance and aligns Chef Workstation with the release of Ruby in Chef Infra Client 17 for maximum compatibility.
 
 ### Chef InSpec
 
