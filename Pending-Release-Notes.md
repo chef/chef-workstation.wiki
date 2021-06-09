@@ -27,7 +27,7 @@ Chef InSpec has been updated from 4.37.20 to 4.37.23:
 
 - Removed support for Chef Compliance Server and Chef Automate 1 from the `inspec automate` command, as both products are EOL. ([#5534](https://github.com/inspec/inspec/pull/5534))
 
-#### Knife Azure
+### Knife Azure
 
 The knife-azure plugin has been updated from 3.0.6 to 4.0.0. This major release removes the legacy `knife azure` commands that were based on the Azure ASM API deprecated in 2018. `knife azurerm` commands will continue to function as they are based on the modern Azure ARM API.
 
