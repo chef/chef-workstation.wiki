@@ -31,6 +31,10 @@ Chef InSpec has been updated from 4.37.20 to 4.37.23:
 
 The knife-azure plugin has been updated from 3.0.6 to 4.0.0. This major release removes the legacy `knife azure` commands that were based on the Azure ASM API deprecated in 2018. `knife azurerm` commands will continue to function as they are based on the modern Azure ARM API.
 
+### Kitchen InSpec
+
+The `kitchen-inspec` plugin has been updated to from 2.4.1 to 2.4.3, which adds a `forward_agent` option for connecting to the host using SSH Agent Forwarding.
+
 ## Security
 
 ### Nokogiri
