@@ -1,6 +1,6 @@
 ## Bug Fixes
 
-- Errors running various knife commands have been resolved.
+- Resolved errors from running various knife commands.
 
 ## Upgraded Components
 
