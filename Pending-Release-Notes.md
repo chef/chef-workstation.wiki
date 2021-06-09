@@ -31,7 +31,7 @@ The knife-azure plugin has been updated from 3.0.6 to 4.0.0. This major release 
 
 ### Nokogiri
 
-nokogiri 1.10.10 -> 1.11.7
+Nokogiri was updated to 1.11.7 to resolve [CVE-2020-26247](https://nvd.nist.gov/vuln/detail/CVE-2020-26247).
 
 
 
