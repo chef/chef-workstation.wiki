@@ -25,7 +25,7 @@ Chef InSpec has been updated from 4.37.20 to 4.37.23:
 
 #### Backward Incompatibilities
 
-- Removed support for Chef Compliance Server and Chef Automate 1 from the `inspec automate` command, as both products are EOL. ([#5534](https://github.com/inspec/inspec/pull/5534))
+- Removed support for Chef Compliance Server and Chef Automate 1 from the `inspec automate` command, as both products are EOL.
 
 ### Knife Azure
 
