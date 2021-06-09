@@ -8,7 +8,11 @@
 
 Ruby has been updated from 2.7.3 to 3.0.1. The Ruby 3.0 release includes improved performance and aligns Chef Workstation with the release of Ruby in Chef Infra Client 17 for maximum compatibility.
 
-### Chef InSpec
+### Chef Infra Client 17.2
+
+Chef Infra Client has been updated from 17.1 to 17.2. This release includes a new `--slow-report` flag for displaying the slowest resources in a client run, improved allowlist/denylist functionality with Automate reporting, and many improved resources. See the [Chef Infra Client Release Notes](https://docs.chef.io/release_notes_client/#whats-new-in-172) for complete details
+
+### Chef InSpec 4.37.23
 
 Chef InSpec has been updated from 4.37.20 to 4.37.23:
 
