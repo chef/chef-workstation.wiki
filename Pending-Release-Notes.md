@@ -1,8 +1,8 @@
 ## Bug Fixes
 
-## Upgraded Components
+- Errors running various knife commands have been resolved.
 
-- Errors running various knife commands have been resolved by upgrading to Ruby 3.0.
+## Upgraded Components
 
 ### Ruby 3.0
 
