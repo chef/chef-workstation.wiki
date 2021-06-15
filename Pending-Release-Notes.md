@@ -31,4 +31,23 @@ provisioner:
   slow_resource_report true
 ```
 
+### Kitchen Dokken
 
+The Kitchen Dokken driver for testing Chef Infa cookbooks in Docker containers has been updated to 2.13:
+
+#### Bug Fixes
+
+- Fixes execution failures on Windows. Thanks for this fix [@jakauppila](https://github.com/jakauppila)!
+- Fixes failures when running on Podman instead of Docker. Thanks for this fix [@tomhughes](https://github.com/tomhughes)!
+
+#### Slow Resource Report Support
+
+Kitchen Dokken has also been updated to support Chef Infra Client 17.2's new slow resource report for displaying the slowest resources in a Chef Infra Client run. You can enable this report by setting the `slow_resource_report` configuration option in the `dokken` provisioner:
+
+```
+provisioner:
+  name: dokken
+  # set the configuration value to true to display the 10 slowest resources
+  # or set it to the number of resources you'd like to display
+  slow_resource_report true
+```
