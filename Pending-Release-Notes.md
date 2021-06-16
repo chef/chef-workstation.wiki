@@ -58,3 +58,12 @@ Chef InSpec has been updated from 4.37.25 to 4.37.30 with the following bugfixes
 
 - Fixed the mysql_session resource to raise an exception if there is an error in a connection or query.
 - Fixed the postgres_session resource to raise an exception if there is an error in a connection or query.
+
+## Security
+
+### Curl
+
+The embedded `curl` in Chef Workstation has been updated to 7.77 to resolve the following CVEs:
+
+- [CVE-2021-22901](https://nvd.nist.gov/vuln/detail/CVE-2021-22901)
+- [CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)
