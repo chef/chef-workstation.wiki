@@ -1,4 +1,4 @@
-## Bug Fixes
+## Regression Fixes
 
 - The Chef Workstation toolbar app now properly shows the installed version of Workstation.
 - Resolves failures running Berkshelf including failures running ChefSpec in GitHub actions when cookbooks use Berkshelf for depsolving. Thanks for these fixes [@ramereth](https://github.com/ramereth)! 
@@ -51,3 +51,10 @@ provisioner:
   # or set it to the number of resources you'd like to display
   slow_resource_report true
 ```
+
+### Chef InSpec 4.37.30
+
+Chef InSpec has been updated from 4.37.25 to 4.37.30 with the following bugfixes:
+
+- Fixed the mysql_session resource to raise an exception if there is an error in a connection or query.
+- Fixed the postgres_session resource to raise an exception if there is an error in a connection or query.
