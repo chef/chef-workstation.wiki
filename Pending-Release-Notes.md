@@ -1,7 +1,7 @@
 ## Bug Fixes
 
 - The Chef Workstation toolbar app now properly shows the installed version of Workstation.
-- Resolved failures running ChefSpec in GitHub actions when cookbooks use Berkshelf for depsolving.
+- Resolves failures running Berkshelf including failures running ChefSpec in GitHub actions when cookbooks use Berkshelf for depsolving. Thanks for these fixes [@ramereth](https://github.com/ramereth)! 
 - Resolved ChefSpec failures on Windows.
 
 ## Updated Components
@@ -17,7 +17,7 @@ Test Kitchen has been updated to 2.12.0:
 #### Bug Fixes
 
 - Fixes failures running the `kitchen console` command which were caused by changes in Ruby's `pry` gem. Thanks for this fix [@jayaddison-collabora](https://github.com/jayaddison-collabora)!
-- Test Kitchen will now continue to run even if an SSH connection fails in `lifecycle_hooks` and `skipable` is set to `true`. Thanks for this fix [@tarcinil](https://github.com/tarcinil)!
+- Test Kitchen will now continue to run even if an SSH connection fails in `lifecycle_hooks` and `skippable` is set to `true`. Thanks for this fix [@tarcinil](https://github.com/tarcinil)!
 
 #### Slow Resource Report Support
 
