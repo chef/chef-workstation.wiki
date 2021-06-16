@@ -61,9 +61,9 @@ Chef InSpec has been updated from 4.37.25 to 4.37.30 with the following bugfixes
 
 ## Security
 
-### Curl
+### curl 7.77
 
-The embedded `curl` in Chef Workstation has been updated to 7.77 to resolve the following CVEs:
+The embedded `curl` command in Chef Workstation has been updated to 7.77 to resolve the following CVEs:
 
 - [CVE-2021-22901](https://nvd.nist.gov/vuln/detail/CVE-2021-22901)
 - [CVE-2021-22898](https://nvd.nist.gov/vuln/detail/CVE-2021-22898)
