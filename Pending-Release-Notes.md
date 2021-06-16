@@ -1,7 +1,7 @@
 ## Regression Fixes
 
 - The Chef Workstation toolbar app now properly shows the installed version of Workstation.
-- Resolves failures running Berkshelf including failures running ChefSpec in GitHub actions when cookbooks use Berkshelf for depsolving. Thanks for these fixes [@ramereth](https://github.com/ramereth)! 
+- Resolves failures running Berkshelf, including failures running ChefSpec in GitHub actions when cookbooks use Berkshelf for depsolving. Thanks for these fixes [@ramereth](https://github.com/ramereth)! 
 - Resolved ChefSpec failures on Windows.
 
 ## Updated Components
