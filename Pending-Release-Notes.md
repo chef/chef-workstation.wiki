@@ -7,5 +7,5 @@ train (3.7.4)
 knife 17.2.38
 knife 17.3.13
 
-EL 8 specific packages
-FIPS enabled Ubuntu packages
+* EL 8 specific packages
+* FIPS enabled Ubuntu packages
