@@ -25,7 +25,7 @@ run_list "base::default"
 default_source :supermarket
 ```
 
-### chef export With Defined Policygroups
+### Defined Policy Groups in Exports
 
 The `chef export` command now includes a new `--policy_group` flag that allows you to define a Policy Group in the exported tarball.
 
