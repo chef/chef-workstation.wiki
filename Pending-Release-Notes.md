@@ -89,6 +89,16 @@ suites:
       - recipe[base]
 ```
 
+#### Attaching Elastic Network Interfaces in AWS
+
+A new `elastic_network_interface_id` configuration option allows you to specify the Elastic Network Interface ID to attached to new AWS test instances.
+
+```yaml
+driver:
+  name: ec2
+  elastic_network_interface_id: eni-0545666738adeed14
+```
+
 ### Ubuntu FIPS Support
 
 Chef Workstation Ubuntu packages are now FIPS enabled for all your FedRAMP needs.
