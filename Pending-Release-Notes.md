@@ -2,15 +2,36 @@
 
 - Resolves Ruby crashes that could occur when running `knife ssh` or `knife bootstrap`
 
-## Updated Components
+## New Features
 
-### Chef CLI 5.1
+### Policyfile.rb metadata Helper
 
-Chef CLI has been updated from 5.1.0 to 5.2.0
+You can now use a new `metadata` helper in Policyfiles. This helper read's from a local cookbook's `metadata.rb` file instead of requiring the cookbook `name` and `path` be defined in the Policyfile.
 
-### CookStyle 7.14.2
+Existing Policyfile:
 
-Cookstyle has been updated from 7.13 to 7.14.2.
+```ruby
+name "base"
+run_list "base::default"
+default_source :supermarket
+cookbook "base", path: "."
+```
+
+Policyfile Using metadata Helper:
+
+```ruby
+metadata
+run_list "base::default"
+default_source :supermarket
+```
+
+### chef export With Defined Policygroups
+
+The `chef export` command now includes a new `--policy_group` flag that allows you to define a Policy Group in the exported tarball.
+
+### New Cookstyle Cops
+
+Cookstyle has been updated from 7.13 to 7.14 with additional cops and an updated RuboCop engine.
 
 #### RuboCop 1.17
 
@@ -35,12 +56,6 @@ The `Chef/Deprecations/AttributeHelper` cop detects Chef InSpec profiles that us
 `Enabled by default`: True
 
 `Autocorrects`: False
-
-## Packaging Improvements
-
-### Native RHEL 8 Packages
-
-Chef Workstation packages are now built specifically for RHEL 8. This resolves false-positive warnings from some compliance scanners that alert when an installed package includes the wrong 'el' release in the filename.
 
 ### Ubuntu FIPS Support
 
