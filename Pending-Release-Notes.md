@@ -65,6 +65,16 @@ The `Chef/Deprecations/PolicyfileCommunitySource` cop detects Policyfile.rb file
 
 `Autocorrects`: True
 
+### Test Kitchen Improvements
+
+#### New default chef_infra Provisioner
+
+We've renamed the existing `chef_zero` Test Kitchen provisioner to `chef_infra` to make it more clear that this is the preferred provisioner for testing Chef Infra cookbooks. If you have `kitchen.yml` configs using the existing `chef_zero` provisioner don't fear though because this change is fully backward compatible. We've also updated the default provisioner in Test Kitchen from `chef_solo` to `chef_infra` so you can now leave out the provisioner configuration and still get Chef Infra cookbook testing. Please note if you prefer to test with Chef Solo you will now need to explicitly set the provisioner to `chef_solo`.
+
+#### Berkshelf / Policyfiles Update Automatically
+
+We've changed Test Kitchen to automatically run a `berks update` or `chef update` before testing systems. This way you always test the latest cookbook code on your workstation. Previously, if you updated a cookbook you may have not been testing the latest changes. If you prefer to test an existing `Policyfile.lock` without updating it, you'll want to add `always_update_cookbooks false` to the provisioner section of your `kitchen.yml` file.
+
 ### Ubuntu FIPS Support
 
 Chef Workstation Ubuntu packages are now FIPS enabled for all your FedRAMP needs.
