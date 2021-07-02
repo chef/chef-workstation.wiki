@@ -4,7 +4,9 @@
 
 ## New Features
 
-### Policyfile.rb metadata Helper
+### Policyfile Improvements
+
+#### Policyfile.rb metadata Helper
 
 You can now use a new `metadata` helper in Policyfiles. This helper read's from a local cookbook's `metadata.rb` file instead of requiring the cookbook `name` and `path` be defined in the Policyfile.
 
@@ -25,7 +27,7 @@ run_list "base::default"
 default_source :supermarket
 ```
 
-### Defined Policy Groups in Exports
+#### Defined Policy Groups in Exports
 
 The `chef export` command now includes a new `--policy_group` flag that allows you to define a Policy Group in the exported tarball.
 
@@ -74,6 +76,18 @@ We've renamed the existing `chef_zero` Test Kitchen provisioner to `chef_infra` 
 #### Berkshelf / Policyfiles Update Automatically
 
 We've changed Test Kitchen to automatically run a `berks update` or `chef update` before testing systems. This way you always test the latest cookbook code on your workstation. Previously, if you updated a cookbook you may have not been testing the latest changes. If you prefer to test an existing `Policyfile.lock` without updating it, you'll want to add `always_update_cookbooks false` to the provisioner section of your `kitchen.yml` file.
+
+#### Specifying Policy Groups
+
+A new `policy_group` config has been added to allow setting the Policy Group to test a cookbook with. This can be set in the provisioner block or within individual suites.
+
+```yaml
+suites:
+  - name: default
+    policy_group: production
+    run_list:
+      - recipe[base]
+```
 
 ### Ubuntu FIPS Support
 
