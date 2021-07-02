@@ -1,4 +1,4 @@
-## Regression Fixes
+## Bug Fixes
 
 - Resolves Ruby crashes that could occur when running `knife ssh` or `knife bootstrap`
 
