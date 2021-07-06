@@ -1,6 +1,6 @@
 ## Bug Fixes
 
-- Resolves Ruby crashes that could occur when running `knife ssh` or `knife bootstrap`
+- Resolved Ruby crashes that occurred intermittently when running `knife ssh` or `knife bootstrap`.
 
 ## New Features
 
@@ -8,30 +8,30 @@
 
 #### Policyfile.rb metadata Helper
 
-You can now use a new `metadata` helper in Policyfiles. This helper read's from a local cookbook's `metadata.rb` file instead of requiring the cookbook `name` and `path` be defined in the Policyfile.
+Policyfiles has a new `metadata` helper. This helper gets a local cookbook's `name` and `path` from the `metadata.rb` file instead of requiring them in the Policyfile.
 
 Existing Policyfile:
 
 ```ruby
-name "base"
+name "base" # cookbook name
 run_list "base::default"
 default_source :supermarket
-cookbook "base", path: "."
+cookbook "base", path: "." # cookbook path
 ```
 
-Policyfile Using metadata Helper:
+Policyfile using the `metadata` helper:
 
 ```ruby
-metadata
+metadata # invokes the metadata helper
 run_list "base::default"
 default_source :supermarket
 ```
 
 #### Defined Policy Groups in Exports
 
-The `chef export` command now includes a new `--policy_group` flag that allows you to define a Policy Group in the exported tarball.
+The `chef export` command now includes a new `--policy_group` flag that allows you to define a policy group (a set of hosts in a deployed unit) in the exported tarball.
 
-### New Cookstyle Cops
+### Cookstyle 7.15.1
 
 Cookstyle has been updated from 7.13 to 7.15.1 with additional cops and an updated RuboCop engine.
 
@@ -41,11 +41,11 @@ The RuboCop engine that powers Cookstyle has been updated to 1.18.3. This new re
 
 #### New Cops
 
-Cookstyle now includes Chef InSpec specific Cops in the `InSpec/Deprecations` department. These new Chef InSpec cops help with the migration from InSpec `attributes` to `inputs`. We plan to add additional deprecation and correctness cops for InSpec in the future. If you have any ideas for InSpec cops you'd like to see added, please [request a new cop](https://github.com/chef/cookstyle/issues/new?assignees=&labels=Status%3A+Untriaged%2C+New+Cop+Proposal&template=NEW_COP_REQUEST.md).
+We added Chef InSpec-specific Cookstyle Cops to the `InSpec/Deprecations` department. These cops help with the migration from InSpec `attributes` to `inputs`. Watch for additional deprecation and correctness cops for InSpec in the future. You can also [request a new cop](https://github.com/chef/cookstyle/issues/new?assignees=&labels=Status%3A+Untriaged%2C+New+Cop+Proposal&template=NEW_COP_REQUEST.md) for Chef InSpec!
 
 ##### InSpec/Deprecations/AttributeDefault
 
-The `Chef/Deprecations/AttributeDefault` cop detects Chef InSpec profiles that pass the `default` option to `attribute` or `input` helpers instead of the newer `value` option.
+The `Chef/Deprecations/AttributeDefault` cop detects Chef InSpec profiles that use the deprecated pattern of passing the `default` option to `attribute` or `input` helpers instead of passing it to the newer `value` option.
 
 `Enabled by default`: True
 
@@ -71,15 +71,16 @@ The `Chef/Deprecations/PolicyfileCommunitySource` cop detects Policyfile.rb file
 
 #### New default chef_infra Provisioner
 
-We've renamed the existing `chef_zero` Test Kitchen provisioner to `chef_infra` to make it more clear that this is the preferred provisioner for testing Chef Infra cookbooks. If you have `kitchen.yml` configs using the existing `chef_zero` provisioner don't fear though because this change is fully backward compatible. We've also updated the default provisioner in Test Kitchen from `chef_solo` to `chef_infra` so you can now leave out the provisioner configuration and still get Chef Infra cookbook testing. Please note if you prefer to test with Chef Solo you will now need to explicitly set the provisioner to `chef_solo`.
+We renamed the `chef_zero` Test Kitchen provisioner to `chef_infra`, making it clear that it is the preferred provisioner for testing Chef Infra cookbooks. This change is backward-compatible, so your existing `kitchen.yml` configurations will still work. 
+We renamed `chef_solo` Test Kitchen to `chef_infra`. Even if you leave the provisioner configuration unassigned, you will still get Chef Infra cookbook testing. To test with Chef Solo, you need to set the provisioner to `chef_solo` explicitly.
 
 #### Berkshelf / Policyfiles Update Automatically
 
-We've changed Test Kitchen to automatically run a `berks update` or `chef update` before testing systems. This way you always test the latest cookbook code on your workstation. Previously, if you updated a cookbook you may have not been testing the latest changes. If you prefer to test an existing `Policyfile.lock` without updating it, you'll want to add `always_update_cookbooks false` to the provisioner section of your `kitchen.yml` file.
+We've changed Test Kitchen to automatically run `berks update` or `chef update` before testing, so you're always testing the latest cookbook code on your workstation. If you prefer to test an existing `Policyfile.lock` without updating it, add `always_update_cookbooks false` to the provisioner section of your `kitchen.yml` file.
 
 #### Specifying Policy Groups
 
-A new `policy_group` config has been added to allow setting the Policy Group to test a cookbook with. This can be set in the provisioner block or within individual suites.
+We added a new `policy_group` configuration that allows setting the policy group for testing a cookbook. Set this in the provisioner block or in individual suites.
 
 ```yaml
 suites:
@@ -91,7 +92,7 @@ suites:
 
 #### Attaching Elastic Network Interfaces in AWS
 
-A new `elastic_network_interface_id` configuration option allows you to specify the Elastic Network Interface ID to attached to new AWS test instances.
+We added a new `elastic_network_interface_id` configuration option that allows you to specify the Elastic Network Interface ID attached to new AWS test instances.
 
 ```yaml
 driver:
