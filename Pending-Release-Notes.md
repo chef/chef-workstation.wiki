@@ -71,8 +71,7 @@ The `Chef/Deprecations/PolicyfileCommunitySource` cop detects Policyfile.rb file
 
 #### New default chef_infra Provisioner
 
-We renamed the `chef_zero` Test Kitchen provisioner to `chef_infra`, making it clear that it is the preferred provisioner for testing Chef Infra cookbooks. This change is backward-compatible, so your existing `kitchen.yml` configurations will still work. 
-We renamed `chef_solo` Test Kitchen to `chef_infra`. Even if you leave the provisioner configuration unassigned, you will still get Chef Infra cookbook testing. To test with Chef Solo, you need to set the provisioner to `chef_solo` explicitly.
+We renamed the `chef_zero` Test Kitchen provisioner to `chef_infra`, making it clear that it is the preferred provisioner for testing Chef Infra cookbooks. This change is backward-compatible, so your existing `kitchen.yml` configurations will still work. We also changed Test Kitchen's default provisioned from `chef_solo` to `chef_infra`. Even if you leave the provisioner configuration unassigned, you will still get Chef Infra cookbook testing. To test with Chef Solo, you need to set the provisioner to `chef_solo` explicitly.
 
 #### Berkshelf / Policyfiles Update Automatically
 
