@@ -76,11 +76,11 @@ We renamed `chef_solo` Test Kitchen to `chef_infra`. Even if you leave the provi
 
 #### Berkshelf / Policyfiles Update Automatically
 
-We've changed Test Kitchen to automatically run `berks update` or `chef update` before testing, so you're always testing the latest cookbook code on your workstation. If you prefer to test an existing `Policyfile.lock` without updating it, add `always_update_cookbooks false` to the provisioner section of your `kitchen.yml` file.
+We changed Test Kitchen to automatically run `berks update` or `chef update` before testing, so you're always testing the latest cookbook code on your workstation. If you prefer to test an existing `Policyfile.lock` without updating it, add `always_update_cookbooks false` to the provisioner section of your `kitchen.yml` file.
 
 #### Specifying Policy Groups
 
-We added a new `policy_group` configuration that allows setting the policy group for testing a cookbook. Set this in the provisioner block or in individual suites.
+We added a new `policy_group` configuration that allows setting the policy group for testing a cookbook. Set this in the provisioner block or individual suites.
 
 ```yaml
 suites:
