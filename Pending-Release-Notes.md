@@ -33,7 +33,7 @@ The `chef export` command now includes a new `--policy_group` flag that allows y
 
 ### New Cookstyle Cops
 
-Cookstyle has been updated from 7.13 to 7.14 with additional cops and an updated RuboCop engine.
+Cookstyle has been updated from 7.13 to 7.15 with additional cops and an updated RuboCop engine.
 
 #### RuboCop 1.17
 
