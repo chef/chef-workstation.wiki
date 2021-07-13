@@ -1,9 +1,13 @@
-## New Features
--
-## Improvements
--
 ## Bug Fixes
--
+
+### Knife
+
+## Updated Components
+
+### Habitat
+
+Habitat has been updated from 1.6.319 to 1.6.351 with updated internal libraries.
+
 ## Security
 
 ### Addressable
