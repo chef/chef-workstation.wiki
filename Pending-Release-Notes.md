@@ -2,6 +2,10 @@
 
 ### Knife
 
+- Resolved failures running `knife ssh` on hosts that require a pty with a new `--pty` flag that can be set.
+- Resolved `knife bootstrap` of Windows nodes from Chef Workstation on Linux/macOS incorrectly setting the file cache config.
+- Resolved `knife bootstrap` of Linux nodes from Chef Workstation on macOS creating a `/Users` directory.
+
 ## Updated Components
 
 ### Habitat
