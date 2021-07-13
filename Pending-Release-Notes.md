@@ -8,7 +8,7 @@
 
 ### Addressable
 
-We've updated the addressable gem used in the `oc-id` engine from 2.7 to 2.8 to resolve CVE-2021-32740.
+We've updated the addressable gem from 2.7 to 2.8 to resolve CVE-2021-32740.
 
 ### Ruby
 
