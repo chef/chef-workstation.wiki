@@ -26,7 +26,7 @@ We've upgraded Ruby from 3.0.1 to 3.0.2. This upgrade resolves bugs and also res
 - CVE-2021-32066
 - CVE-2021-31799
 
-### Curl
+### curl
 
 We've updated the bundled curl CLI from 7.76 to 7.77 to resolve the following CVEs:
 
