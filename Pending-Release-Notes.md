@@ -8,7 +8,25 @@
 
 ## Updated Components
 
-### Habitat
+### InSpec 4.38.9
+
+InSpec has been updated from 4.38.3 to 4.38.9:
+
+#### New Features
+
+- Remove default port for mssql_session, allowing named connections
+- Update postgresql resources to normalize it for platform supports
+
+#### Bug Fixes
+
+- Oracle Session Exception Handling
+- Waiver file expiration dates misinterpretation fix
+
+### Chef Infra Client 17.3.48
+
+Chef Infra Client has been updated from 17.2.29 to 17.3.48. This new release includes large improvements to Policyfiles, 9 new built-in resources, and initial support for fetching secrets from AWS Secrets Manager and Azure Key Vault. See the [17.3 release notes](https://docs.chef.io/release_notes_client/#whats-new-in-172) for more information.
+
+### Habitat 1.6.351
 
 Habitat has been updated from 1.6.319 to 1.6.351 with updated internal libraries.
 
