@@ -7,6 +7,8 @@
 - `knife bootstrap` now properly supports the `~/.ssh/config` settings.
 - Cookstyle no longer reports `Chef/Deprecations/ResourceWithoutUnifiedTrue` failures in custom resource partials.
 - Cookstyle no longer reports `Chef/Deprecations/ResourceWithoutUnifiedTrue` failures when a custom resource file is empty.
+- `chef generate cookbook` now generates cookbooks that require Chef Infra Client 16 or later.
+- `chef generate cookbook` now generates example content referencing Chef Infra Client 17.
 
 ## Packaging
 
