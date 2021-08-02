@@ -1,9 +1,11 @@
-## New Features
--
-## Improvements
--
 ## Bug Fixes
--
+
+- PowerShell DLLs for Chef Infra Client are now properly setup on Windows systems to prevent failures running Chef Infra Client.
+- `knife bootstrap` now respects the `config_log_level` config when setting up `client.rb` configuration files on new Windows nodes.
+- `knife bootstrap` with the `--use-sudo-password` no longer fails with a sudo error.
+- `knife user create` now provides helpful error messages if the client can't be written to disk.
+- `knife bootstrap` now properly supports the `~/.ssh/config` settings.
+
 ## Packaging
 
 ### RHEL 8 Packages
