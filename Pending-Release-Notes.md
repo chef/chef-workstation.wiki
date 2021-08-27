@@ -90,7 +90,8 @@ Don't depend on the openssl cookbook which was made obsolete by Chef Infra Clien
 
 - kitchen-hyperv 0.7.0 -> 0.8.0
 - kitchen-vcenter 2.10.0 -> 20.10.2
-- kitchen-vagrant from 1.9.0 to 1.10.0 
+- kitchen-vagrant 1.9.0 -> 1.10.0 
+- kitchen-azurerm 1.7.0 -> 1.8.0
 
 ### Improved Performance in the chef CLI
 
