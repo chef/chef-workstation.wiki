@@ -20,11 +20,19 @@ The chef-run command for ad-hoc execution of Chef Infra Client on remote systems
 
 ### Cookstyle 7.20
 
-Cookstyle has been updated from 7.15.4 to 7.20 with an updated RuboCop engine for improved performance as well as a 14 new Chef Infra Cops.
+Cookstyle has been updated from 7.15.4 to 7.20 with an updated RuboCop engine for improved performance as well as 16 new Chef Infra Cops.
+
+#### Chef/Modernize/UseChefLanguageEnvHelpers
+
+Chef Infra Client 15.5 and later include a large number of new helpers in the Chef Infra Language to simplify checking the system configuration in recipes and resources. These should be used when possible over more complex attributes or ENV var comparisons.
+
+#### Chef/Modernize/UseChefLanguageCloudHelpers
+
+Chef Infra Client 15.5 and later include cloud helpers to make detecting instances that run on public and private clouds easier.
 
 #### Chef/Correctness/MetadataMalformedDepends
 
-metadata.rb cookbook dependencies and version constraints should be comma separated.
+metadata.rb cookbook dependencies and version constraints should be comma-separated.
 
 #### Chef/Correctness/PowershellFileExists:
 
@@ -82,5 +90,9 @@ Don't depend on the openssl cookbook which was made obsolete by Chef Infra Clien
 
 - kitchen-hyperv 0.7.0 -> 0.8.0
 - kitchen-vcenter 2.10.0 -> 20.10.2
+- kitchen-vagrant from 1.9.0 to 1.10.0 
+
+### Improved Performance in the chef CLI
+
 
 
