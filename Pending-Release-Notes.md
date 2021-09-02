@@ -60,25 +60,25 @@ Cookstyle has been updated from 7.15.4 to 7.23 with an updated RuboCop engine fo
 
 Several test Kitchen Drivers received important updates to improve their reliability on specific hypervisors.
 
-### VMware vCenter
+#### VMware vCenter
 
 The Test Kitchen driver for VMware VCenter has been updated to avoid targeting ESXi systems that are in maintenance mode and to provide better errors when resources are not found or the client lacks permissions on the cluster. Thanks for these improvements [@tecracer-theinen](https://github.com/tecracer-theinen)!
 
-### Microsoft Hyper-V
+#### Microsoft Hyper-V
 
 The Test Kitchen driver for Microsoft Hyper-V received updates to allow specifying remote Hyper-V hosts. See the [driver documentation](https://github.com/test-kitchen/kitchen-hyperv#using-remote-hyper-v-servers) for more details on specifying remote hosts. Thanks for this new feature [@tecracer-theinen](https://github.com/tecracer-theinen)!
 
-### HashiCorp Vagrant
+#### HashiCorp Vagrant
 
 The Test Kitchen driver for HashiCorp Vagrant has been updated to allow specifying existing VM disk images. Thanks for the initial pull request for this work [@stissot](https://github.com/stissot)!
 
-### Microsoft Azure
+#### Microsoft Azure
 
 The Test Kitchen driver for Microsoft Azure has been updated to allow creating Virtual Machines with a maximum volume size of up to 2048GB. Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ## Security
 
-### OpenSSL
+### OpenSSL 1.1.1l/1.0.2za
 
 Updated OpenSSL to 1.1.1l on macOS and 1.0.2za on all other platforms in order to resolve the following CVEs:
 
