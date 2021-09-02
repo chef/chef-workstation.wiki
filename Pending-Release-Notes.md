@@ -4,10 +4,11 @@
 
 Chef Infra Client has been updated from 17.3.48 to 17.4.38. This new release includes a large number of improvements to the Infra Client Compliance Phase, simplifies fetching secrets with the `secrets` helper, and improves a large number of built-in resources. For a complete list of everything new in this release see the [Chef Infra Client 17.4 Release Notes](https://docs.chef.io/release_notes_client/#whats-new-in-174)
 
-### InSpec 4.41.2
+### InSpec 4.41.20
 
-Chef InSpec has been updated from 4.38.9 to 4.41.2 with the following enhancements:
+Chef InSpec has been updated from 4.38.9 to 4.41.20 with the following enhancements:
 
+- Updated the git fetcher to handle profiles that have a default git branch that is not `master`.
 - Added support for Alibaba Cloud Linux 3 to the Chef InSpec service resource.
 - Replaced the WMI command-line (WMIC) utility in the Chef InSpec security_identifier resource with Common Information Model (CIM) cmdlets as the WMIC utility will be deprecated soon.
 - Adjusted the exit code to Normal when attempting to install a plugin that is already installed.
@@ -23,8 +24,11 @@ Chef InSpec has been updated from 4.38.9 to 4.41.2 with the following enhancemen
 - Fixed an error in the Chef InSpec `postgres_session` resource where the resource was unable to connect to a database.
 - Fixed an error in the Chef InSpec apache_conf resource where it would overwrite any Apache configurations from the main Apache configuration file with configurations from any included configuration files.
 - Fixed an error where the Chef InSpec `security_policy` resource returned a comma-separated string of local groups (rather than SIDs) instead of an array.
-- Updated the git fetcher to handle profiles that have a default git branch that is not `master`.
 - Fixed a regression related to processing tags in certain formats using the `--tags` CLI option.
+
+### Knife
+
+Knife has been updated to 17.4.46 to resolve an error running `knife client create`. Thanks for this fix [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ### chef-run
 
@@ -54,12 +58,36 @@ Cookstyle has been updated from 7.15.4 to 7.23 with an updated RuboCop engine fo
 
 ### Test Kitchen
 
-- kitchen-hyperv 0.7.0 -> 0.8.0
-- kitchen-vcenter 2.10.0 -> 20.10.2
-- kitchen-vagrant 1.9.0 -> 1.10.0 
-- kitchen-azurerm 1.7.0 -> 1.8.0
+Several test Kitchen Drivers received important updates to improve their reliability on specific hypervisors.
 
-### Improved Performance in the chef CLI
+### VMware vCenter
+
+The Test Kitchen driver for VMware VCenter has been updated to avoid targeting ESXi systems that are in maintenance mode and to provide better errors when resources are not found or the client lacks permissions on the cluster. Thanks for these improvements [@tecracer-theinen](https://github.com/tecracer-theinen)!
+
+### Microsoft Hyper-V
+
+The Test Kitchen driver for Microsoft Hyper-V received updates to allow specifying remote Hyper-V hosts. See the [driver documentation](https://github.com/test-kitchen/kitchen-hyperv#using-remote-hyper-v-servers) for more details on specifying remote hosts. Thanks for this new feature [@tecracer-theinen](https://github.com/tecracer-theinen)!
+
+### HashiCorp Vagrant
+
+The Test Kitchen driver for HashiCorp Vagrant has been updated to allow specifying existing VM disk images. Thanks for the initial pull request for this work [@stissot](https://github.com/stissot)!
+
+### Microsoft Azure
+
+The Test Kitchen driver for Microsoft Azure has been updated to allow creating Virtual Machines with a maximum volume size of up to 2048GB. Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!
+
+## Security
+
+### OpenSSL
+
+Updated OpenSSL to 1.1.1l on macOS and 1.0.2za on all other platforms in order to resolve the following CVEs:
+
+- CVE-2021-3712
+- CVE-2021-3711
+
+### libarchive 3.5.2
+
+Updated the libarchive library that powers the archive_file resource from 3.5.1 to 3.5.2 to resolve security vulnerabilities in libarchive's handling of symbolic links.
 
 
 
