@@ -34,9 +34,9 @@ Knife has been updated to 17.4.46 to resolve an error running `knife client crea
 
 The chef-run command for ad-hoc execution of Chef Infra Client on remote systems has been updated to support running on Solaris systems. chef-run can now remotely manage Linux, macOS, Windows, and Solaris systems with AIX support coming soon!
 
-### Cookstyle 7.23
+### Cookstyle 7.24.1
 
-Cookstyle has been updated from 7.15.4 to 7.23 with an updated RuboCop engine for improved performance as well as 17 new autocorrecting Chef Infra Cops:
+Cookstyle has been updated from 7.15.4 to 7.24.1 with an updated RuboCop engine for improved performance as well as 18 new autocorrecting Chef Infra Cops:
 
 - Chef/Correctness/MetadataMalformedDepends
 - Chef/Correctness/PowershellFileExists
@@ -55,6 +55,7 @@ Cookstyle has been updated from 7.15.4 to 7.23 with an updated RuboCop engine fo
 - Chef/Modernize/UnnecessaryDependsChef15
 - Chef/Modernize/UseChefLanguageCloudHelpers
 - Chef/Modernize/UseChefLanguageEnvHelpers
+- Chef/Modernize/UseChefLanguageSystemdHelper
 
 ### Test Kitchen
 
