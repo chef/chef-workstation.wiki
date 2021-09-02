@@ -58,7 +58,7 @@ Cookstyle has been updated from 7.15.4 to 7.23 with an updated RuboCop engine fo
 
 ### Test Kitchen
 
-Several test Kitchen Drivers received important updates to improve their reliability on specific hypervisors.
+Several test Kitchen Drivers received important updates to improve their reliability on specific hypervisors and clouds.
 
 #### VMware vCenter
 
