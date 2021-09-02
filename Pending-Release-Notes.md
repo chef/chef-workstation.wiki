@@ -28,7 +28,7 @@ Chef InSpec has been updated from 4.38.9 to 4.41.20 with the following enhanceme
 
 ### Knife
 
-Knife has been updated to 17.4.46 to resolve an error running `knife client create`. Thanks for this fix [@jasonwbarnett](https://github.com/jasonwbarnett)!
+Knife has been updated to 17.4.47 to resolve an error running `knife client create`. Thanks for this fix [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ### chef-run
 
