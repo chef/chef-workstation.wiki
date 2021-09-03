@@ -89,3 +89,7 @@ Updated OpenSSL to 1.1.1l on macOS and 1.0.2za on all other platforms to resolve
 ### libarchive 3.5.2
 
 Updated the libarchive library that powers the archive_file resource from 3.5.1 to 3.5.2 to resolve security vulnerabilities in libarchive's handling of symbolic links.
+
+## Improvements
+
+The Chef Workstation CLI command `chef -v` has been optimised to fetch the component version details faster across all platforms. 
