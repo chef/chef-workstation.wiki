@@ -35,8 +35,8 @@ Splashscreen
 
 ## Packaginag
 
-Windows 11
-Windows 2022
-macOS 12
-Debian 11
-Ubuntu 16.04 (no longer EOL)
+* Windows 11
+* Windows 2022
+* macOS 12
+* Debian 11
+* Ubuntu 16.04 (no longer EOL)
