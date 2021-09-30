@@ -32,3 +32,11 @@ Cookstyle has been updated from 7.24.1 to 7.25.6 with an updated RuboCop engine 
 Splashscreen
 
 ## Security
+
+## Packaginag
+
+Windows 11
+Windows 2022
+macOS 12
+Debian 11
+Ubuntu 16.04 (no longer EOL)
