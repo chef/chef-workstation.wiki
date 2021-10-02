@@ -1,8 +1,8 @@
 ## Updated Components
 
-### Chef Infra Client 17.5
+### Chef Infra Client 17.6.18
 
-Chef Infra Client has been updated from 17.4.38 to 17.5.22.
+Chef Infra Client has been updated from 17.4.38 to 17.6.18.
 
 ### InSpec 4.46.13
 
@@ -17,11 +17,15 @@ Chef InSpec has been updated from 4.41.20 to 4.46.13 with the following enhancem
 
 ### Cookstyle 7.25.6
 
-Cookstyle has been updated from 7.24.1 to 7.25.6 with an updated RuboCop engine to resolve edge cases.
+Cookstyle has been updated from 7.24.1 to 7.25.6. This new release includes an updated RuboCop engine to resolve edge cases and adds the `Chef/Correctness/MetadataMissingVersion` cop to detect cookbooks that don't have a version defined in the `metadata.rb` file.
 
 ### chef-vault
 
 4.1.0 -> 4.1.4
+
+### Test Kitchen
+
+Test Kitchen has been updated from 3.0.0 to 3.1.0. This new release allows you to use certificate authentication with the WinRM transport. New transport configuration options `client_cert` and `client_key` control the certificate authentication behavior. See the [WinRM Transport Documentation](https://kitchen.ci/docs/transports/winrm/) for more information on this transport.
 
 ### kitchen-vcenter 
 
