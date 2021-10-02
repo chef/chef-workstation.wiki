@@ -29,11 +29,11 @@ Chef Vault has been updated to allow uploading secrets that include a newline ch
 
 Test Kitchen now supports certificate authentication with the WinRM transport. New WinRM transport configuration options `client_cert` and `client_key` control the certificate authentication behavior. See the [WinRM Transport Documentation](https://kitchen.ci/docs/transports/winrm/) for more information on this transport and these new configuration options. Thanks for adding this new capability [@gholtiii](https://github.com/gholtiii)!
 
-### Kitchen DigitalOcean
+#### Kitchen DigitalOcean
 
 The Kitchen Digital Ocean driver now supports Debian 11 DigitalOcean instances. Thanks for this new capability [@cedricverhaeghe](https://github.com/cedricverhaeghe)!
 
-### Kitchen vCenter
+#### Kitchen vCenter
 
 The Kitchen vCenter drive now supports passing `guestinfo` data to the test instances. Thanks for this new capability [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
