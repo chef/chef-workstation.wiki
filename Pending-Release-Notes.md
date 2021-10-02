@@ -25,9 +25,9 @@ Cookstyle has been updated from 7.24.1 to 7.25.6. This new release includes an u
 
 ### Test Kitchen
 
-### WinRM Certificate Authentication
+#### WinRM Certificate Authentication
 
-Test Kitchen now supports certificate authentication with the WinRM transport. New WinRM transport configuration options `client_cert` and `client_key` control the certificate authentication behavior. See the [WinRM Transport Documentation](https://kitchen.ci/docs/transports/winrm/) for more information on this transport and these new configuration options.
+Test Kitchen now supports certificate authentication with the WinRM transport. New WinRM transport configuration options `client_cert` and `client_key` control the certificate authentication behavior. See the [WinRM Transport Documentation](https://kitchen.ci/docs/transports/winrm/) for more information on this transport and these new configuration options. Thanks for adding this new capability [@gholtiii](https://github.com/gholtiii)!
 
 ### kitchen-vcenter 
 
