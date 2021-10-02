@@ -31,7 +31,7 @@ Test Kitchen now supports certificate authentication with the WinRM transport. N
 
 #### Kitchen DigitalOcean
 
-The Kitchen Digital Ocean driver now supports Debian 11 DigitalOcean instances. Thanks for this new capability [@cedricverhaeghe](https://github.com/cedricverhaeghe)!
+The Kitchen Digital Ocean driver now supports Debian 11 DigitalOcean droplets. Thanks for this new capability [@cedricverhaeghe](https://github.com/cedricverhaeghe)!
 
 #### Kitchen vCenter
 
