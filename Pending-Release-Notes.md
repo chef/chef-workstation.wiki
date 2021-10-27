@@ -6,7 +6,7 @@ Chef Infra Client has been updated from 17.6.18 to 17.7.22 with improved secrets
 
 ### Test Kitchen
 
-Test Kitchen has been updated from 3.1.0 to 3.1.1 with improved progress logging in the `ssh` transport.
+Test Kitchen has been updated from 3.1.0 to 3.1.1 with improved progress logging in the `ssh` transport. Thanks [@karmix](https://github.com/karmix)!
 
 ### Kitchen Dokken
 
