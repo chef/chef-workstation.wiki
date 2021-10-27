@@ -20,8 +20,6 @@ Chef InSpec has been updated from 4.46.13 to 4.49.0 with the following updates:
 - Fixed the **oracledb_session** resource when invoking a query using OS user and DB role.
 - Additional **oracledb_session** resource fixes.
 
-
-
 ### Test Kitchen
 
 Test Kitchen has been updated from 3.1.0 to 3.1.1 with improved progress logging in the `ssh` transport. Thanks [@karmix](https://github.com/karmix)!
