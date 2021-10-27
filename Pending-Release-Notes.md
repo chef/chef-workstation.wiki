@@ -2,7 +2,7 @@
 
 ### Chef Infra Client 17.7.22
 
-Chef Infra Client has been updated from 17.6.18 to 17.7.22 with improved secrets manager support for Azure Key Vault, improvements to agentless Chef Infra Client runs with Target Mode, and multiple updates resources. See the [Chef Infra Client 17.7.22 Release Notes](https://docs.chef.io/release_notes_client/?v=17.7.22) for more details.
+Chef Infra Client has been updated from 17.6.18 to 17.7.22 with improved secrets manager support for Azure Key Vault, improvements to agentless Chef Infra Client runs with Target Mode, and multiple updated resources. See the [Chef Infra Client 17.7.22 Release Notes](https://docs.chef.io/release_notes_client/?v=17.7.22) for more details.
 
 ### Chef InSpec 4.49.0
 
@@ -40,4 +40,4 @@ Habitat has been updated from 1.6.351 to 1.6.400 with many behind-the-scenes upd
 
 ### Cookstyle 7.25.8
 
-Cookstyle has been updates from 7.25.6 to 7.25.8 with many improvements to its code linting engine.
+Cookstyle has been updated from 7.25.6 to 7.25.8 with many improvements to its code linting engine.
