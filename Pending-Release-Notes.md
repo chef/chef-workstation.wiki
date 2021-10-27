@@ -8,13 +8,13 @@ Chef Infra Client has been updated from 17.6.18 to 17.7.22 with improved secrets
 
 Chef InSpec has been updated from 4.46.13 to 4.49.0 with the following updates:
 
-## New Features
+#### New Features
 
 - Added support for testing Cassandra DB configurations and CQL commands.
 - Added the CLI option `--filter-waived-controls` to increase execution speed when using waivers.
 - Integrated `inspec check` with Cookstyle.
 
-## Bug Fixes
+#### Bug Fixes
 
 - Resolved case sensitivity issue for Windows `users` and `group` resources.
 - Fixed the **oracledb_session** resource when invoking a query using OS user and DB role.
