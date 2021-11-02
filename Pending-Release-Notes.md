@@ -30,7 +30,10 @@ The Test Kitchen plugin `kitchen-dokken` now includes colored output in the term
 
 ### Kitchen EC2
 
-The Test Kitchen plugin `kitchen-ec2` no longer waits 300 seconds during `kitchen destroy` if the AWS instance was destroyed outside of Test Kitchen.
+The Test Kitchen plugin `kitchen-ec2` has been updated with better platform support and error handling:
+- Test Kitchen no longer waits 300 seconds during `kitchen destroy` if the AWS instance was destroyed outside of Test Kitchen.
+- Supports using vendor images of Windows 2022
+- Supports using vendor images of Debian 10 or later
 
 ### knife acl
 
