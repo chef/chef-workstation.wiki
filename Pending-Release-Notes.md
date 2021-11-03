@@ -1,6 +1,6 @@
 ## Improvements
 
-### Chef Infra Client 17.7.22
+### Chef Infra Client 17.7.29
 
 Chef Infra Client has been updated from 17.6.18 to 17.7.29 with improved secrets manager support for Azure Key Vault, improvements to agentless Chef Infra Client runs with Target Mode, and multiple updated resources. See the [Chef Infra Client 17.7.22 Release Notes](https://docs.chef.io/release_notes_client/?v=17.7.22) and [Chef Infra Client 17.7.29 Release Notes](https://docs.chef.io/release_notes_client/?v=17.7.29) for more details.
 
