@@ -6,7 +6,11 @@ Cookstyle: 7.25.9 -> 7.25.10
 
 ### InSpec 4.50.3
 
-inspec (4.49.0) -> inspec (4.50.3)
+Chef InSpec has been updated from 4.49.0 to 4.50.3 which adds Windows support to the http resource.
+
+### Chef Infra Client 17.8.25
+
+Chef Infra Client has been updated from 17.7.29 to 17.8.25. This new release includes Compliance Phase improvements along with a large number of resource improvements and fixes. See the [Chef Infra Client 17.8.25 Release Notes](https://docs.chef.io/release_notes_client/?v=17.8.25) for complete details on what's new in this version.
 
 ### Test Kitchen
 
