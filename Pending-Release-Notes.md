@@ -33,3 +33,13 @@ Test Kitchen has been updated from 3.1.1 to 3.2.2 and kitchen-ec2, kitchen-vagra
 
 The Chef CLI has seen significant performance improvements.
 
+## Security
+
+### Ruby 3.0.3
+
+Ruby has been updated from 3.0.2 to 3.0.3 to resolve the following CVEs:
+
+* CVE-2021-41817
+* CVE-2021-41816
+* CVE-2021-41819
+
