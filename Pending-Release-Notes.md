@@ -20,7 +20,7 @@ Cookstyle has been updated from 7.25.9 to 7.25.10. This new release updates the 
 * kitchen-vcenter (2.11.0) -> kitchen-vcenter (2.11.4)
 * kitchen-dokken (2.16.0) -> kitchen-dokken (2.17.0)
 
-## Improved Performance
+## Chef CLI
 
-More chef CLI functionality moved to go
+The Chef CLI has seen significant performance improvements.
 
