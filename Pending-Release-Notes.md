@@ -14,10 +14,11 @@ Cookstyle has been updated from 7.25.9 to 7.25.10. This new release updates the 
 
 ### Test Kitchen
 
-* test-kitchen (3.1.1) -> test-kitchen (3.2.1)
+* test-kitchen (3.1.1) -> test-kitchen (3.2.2)
 * kitchen-ec2 (3.11.0) -> kitchen-ec2 (3.11.1)
 * kitchen-vagrant (1.10.0) -> kitchen-vagrant (1.11.0)
 * kitchen-vcenter (2.11.0) -> kitchen-vcenter (2.11.4)
+* kitchen-dokken (2.16.0) -> kitchen-dokken (2.17.0)
 
 ## Improved Performance
 
