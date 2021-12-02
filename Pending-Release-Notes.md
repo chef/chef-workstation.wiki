@@ -26,7 +26,7 @@ Test Kitchen has been updated from 3.1.1 to 3.2.2 and kitchen-ec2, kitchen-vagra
 #### New Features
 
 - Support for testing cookbooks that use the `compliance` directory introduced in Chef Infra Client 17.5.
-- Added support for private Docker registries in the kitchen-dokken driver
+- Added support for private Docker registries in the kitchen-dokken driver.
 - Adds the ability to set `use_cached_chef_client` in the kitchen-vagrant driver to enable caching of Chef Infra Client packages on vagrant boxes not produced by Chef. Thanks for this improvement [@gaelik](https://github.com/gaelik)!
 
 ## Chef CLI
