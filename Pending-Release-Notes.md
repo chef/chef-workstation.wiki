@@ -14,11 +14,20 @@ Cookstyle has been updated from 7.25.9 to 7.25.10. This new release updates the 
 
 ### Test Kitchen
 
-* test-kitchen (3.1.1) -> test-kitchen (3.2.2)
-* kitchen-ec2 (3.11.0) -> kitchen-ec2 (3.11.1)
-* kitchen-vagrant (1.10.0) -> kitchen-vagrant (1.11.0)
-* kitchen-vcenter (2.11.0) -> kitchen-vcenter (2.11.4)
-* kitchen-dokken (2.16.0) -> kitchen-dokken (2.17.0)
+Test Kitchen has been updated from 3.1.1 to 3.2.2 and kitchen-ec2, kitchen-vagrant, kitchen-vcenter, and kitchen-dokken.
+
+#### Bug Fixes
+
+- Resolved failures using the `multiple_converge` config option when testing Windows systems. Thanks for this fix [@tecracer-theinen](https://github.com/tecracer-theinen)!
+- Resolved failures cloning a VM without a network interface in the kitchen-vcenter driver. Thanks for this fix [@tecracer-theinen](https://github.com/tecracer-theinen)!
+- Resolved output formatting issues when running the `kitchen diagnose` command.
+- Resolved deprecation warnings in the kitchen-aws driver.
+
+#### New Features
+
+- Support for testing cookbooks that use the `compliance` directory introduced in Chef Infra Client 17.7.
+- Added support for private Docker registries in the kitchen-dokken driver
+- Adds the ability to set `use_cached_chef_client` in the kitchen-vagrant driver to enable caching of Chef Infra Client packages on vagrant boxes not produced by Chef. Thanks for this improvement [@gaelik](https://github.com/gaelik)!
 
 ## Chef CLI
 
