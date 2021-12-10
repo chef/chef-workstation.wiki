@@ -1,3 +1,7 @@
+## Bug Fixes
+
+- The knife boostrap command's `--max-wait` no longer fails when connecting over WinRM
+
 ## Updated Components
 
 ### InSpec 4.50.3
