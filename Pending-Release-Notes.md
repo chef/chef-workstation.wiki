@@ -41,6 +41,12 @@ Test Kitchen has been updated from 3.1.1 to 3.2.2 and kitchen-ec2, kitchen-vagra
 
 The Chef CLI has seen significant performance improvements.
 
+## Packaging
+
+### macOS 10.14 Package Removal
+
+With the release of macOS 12, our N-2 macOS release policy now includes macOS 12, 11, and 10.15. macOS 10.14 packages will no longer be produced.
+
 ## Security
 
 ### Ruby 3.0.3
