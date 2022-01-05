@@ -10,8 +10,6 @@ The performance of the knife command has been improved with optimizations to how
 
 Chef Infra Client has been updated from 17.8.25 to 17.9.18 with improvements to YUM support in the `package` resource, improved detection of VMware hypervisors, and supports for HashiCorp Vault Approle authentication in the `secrets` helper. For a complete list of what's new see the [Chef Infra Client Release Notes](https://docs.chef.io/release_notes_client/).
 
-* chef 17.8.25 -> 17.9.18
-
 ### Chef InSpec 4.52.9
 
 Chef InSpec has been updated from 4.50.3 to 4.52.9 with a number of important fixes and improvments.
