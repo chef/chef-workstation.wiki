@@ -24,14 +24,14 @@ Chef InSpec has been updated from 4.50.3 to 4.52.9 with a number of important fi
 
 #### Bug Fixes
 
-- Fixed an edge case in the service resource where InSpec may falsely detect services as enabled on FreeBSD if that service is the suffix of another enabled service.
+- Fixed an edge case in the `service` resource where InSpec may falsely detect services as enabled on FreeBSD if that service is the suffix of another enabled service.
 - Fixed the `ibmdb2_session` resource so that it now correctly accepts queries with clauses.
 - Fixed the `oracledb_session` resource to properly handle nil in the query output.
 - Fixed the `packages` resource to correctly list only installed packages on Alpine Linux.
 
 ### Cookstyle 7.26.1
 
-Cookstyle has been updated fro 7.25.10 to 7.26.1. This new version includes an updated RuboCop engine with improvements for code linting. New `Style/FileRead` and `Style/FileWrite` cops are also enabled to simplify file read/write code in libraries and resources.
+Cookstyle has been updated from 7.25.10 to 7.26.1. This new version includes an updated RuboCop engine with improvements for code linting. New `Style/FileRead` and `Style/FileWrite` cops are also enabled to simplify file read/write code in libraries and resources.
 
 ### Kitchen-ec2 3.12
 
