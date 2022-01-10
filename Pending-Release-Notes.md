@@ -2,13 +2,13 @@
 
 ### Improved Knife Performance
 
-Knife command performance has been improved with optimizations to plugin loading. Windows users and users on non-SSD disks will see the most significant performance improvements from this update.
+Improved the Knife command performance with optimizations to plugin loading. Windows users and users on non-SSD disks will see the most significant performance improvements from this update.
 
 ## Updated Components
 
 ### Chef Infra Client 17.9.18
 
-Updated Chef Infra Client from 17.8.25 to 17.9.18 with improvements to YUM support in the `package` resource, improved detection of VMware hypervisors, and supports for HashiCorp Vault Approle authentication in the `secrets` helper. For a complete list of what's new, see the [Chef Infra Client Release Notes](https://docs.chef.io/release_notes_client/).
+Updated Chef Infra Client from 17.8.25 to 17.9.18 with improvements to YUM support in the `package` resource, improved detection of VMware hypervisors, and supports for HashiCorp Vault Approle authentication in the `secrets` helper. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/) for a complete list of new features and updates.
 
 ### Chef InSpec 4.52.9
 
@@ -27,7 +27,7 @@ Chef InSpec has been updated from 4.50.3 to 4.52.9 with many important fixes and
 - Fixed an edge case in the `service` resource where InSpec may falsely detect services as enabled on FreeBSD if that service is the suffix of another enabled service.
 - Fixed the `ibmdb2_session` resource so that it now correctly accepts queries with clauses.
 - Fixed the `oracledb_session` resource to properly handle nil in the query output.
-- Fixed the `packages` resource to correctly list only installed packages on Alpine Linux.
+- Fixed the `packages` resource to list only installed packages on Alpine Linux correctly.
 
 ### Cookstyle 7.26.1
 
