@@ -4,15 +4,16 @@
 
 ## Improvements
 
-### Cookstyle
+### Cookstyle 7.30.3
 
-7.26.1 to 7.30.3
+Cookstyle has been updated from 7.26.1 to 7.30.3. This new release includes the latest RuboCop engine for improved cookbook issue detection and also includes several new andupdated Chef Infra cops:
 
-- https://github.com/chef/cookstyle/pull/928
-- https://github.com/chef/cookstyle/pull/929
-- https://github.com/chef/cookstyle/pull/930
-- https://github.com/chef/cookstyle/pull/919
-- https://github.com/chef/cookstyle/pull/925
+- New `Chef/Security/SshPrivateKey` cop detects plain text private key content used within cookbooks that should be stored securely.
+- New `Chef/Correctness/InvalidNotificationResource` cop detects incorrect syntax in resource notifications.
+- New `Chef/Correctness/InvalidCookbookName` cop detects cookbook names which contain a period.
+- `Chef/Deprecated/CookbookDependsOnPoise` now detects the usage of the `poise-hoist` cookbook.
+- `Chef/RedundantCode/UseCreateIfMissing` now examines the `path` property in resources to detect more problematic resources
+- `Chef/RedundantCode/UseCreateIfMissing` now examines non-string values to detect more problematic resources
 
 ## Backward Incompatibilities
 
