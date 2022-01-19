@@ -2,7 +2,7 @@
 
 ### VMware vRealize Automation Test Kitchen Support
 
-Chef Workstation now includes the updated `kitchen-vra` plugin to support VMware's vRealize Automation 8.0. For more information on using this new plugin in vRealize Automation environments check the [kitchen.ci kitchen-vra docs](https://github.com/test-kitchen/kitchen-vra/).
+Chef Workstation now includes the updated `kitchen-vra` plugin to support VMware's vRealize Automation 8.0. For more information on using this new plugin in vRealize Automation environments check the [kitchen.ci kitchen-vra docs](https://kitchen.ci/docs/drivers/vra/).
 
 ## Improvements
 
