@@ -17,6 +17,10 @@ Cookstyle has been updated from 7.26.1 to 7.30.3. This new release includes the 
 - `Chef/RedundantCode/UseCreateIfMissing` now examines the `path` property in resources to detect more problematic resources
 - `Chef/RedundantCode/UseCreateIfMissing` now examines non-string values to detect more problematic resources
 
+### Curl 7.81
+
+The bundled version of the `curl` command line tool has been updated from 7.80 to 7.81. This new release includes a large number of bug fixes. See the [curl 7.81 changelog](https://curl.se/changes.html#7_81_0) for more information.
+
 ## Backward Incompatibilities
 
 ### Delivery CLI Removal
@@ -29,4 +33,4 @@ Cookstyle has been updated from 7.26.1 to 7.30.3. This new release includes the 
 
 ### Native Apple M1 Packages
 
-### Curl 7.81
+Chef Workstation packages are now being produced for both Intel and M1 (arm) architectures on macOS. The new M1 packages eliminate the need for Apple's Rosetta framework when using Chef Workstation and provide a significant performance improvement across the board.
