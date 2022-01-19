@@ -6,7 +6,7 @@
 
 ### Cookstyle 7.30.3
 
-Cookstyle has been updated from 7.26.1 to 7.30.3. This new release includes the latest RuboCop engine for improved cookbook issue detection and also includes several new andupdated Chef Infra cops:
+Cookstyle has been updated from 7.26.1 to 7.30.3. This new release includes the latest RuboCop engine for improved cookbook issue detection and also includes several new and updated Chef Infra cops:
 
 - New `Chef/Security/SshPrivateKey` cop detects plain text private key content used within cookbooks that should be stored securely.
 - New `Chef/Correctness/InvalidNotificationResource` cop detects incorrect syntax in resource notifications.
