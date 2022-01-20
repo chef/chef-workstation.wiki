@@ -33,4 +33,4 @@ The bundled version of the `curl` command line tool has been updated from 7.80 t
 
 ### Native Apple M1 Packages
 
-Chef Workstation macOS packages are now being produced for both Intel and M1 (arm) architectures. The new M1 packages eliminate the need for Apple's Rosetta framework when using Chef Workstation and provide a significant performance improvement across the board.
+Chef Workstation macOS packages are now being produced for both Intel and M1 (arm) architectures. The new M1 packages eliminate the need for Apple's Rosetta framework when using Chef Workstation. We have also seen significant performance improvements with 28% faster knife command runtime on MacBook Air systems.
