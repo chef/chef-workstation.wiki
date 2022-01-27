@@ -4,7 +4,7 @@
 
 Chef Workstation now includes the updated `kitchen-vra` plugin to support VMware's vRealize Automation 8.0. For more information on using this new plugin in vRealize Automation environments check the [kitchen.ci kitchen-vra docs](https://kitchen.ci/docs/drivers/vra/).
 
-### chef-run
+### chef-run AIX Support
 
 The chef-run command for ad-hoc execution of Chef Infra Client on remote systems has been updated to support running on AIX systems. chef-run can now remotely manage Linux, macOS, Windows, Solaris, and AIX systems.
 
