@@ -10,6 +10,10 @@ The chef-run command for ad-hoc execution of Chef Infra Client on remote systems
 
 ## Improvements
 
+### Chef Infra Client 17.9.26
+
+Updated Chef Infra Client from 17.9.18 to 17.9.26. This includes a fix for failures when running the homebrew_tap resource that were introduced in 17.9.18. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/) for a complete list of new features and updates.
+
 ### Cookstyle 7.31.1
 
 Cookstyle has been updated from 7.26.1 to 7.31.1. This new release includes the latest RuboCop engine for improved cookbook issue detection and also includes several new and updated Chef Infra cops:
