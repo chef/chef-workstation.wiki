@@ -27,6 +27,16 @@ Cookstyle has been updated from 7.26.1 to 7.31.1. This new release includes the 
 - `Chef/RedundantCode/UseCreateIfMissing` now examines non-string values to detect more problematic resources.
 - `Chef/Deprecations/DeprecatedChefSpecPlatform` now detects additional legacy platform versions in ChefSpec tests.
 
+### Updated Platforms for ChefSpec Tests
+
+We've updated the fauxhai project, which provides mock platform data for use in ChefSpecs. This new release has the following platform updates:
+
+- New `mac_os_x` `12`
+- New `almalinux` `8`
+- New `rocky` `8`
+- Deprecated `freebsd` `11.2`
+- Deprecated `mac_os_x` `11.0` (replaced with `11`)
+
 ### Curl 7.81
 
 The bundled version of the `curl` command-line tool has been updated from 7.80 to 7.81. This new release includes a large number of bug fixes. See the [curl 7.81 changelog](https://curl.se/changes.html#7_81_0) for more information.
