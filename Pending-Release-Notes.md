@@ -21,21 +21,21 @@ Cookstyle has been updated from 7.26.1 to 7.31.1. This new release includes the 
 - New `Chef/Security/SshPrivateKey` cop detects plain text private key content used within cookbooks that should be stored securely.
 - New `Chef/Correctness/InvalidNotificationResource` cop detects incorrect syntax in resource notifications.
 - New `Chef/Correctness/InvalidCookbookName` cop detects cookbook names which contain a period.
+- New `Chef/Deprecations/Delivery` cop detects the use of Chef Delivery / Workflow.
 - `Chef/Deprecated/CookbookDependsOnPoise` now detects the usage of the `poise-hoist` cookbook.
-- `Chef/RedundantCode/UseCreateIfMissing` now examines the `path` property in resources to detect more problematic resources
-- `Chef/RedundantCode/UseCreateIfMissing` now examines non-string values to detect more problematic resources
+- `Chef/RedundantCode/UseCreateIfMissing` now examines the `path` property in resources to detect more problematic resources.
+- `Chef/RedundantCode/UseCreateIfMissing` now examines non-string values to detect more problematic resources.
+- `Chef/Deprecations/DeprecatedChefSpecPlatform` now detects additional legacy platform versions in ChefSpec tests.
 
 ### Curl 7.81
 
-The bundled version of the `curl` command line tool has been updated from 7.80 to 7.81. This new release includes a large number of bug fixes. See the [curl 7.81 changelog](https://curl.se/changes.html#7_81_0) for more information.
+The bundled version of the `curl` command-line tool has been updated from 7.80 to 7.81. This new release includes a large number of bug fixes. See the [curl 7.81 changelog](https://curl.se/changes.html#7_81_0) for more information.
 
 ## Backward Incompatibilities
 
 ### Delivery CLI Removal
 
-- CLI removed
-- Chef Deprecations Updated
-- Chef CLI updated to remove from generators
+The `delivery` cli has been removed from Chef Workstation as part of the December 31st 2020 end-of-life for Chef Workflow / Delivery. Running this command will now show a warning and exit. `chef cookbook generate` commands have been updated to no longer generate Workflow / Delivery content and a new Cookstyle cop `Chef/Deprecations/Delivery` has been added to detect cookbooks shipping with a `.delivery/project.toml` config.
 
 ## Packaging
 
