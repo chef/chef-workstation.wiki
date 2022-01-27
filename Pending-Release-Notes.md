@@ -4,11 +4,15 @@
 
 Chef Workstation now includes the updated `kitchen-vra` plugin to support VMware's vRealize Automation 8.0. For more information on using this new plugin in vRealize Automation environments check the [kitchen.ci kitchen-vra docs](https://kitchen.ci/docs/drivers/vra/).
 
+### chef-run
+
+The chef-run command for ad-hoc execution of Chef Infra Client on remote systems has been updated to support running on Solaris systems. chef-run can now remotely manage Linux, macOS, Windows, Solaris, and AIX systems.
+
 ## Improvements
 
-### Cookstyle 7.30.3
+### Cookstyle 7.31.1
 
-Cookstyle has been updated from 7.26.1 to 7.30.3. This new release includes the latest RuboCop engine for improved cookbook issue detection and also includes several new and updated Chef Infra cops:
+Cookstyle has been updated from 7.26.1 to 7.31.1. This new release includes the latest RuboCop engine for improved cookbook issue detection and also includes several new and updated Chef Infra cops:
 
 - New `Chef/Security/SshPrivateKey` cop detects plain text private key content used within cookbooks that should be stored securely.
 - New `Chef/Correctness/InvalidNotificationResource` cop detects incorrect syntax in resource notifications.
