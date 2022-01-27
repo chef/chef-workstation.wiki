@@ -6,7 +6,7 @@ Chef Workstation now includes the updated `kitchen-vra` plugin to support VMware
 
 ### chef-run
 
-The chef-run command for ad-hoc execution of Chef Infra Client on remote systems has been updated to support running on Solaris systems. chef-run can now remotely manage Linux, macOS, Windows, Solaris, and AIX systems.
+The chef-run command for ad-hoc execution of Chef Infra Client on remote systems has been updated to support running on AIX systems. chef-run can now remotely manage Linux, macOS, Windows, Solaris, and AIX systems.
 
 ## Improvements
 
