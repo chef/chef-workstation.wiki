@@ -1,7 +1,16 @@
 ## New Features
--
+
+### New Generators for Compliance Phase
+
+### Kitchen.ci Drivers Docs
+
 ## Improvements
--
+
+### Test Kitchen Updates
+
+- kitchen-vra no longer requires the version property to be set
+- kitchen-azurerm now lets you define the zone of the vm
+
 ## Bug Fixes
 -
 ## Backward Incompatibilities
