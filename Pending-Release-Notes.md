@@ -12,6 +12,5 @@
 - kitchen-azurerm now lets you define the zone of the vm
 
 ## Bug Fixes
--
-## Backward Incompatibilities
--
+
+- Chef Infra Client 17.9.26 -> 17.9.42
