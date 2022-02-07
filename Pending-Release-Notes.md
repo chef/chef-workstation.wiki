@@ -14,3 +14,4 @@
 ## Bug Fixes
 
 - Chef Infra Client 17.9.26 -> 17.9.42
+- InSpec no longer fails when using the VMware transport
