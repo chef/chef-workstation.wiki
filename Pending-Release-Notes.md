@@ -11,10 +11,15 @@ The documentation for test-kitchen plugins has been updated in the [kitchen.ci](
 ### Test Kitchen Updates
 
 - kitchen-vra no longer requires the version property to be set
-- kitchen-azurerm now lets you define the zone of the vm
+- kitchen-azurerm now lets you define the zone of the VM. Thanks for this improvement [@pkazi](https://github.com/pkazi)!
 
 ### Chef Infra Client 17.9.52
+
 We updated Chef Infra Client from 17.9.26 to 17.9.52. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#17.9.52) for a complete list of new features and updates.
+
+### Cookstyle 7.31.7
+
+We updated Cookstyle from 7.31.1 to 7.31.7. This release updates the underlying RuboCop engine used by Cookstyle to 1.25.1 with many bug fixes and makes a number of improves to issue detection in the `Chef/Modernize/CronDFileOrTemplate` cop. Thanks for these improvements [@yacn](https://github.com/yacn)!
 
 ### Chef CLI Updates
 
