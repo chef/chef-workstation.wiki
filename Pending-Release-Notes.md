@@ -14,7 +14,7 @@ The documentation for test-kitchen plugins has been updated in the [kitchen.ci](
 - kitchen-azurerm now lets you define the zone of the vm
 
 ### Chef Infra Client 17.9.52
-We updated Chef Infra Client from 17.9.26 to 17.9.52. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/) for a complete list of new features and updates.
+We updated Chef Infra Client from 17.9.26 to 17.9.52. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#17.9.52) for a complete list of new features and updates.
 
 ### Chef CLI Updates
 
