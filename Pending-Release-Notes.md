@@ -30,4 +30,5 @@ We updated Cookstyle from 7.31.1 to 7.31.7. This release updates the underlying 
 ## Bug Fixes
 
 - Chef InSpec no longer fails when using VMware Transport.
-- The `chef report cookbooks` command now correctly processes options such as `-p`
+- The `chef report cookbooks` command now correctly processes options such as `-p`.
+- Resolved failures when using cookbooks defined in a Policyfile with ChefSpec.
