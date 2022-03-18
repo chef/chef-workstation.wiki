@@ -1,6 +1,3 @@
-## New Features
--
-
 ## Improvements
 - `train-winrm` has options added to allow SSL connection with certificates. In this case, password is not required.
 
@@ -12,6 +9,3 @@
 ## Bug Fixes
 - The parameter `default_chef_server_http_client` is now set when used with CookbookOmnifetch
 - `kitchen-azurerm` has temporarily disabled support for specifying a VM availability zone. This allows `kitchen create` to run successfully when availability zone is not configured.
-
-## Backward Incompatibilities
--
