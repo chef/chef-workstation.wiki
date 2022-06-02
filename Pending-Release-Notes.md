@@ -1,5 +1,7 @@
 ## Improvements
 - Chef Workstation now includes `knife-vrealize`. This plugin is updated to work with VMware vRealize Automation (vRA) v8.
+
+### Test Kitchen Updates
 - `kitchen-ec2` plugin updated to include support for configuring IMDSv2. Thanks [bdwyertech](https://github.com/bdwyertech)!
 - The state of readiness of a newly created Windows instance is now detected much faster by the `kitchen-ec2` plugin. Thanks [jakauppila](https://github.com/jakauppila)!
 - `kitchen-inspec` plugin adds support for waivers.
