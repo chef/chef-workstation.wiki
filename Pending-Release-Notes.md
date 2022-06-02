@@ -10,4 +10,4 @@
 ## Bug Fixes
 - This release includes a fix for an [issue](https://github.com/berkshelf/berkshelf/issues/1857) in `berkshelf`. Thanks [inopinatus](https://github.com/inopinatus)!
 - An [issue](https://github.com/chef/cookbook-omnifetch/issues/35) in `cookbook-omnifetch` is addressed so that cached cookbooks can now be used for chefspec testing. Thanks [karmix](https://github.com/karmix)!
-- Couple of issues are resolved in the `kitchen-vra` plugin. These include the restored ability to specify vRA users that are not part of the default domain & allowing non-administrator roles to execute kitchen tests. Thanks [oshvarts](https://github.com/oshvarts) for the latter!
+- Couple of issues are resolved in the `kitchen-vra` plugin. These include the restored ability to specify vRA users that are not part of the default domain & allowing non-administrator vRA users to execute kitchen tests. Thanks [oshvarts](https://github.com/oshvarts) for the latter!
