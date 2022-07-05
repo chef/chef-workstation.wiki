@@ -1,6 +1,6 @@
 ## Improvements
 ### Test Kitchen
-- `test-kitchen` has been been updated so that sensitive data is masked in debug logs.
+- `test-kitchen` has been updated to mask the sensitive data in debug logs.
 - `kitchen-dokken` plugin has been updated to read credentials from `config.json` when attempting to authenticate with registry. Thanks [evandam](https://github.com/evandam)!
 ## Bug Fixes
 - `knife-tidy` has been updated to address an issue where `--keep-versions` flag would not account for node data. Thanks [ecottom](https://github.com/ecottom)!
