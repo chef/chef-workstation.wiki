@@ -5,4 +5,4 @@
 ## Bug Fixes
 - `knife-tidy` has been updated to address an issue where `--keep-versions` flag would not account for node data. Thanks [ecottom](https://github.com/ecottom)!
 ## Backward Incompatibilities
-- The reference to the default user gem path is now updated from `~/.chefdk` to `~/.chef-workstation`. This is done to avoid gem loading issues in MacOS. The backward incompatibility, if any, is relevant to a prior ChefDK installation (which is EOL) and not a Chef Workstation installation. 
+- The reference to the default user gem path is now updated from `~/.chefdk` to `~/.chef`. This is done to avoid gem loading issues in MacOS. The backward incompatibility, if any, is relevant to a prior ChefDK installation (which is EOL) and not a Chef Workstation installation. 
