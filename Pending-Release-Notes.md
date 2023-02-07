@@ -8,5 +8,6 @@
 
 ### Test-Kitchen
 - Updated `kitchen-dokken` to support a new `platform:` attribute. Thanks [nrocco](https://github.com/nrocco)!
+- Updated `kitchen-dokken` to fix an issue where `kitchen login` fails if Docker is absent.
 - Updated `kitchen-vra` to fix `catalog_name` based lookup & deprecate the outdated `subtenant_id` attribute
  
