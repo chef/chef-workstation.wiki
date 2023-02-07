@@ -5,3 +5,8 @@
 ## Bug Fixes & Updates
 - The “Chef Workstation App is damaged and can’t be opened” error seen on macOS Ventura is fixed
 - Support for Debian 9 is deprecated.
+
+### Test-Kitchen
+- Updated `kitchen-dokken` to support a new `platform:` attribute. Thanks [nrocco](https://github.com/nrocco)!
+- Updated `kitchen-vra` to fix `catalog_name` based lookup & deprecate the outdated `subtenant_id` attribute
+ 
