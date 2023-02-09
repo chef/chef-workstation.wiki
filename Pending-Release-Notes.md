@@ -2,7 +2,7 @@
 
 ### Chef Infra Client
 
-Updated Chef Infra Client from 17.10.0 to 18.1.0, which comes with Ruby 3.1. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/) for a full list of improvements and features.
+Updated Chef Infra Client from 17.10.0 to 18.0.185, which comes with Ruby 3.1. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/) for a full list of improvements and features.
 
 ### Chef InSpec
 
