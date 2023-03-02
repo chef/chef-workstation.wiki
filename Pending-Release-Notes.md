@@ -6,7 +6,7 @@ Updated the Chef Habitat CLI from 1.6.521 to 1.6.652. See the [Chef Habitat rele
 
 ### Chef Workstation App
 
-We removed the preview dashboard that allows you to manage cookbooks on Windows and macOS from the Chef Workstation App.
+We removed the experimental dashboard that allows you to manage cookbooks on Windows and macOS from the Chef Workstation App.
 
 ## Bug Fixes & Updates
 
