@@ -9,6 +9,9 @@ Updated the Chef Infra Client from 18.2.7 to 18.3.0. See the [Chef Infra Client 
 ### InSpec
 Updated the InSpec from 5.22.3 to 5.22.36. See the [full changelog](https://github.com/inspec/inspec/compare/v5.22.3...v5.22.36) for more information. 
 
+### Test-kitchen
+Test-kitchen has been updated to [v3.5.1](https://github.com/test-kitchen/test-kitchen/releases/tag/v3.5.1).
+
 ### Kitchen-google
 Updated kitchen-google to [v2.4.0](https://github.com/test-kitchen/kitchen-google/blob/main/CHANGELOG.md#v240) which adds support for guest accelerator(s) configuration. Thanks [estedev](https://github.com/estedev)!
 
