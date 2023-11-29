@@ -12,17 +12,23 @@ Updated the InSpec from 5.22.3 to 5.22.36. See the [full changelog](https://gith
 ### Test-kitchen
 Test-kitchen has been updated to [v3.5.1](https://github.com/test-kitchen/test-kitchen/releases/tag/v3.5.1).
 
+### Kitchen-azurerm
+Updated kitchen-azurerm to [v1.13.0](https://buildkite.com/chef/chef-chef-workstation-main-omnibus-adhoc/builds/1553) which adds support for configurable vm prefix.
+
+### Kitchen-dokken
+Updated kitchen-dokken to [v2.20.3](https://github.com/test-kitchen/kitchen-dokken/blob/main/CHANGELOG.md#2203-2023-11-28)
+
 ### Kitchen-google
-Updated kitchen-google to [v2.4.0](https://github.com/test-kitchen/kitchen-google/blob/main/CHANGELOG.md#v240) which adds support for guest accelerator(s) configuration. Thanks [estedev](https://github.com/estedev)!
+Updated kitchen-google to [v2.5.0](https://github.com/test-kitchen/kitchen-google/blob/main/CHANGELOG.md#250-2023-11-28) which adds support for guest accelerator(s) configuration. Thanks [estedev](https://github.com/estedev)!
 
 ### Kitchen-vra
 Updated it to [v3.3.2](https://github.com/test-kitchen/kitchen-google/blob/main/CHANGELOG.md#v240) which adds support for unique naming configuration for the deployments. Thanks [Rupesh0688](https://github.com/Rupesh0688)!
 
 ### Kitchen-digitalocean
-Updated the kitchen-digitalocean to [v0.15.0](https://github.com/test-kitchen/kitchen-digitalocean/blob/main/CHANGELOG.md#0150-2023-11-15) which exposes api_url of droplet_kit client as an env var. Thanks [biox](https://github.com/biox)!
+Updated the kitchen-digitalocean to [v0.16.0](https://github.com/test-kitchen/kitchen-digitalocean/blob/main/CHANGELOG.md#0160-2023-11-27) which exposes api_url of droplet_kit client as an env var. Thanks [biox](https://github.com/biox)!
 
 ### Kitchen-hyperv
-This driver has been updated to [v0.9.4](https://github.com/test-kitchen/kitchen-hyperv/blob/main/CHANGELOG.md#096-2023-11-15).
+This driver has been updated to [v0.10.0](https://github.com/test-kitchen/kitchen-hyperv/blob/main/CHANGELOG.md#0100-2023-11-27).
 
 ### Knife-vshpere
 Updated the knife-vsphere to [v5.2.0](https://github.com/chef/knife-vsphere/blob/main/CHANGELOG.md#v520-2023-11-06) which eliminates the vulnerability [CVE-2019-17383](https://github.com/advisories/GHSA-49pj-69vf-c689)
