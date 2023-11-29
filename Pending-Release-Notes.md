@@ -41,10 +41,6 @@ Updated berkshelf to 8.0.9 which resolves an issue where berks install fails due
 
 ## Security
 
-### Ruby 3.1.3
-Ruby has been updated from 3.1.2 to 3.1.3 to resolve the following CVEs:
-* [CVE-2021-33621](https://www.cvedetails.com/cve/CVE-2021-33621/)
-
 ### Go 1.21.3
 Go has been updated from 1.19.5 to 1.21.3.
 
