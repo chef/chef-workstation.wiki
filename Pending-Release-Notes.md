@@ -38,12 +38,14 @@ Updated berkshelf to 8.0.9 which resolves an issue where berks install fails due
 
 ## Bug Fixes
 * Fixed an issue with bundling the win32-security gem in the Windows platform. 
+* Fixed the installation issue of the ruby-shadow gem.
+* Fixed an error when installing Chef Workstation on D Drive.
+* Improved the memoization of the chef-cli commands.
 
 ## Security
 
 ### Go 1.21.3
 Go has been updated from 1.19.5 to 1.21.3.
-
 
 ### OpenSSL
 OpenSSL has been updated to 3.0.11.
