@@ -77,6 +77,7 @@ Curl has been updated from 7.85.0 to 8.4.0 to resolve the following CVEs:
 * [CVE-2023-27534](https://www.cvedetails.com/cve/CVE-2023-27534/)
 * [CVE-2023-28319](https://www.cvedetails.com/cve/CVE-2023-28319/)
 * [CVE-2023-38039](https://www.cvedetails.com/cve/CVE-2023-38039/)
+* [CVE-2023-38545](https://www.cvedetails.com/cve/CVE-2023-38545/)
 
 ### Libarchieve
 Updated Libarchieve from 3.5.2 to 3.6.2 to resolve the following CVE:
