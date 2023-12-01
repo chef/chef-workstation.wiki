@@ -10,7 +10,7 @@ Updated the Chef Infra Client from 18.2.7 to 18.3.0. See the [Chef Infra Client 
 Updated the InSpec from 5.22.3 to 5.22.36. See the [full changelog](https://github.com/inspec/inspec/compare/v5.22.3...v5.22.36) for more information. 
 
 ### Test-kitchen
-Test-kitchen has been updated to [v3.5.1](https://github.com/test-kitchen/test-kitchen/releases/tag/v3.5.1).
+Test-kitchen has been updated to [v3.6.0](https://github.com/test-kitchen/test-kitchen/releases/tag/v3.6.0).
 
 ### Kitchen-azurerm
 Updated kitchen-azurerm to [v1.13.0](https://buildkite.com/chef/chef-chef-workstation-main-omnibus-adhoc/builds/1553) which adds support for configurable vm prefix.
