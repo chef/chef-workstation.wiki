@@ -24,3 +24,6 @@ Kithchen-google has been updated to v2.6.0, replacing the google-api-client with
 
 ### Kitchen-vagrant
 Updated the kitchen-vagrant to v2.0.0. See the [changelogs](https://github.com/test-kitchen/kitchen-vagrant/blob/main/CHANGELOG.md#200-2024-02-14) for more information.
+
+### Knife-ec2
+Updated the knife-ec2 to the v2.1.6 which adds support for the gp3 and io2 volume types.
