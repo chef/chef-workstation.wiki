@@ -7,7 +7,7 @@
 **Inspec**
 
 > 
-Updated Chef InSpec from 5.22.40 to 5.22.50. See the [InSpec release notes](https://docs.chef.io/release_notes_inspec/#5.22.50) for more information
+Updated Chef InSpec from 5.22.40 to 5.22.50. See the [InSpec release notes](https://docs.chef.io/release_notes_inspec/#5.22.50) for more information.
 
 
 **Chef Habitat CLI**
