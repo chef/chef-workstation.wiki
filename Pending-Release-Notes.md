@@ -1,6 +1,6 @@
 ## Improvements
 
-- Added the Ruby implementation of c_rehash script to Chef Workstation. In the past, we've included c_rehash as a Perl script, but we stopped including Perl with Chef Workstation. ([3234](https://github.com/chef/chef-workstation/pull/3234))
+- Added the Ruby implementation of c_rehash script to Chef Workstation. In the past, we've included c_rehash as a Perl script, but we stopped including Perl with Chef Workstation. ([#3234](https://github.com/chef/chef-workstation/pull/3234))
 
 ## Bug Fixes
 
