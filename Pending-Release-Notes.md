@@ -2,7 +2,7 @@
 - Added the Ruby implementation of c_rehash script to the Chef-Workstation binary.
 ## Bug Fixes
 - Fixed an error where the Workstation-app will remain open in the tray icon after uninstalling chef-workstation in macOS platforms.
-********
+
 ## Components
 **Inspec**
 
