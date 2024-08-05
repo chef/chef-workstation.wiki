@@ -13,14 +13,16 @@ kitchen-dokken
 
 
 ## Security
-libarchieve
+Libarchieve
 * Updated libarchieve from 3.6.2 to 3.7.4 to resolve the following CVE:
 
   [CVE-2024-37407](https://www.cvedetails.com/cve/CVE-2024-37407/)
 
 Go
 * Updated Go from 1.21.5 to 1.22.5 to resolve the following CVE:
+
   [CVE-2024-24790](https://www.cvedetails.com/cve/CVE-2024-24790/)
+
   [CVE-2024-24791](https://www.cvedetails.com/cve/CVE-2024-24791/)
 
 
