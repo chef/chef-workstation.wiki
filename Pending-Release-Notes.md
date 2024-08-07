@@ -1,3 +1,8 @@
+
+## Bug Fixes
+
+* Fixed an issue where chef_vault_item does not work in test kitchen.
+
 ## Components
 Chef Infra Client
 
