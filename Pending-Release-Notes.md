@@ -11,15 +11,15 @@ Kitchen Drivers
 
 Updated the following Test Kitchen drivers:
 
-* Updated kitchen-azurerm to v1.13.1, which adds support for configurable VM prefix.
-* Updated kitchen-digitalocean to v0.16.1, which exposes api_url of droplet_kit client as an environment variable. Thanks biox!
-* Updated kitchen-dokken to v2.20.6
-* Updated kitchen-ec2 to v3.19.0
-* Updated kitchen-google to v2.6.1, which adds support for guest accelerator(s) configuration. Thanks estedev!
+* Updated kitchen-azurerm to v1.13.1.
+* Updated kitchen-digitalocean to v0.16.1.
+* Updated kitchen-dokken to v2.20.6.
+* Updated kitchen-ec2 to v3.19.0.
+* Updated kitchen-google to v2.6.1.
 * Updated kitchen-hyperv to v0.10.1.
 * Updated kitchen-openstack to v6.2.1.
-* Updated kitchen-vra to v3.3.3, which adds support for unique naming configuration for the deployments. Thanks Rupesh0688!
-* Updated kitchen-vagrant to v2.0.1, which adds support for configurable VM prefix.
+* Updated kitchen-vra to v3.3.3.
+* Updated kitchen-vagrant to v2.0.1.
 
 
 ## Security
