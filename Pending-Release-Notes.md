@@ -1,7 +1,7 @@
 ## Components
 Chef Infra Client
 
-* Updated Chef Infra Client from v18.4.12 to v18.5.0. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#18.5.0) for a full list of improvements and features.
+* Updated Chef Infra Client from v18.4.12 to v18.5.0 and knife from v18.4.2 to v18.5.0. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#18.5.0) for a full list of improvements and features.
 
 Chef InSpec
 
