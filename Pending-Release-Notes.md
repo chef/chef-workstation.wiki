@@ -23,7 +23,7 @@
 
 ## Security
 
-- Updated libarchieve from 3.6.2 to 3.7.4 to resolve the following CVE:
+- Updated libarchive from 3.6.2 to 3.7.4 to resolve the following CVE:
 
   - [CVE-2024-37407](https://www.cvedetails.com/cve/CVE-2024-37407/)
 
