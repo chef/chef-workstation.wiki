@@ -1,33 +1,8 @@
-
+## New Features
+-
+## Improvements
+-
 ## Bug Fixes
-
-- Calls to chef_vault_item in Test Kitchen now converge correctly.
-
-## Components
-
-- Updated Chef Infra Client from v18.4.12 to v18.5.0 and Knife from v18.4.2 to v18.5.0.
-  See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#18.5.0) for a full list of improvements and features.
-
-- Updated Chef InSpec from v5.22.50 to v5.22.55. See the [InSpec release notes](https://docs.chef.io/release_notes_inspec/#5.22.55) for more information.
-- Updated the following Test Kitchen drivers:
-
-  - Updated kitchen-azurerm to v1.13.1.
-  - Updated kitchen-digitalocean to v0.16.1.
-  - Updated kitchen-dokken to v2.20.6.
-  - Updated kitchen-ec2 to v3.19.0.
-  - Updated kitchen-google to v2.6.1.
-  - Updated kitchen-hyperv to v0.10.1.
-  - Updated kitchen-openstack to v6.2.1.
-  - Updated kitchen-vra to v3.3.3.
-  - Updated kitchen-vagrant to v2.0.1.
-
-## Security
-
-- Updated libarchive from 3.6.2 to 3.7.4 to resolve the following CVE:
-
-  - [CVE-2024-37407](https://www.cvedetails.com/cve/CVE-2024-37407/)
-
-- Updated Go from 1.21.5 to 1.22.5 to resolve the following CVEs:
-
-  - [CVE-2024-24790](https://www.cvedetails.com/cve/CVE-2024-24790/)
-  - [CVE-2024-24791](https://www.cvedetails.com/cve/CVE-2024-24791/)
+-
+## Backward Incompatibilities
+-
