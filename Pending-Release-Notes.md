@@ -1,29 +1,40 @@
 ## Components
+
 - Updated Chef Infra Client from v18.5.0 to v18.6.2 and Knife from v18.5.0 to v18.6.2. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#18.6.2) for a full list of improvements and features.
 - Updated Chef InSpec from v5.22.55 to v5.22.65. See the [InSpec release notes](https://docs.chef.io/release_notes_inspec/#5.22.65) for more information.
 - Updated kitchen-dokken to v2.20.7.
+
 ## Improvements
-- Updated the chef-cli gem from v5.6.14 to v5.6.16 to add a support to connect to JFrog Artifactory with the AccessToken. ([#239]
+
+- Updated the chef-cli gem from v5.6.14 to v5.6.16 so users can connect to JFrog Artifactory with an access token. ([#239]
 (https://github.com/chef/chef-cli/pull/239))
+
 ## Security
-### - Updated openSSL from v3.0.12 to v3.0.15 to resolve the following CVE:
- *   [CVE-2024-5535](https://www.cvedetails.com/cve/CVE-2024-5535/)
- *   [CVE-2024-6119](https://www.cvedetails.com/cve/CVE-2024-6119/)
- *   [CVE-2024-4741](https://www.cvedetails.com/cve/CVE-2024-4741/)
 
-### - Updated libxml2 from v2.12.5 to v2.12.7 to resolve the following CVE:
-* [CVE-2024-34459](https://www.cvedetails.com/cve/CVE-2024-34459/)
+- Updated OpenSSL from v3.0.12 to v3.0.15 to resolve the following CVEs:
 
-### - Updated libarchive from v3.7.4 to v3.7.5 to resolve the following CVE:
-* [CVE-2024-37407](https://www.cvedetails.com/cve/CVE-2024-37407/)
-* [CVE-2024-48957](https://www.cvedetails.com/cve/CVE-2024-48957/)
-* [CVE-2024-48958](https://www.cvedetails.com/cve/CVE-2024-48958/)
+  - [CVE-2024-5535](https://www.cvedetails.com/cve/CVE-2024-5535/)
+  - [CVE-2024-6119](https://www.cvedetails.com/cve/CVE-2024-6119/)
+  - [CVE-2024-4741](https://www.cvedetails.com/cve/CVE-2024-4741/)
 
-### - Updated git-windows from v2.41.0 to v2.47.0 to resolve the following CVE:
-* [CVE-2023-38545](https://nvd.nist.gov/vuln/detail/cve-2023-38545)
+- Updated libxml2 from v2.12.5 to v2.12.7 to resolve the following CVE:
 
-### - Updated ruby and ruby-msys2-devkit from v3.1.2 to v3.1.6 to resolve the following CVE:
-* [CVE-2023-38545](https://nvd.nist.gov/vuln/detail/cve-2023-38545)
+  - [CVE-2024-34459](https://www.cvedetails.com/cve/CVE-2024-34459/)
 
-### - Updated RDoc to v6.4.1.1 to resolve the following CVE:
-* [CVE-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
+- Updated libarchive from v3.7.4 to v3.7.5 to resolve the following CVEs:
+
+  - [CVE-2024-37407](https://www.cvedetails.com/cve/CVE-2024-37407/)
+  - [CVE-2024-48957](https://www.cvedetails.com/cve/CVE-2024-48957/)
+  - [CVE-2024-48958](https://www.cvedetails.com/cve/CVE-2024-48958/)
+
+- Updated git-windows from v2.41.0 to v2.47.0 to resolve the following CVE:
+
+  - [CVE-2023-38545](https://nvd.nist.gov/vuln/detail/cve-2023-38545)
+
+- Updated ruby and ruby-msys2-devkit from v3.1.2 to v3.1.6 to resolve the following CVE:
+
+  - [CVE-2023-38545](https://nvd.nist.gov/vuln/detail/cve-2023-38545)
+
+- Updated RDoc to v6.4.1.1 to resolve the following CVE:
+
+  - [CVE-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
