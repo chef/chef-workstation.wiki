@@ -11,18 +11,18 @@
 
 
 ### Licensing
+
 These changes prepare users for new license requirements in Chef Infra Client 19. ([#14669](https://github.com/chef/chef/pull/14669))
 
 The knife bootstrap command now validates your license key and downloads from [Chef’s new download APIs](https://docs.chef.io/download). If you don’t have a license, Knife falls back to the older Omnitruck API and returns a warning to add a license.
 
 We added the following commands to manage licenses with Knife:
 
-* knife license
-* knife license list
-* knife license add
+- `knife license`
+- `knife license list`
+- `knife license add`
 
 See the Chef [licensing documentation](https://docs.chef.io/licensing/) and [download API documentation](https://docs.chef.io/download) for more information.
-
 
 ## Security
 
