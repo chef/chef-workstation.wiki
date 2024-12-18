@@ -1,3 +1,4 @@
+Release Date: 18 December, 2024.
 ## Components
 
 - Updated Chef Infra Client from v18.5.0 to v18.6.2 and Knife from v18.5.0 to v18.6.2. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#18.6.2) for a full list of improvements and features.
