@@ -9,6 +9,7 @@ Release Date: 5 February, 2025.
 Important Notice: Upcoming Omnitruck API Deprecation
 
 Updated the knife from v18.6.2 to v18.6.13. In this release, we have introduced a warning message during knife bootstrap to notify users about the licensing and upcoming deprecation of the Omnitruck API.
+
 To ensure uninterrupted downloads and remove this warning:
 * For connected environments: Activate your Chef license, and new download APIs will be used automatically.
 * For airgapped environments: Set up a local Chef licensing service and configure the CHEF_LICENSE_SERVER environment variable to point to its URL. More information on how to setup the service can be found [here](https://docs.chef.io/licensing/local_license_service/install/)
