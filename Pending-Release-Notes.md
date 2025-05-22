@@ -1,3 +1,4 @@
+Release Date: 27 May, 2025.
 ## Components
 ### Chef Infra Client
 Updated Chef Infra Client to v18.7.10. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/) for a full list of improvements and features.
