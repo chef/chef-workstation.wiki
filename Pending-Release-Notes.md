@@ -1,4 +1,6 @@
 Release Date: September 30, 2025.
+## New features
+- Updated Test Kitchen to 3.9.0, which adds support for using SSH transport on Windows platforms.
 
 ## Component Updates
 
@@ -59,16 +61,11 @@ Release Date: September 30, 2025.
   - [CVE-2025-5917](https://www.cvedetails.com/cve/CVE-2025-5917/)
   - [CVE-2025-5918](https://www.cvedetails.com/cve/CVE-2025-5918/)
 
-The following components have been updated with critical security fixes:
+The following component have been updated with critical security fixes:
 
 ### Berkshelf
 - Updated from 8.0.22 to 8.1.6
 - Security fix: Resolved code scanning and dependabot alerts
-
-### Test Kitchen
-- Updated from 3.7.0 to 3.9.0
-- Security fix: Added support for SSH transport for windows
-
 
 ## Packaging
 
