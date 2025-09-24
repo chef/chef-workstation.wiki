@@ -67,7 +67,7 @@ The following components have been updated with critical security fixes:
 
 ### Test Kitchen
 - Updated from 3.7.0 to 3.9.0
-- Security fix: NTLM authentication deprecated; switched to Kerberos
+- Security fix: Added support for SSH transport for windows
 
 
 ## Packaging
