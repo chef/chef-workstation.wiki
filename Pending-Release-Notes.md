@@ -4,7 +4,7 @@ Release Date: September 30, 2025.
 
 - Updated Test Kitchen to 3.9.0. This adds support for using SSH transport on Windows platforms.
 
-## Component Updates
+## Component updates
 
 - Updated Chef Infra Client to v18.8.11. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#18.8.11) for a full list of improvements and features.
 - Updated Chef InSpec to v5.22.95. See the [InSpec release notes](https://docs.chef.io/release_notes_inspec/#5.22.95) for more information.
@@ -16,7 +16,7 @@ Release Date: September 30, 2025.
 - Updated kitchen-dokken from 2.20.7 to 2.20.8
 - Updated kitchen-ec2 from 3.19.0 to 3.20.0
 
-## Security Updates
+## Security updates
 
 - Updated ruby and ruby-msys2-devkit from 3.1.6 to 3.1.7
 
