@@ -1,40 +1,20 @@
 Release Date: September 30, 2025.
+
 ## New features
-- Updated Test Kitchen to 3.9.0, which adds support for using SSH transport on Windows platforms.
+
+- Updated Test Kitchen to 3.9.0. This adds support for using SSH transport on Windows platforms.
 
 ## Component Updates
 
-### Chef Infra Client
-
 - Updated Chef Infra Client to v18.8.11. See the [Chef Infra Client release notes](https://docs.chef.io/release_notes_client/#18.8.11) for a full list of improvements and features.
-
-### InSpec
-
 - Updated Chef InSpec to v5.22.95. See the [InSpec release notes](https://docs.chef.io/release_notes_inspec/#5.22.95) for more information.
-
-### Knife
-
 - Updated Knife to v18.8.13.
-
-### Test Kitchen
-
 - Updated Test Kitchen to v3.9.0.
-
-### chef-vault
-- Updated from 4.1.23 to 4.2.5
-
-### knife-tidy
-- Updated from 2.1.6 to 2.3.2
-
-### kitchen-vagrant
-- Updated from 2.0.1 to 2.1.2
-
-### kitchen-dokken
-- Updated from 2.20.7 to 2.20.8
-
-### kitchen-ec2
-- Updated from 3.19.0 to 3.20.0
-
+- Updated chef-vault from 4.1.23 to 4.2.5
+- Updated knife-tidy from 2.1.6 to 2.3.2
+- Updated kitchen-vagrant from 2.0.1 to 2.1.2
+- Updated kitchen-dokken from 2.20.7 to 2.20.8
+- Updated kitchen-ec2 from 3.19.0 to 3.20.0
 
 ## Security Updates
 
@@ -61,19 +41,16 @@ Release Date: September 30, 2025.
   - [CVE-2025-5917](https://www.cvedetails.com/cve/CVE-2025-5917/)
   - [CVE-2025-5918](https://www.cvedetails.com/cve/CVE-2025-5918/)
 
-The following component have been updated with critical security fixes:
-
-### Berkshelf
-- Updated from 8.0.22 to 8.1.6
-- Security fix: Resolved code scanning and dependabot alerts
+- Updated Berkshelf from 8.0.22 to 8.1.6 to address code scanning and dependabot alerts.
 
 ## Packaging
 
-We no longer build packages for Windows 8, Windows 2012, and Windows 2012r2.
+We now build Windows packages for:
 
-We now build Windows packages on Windows 2019.
+- Windows 2019
 
-The following Windows versions are EOL:
+We no longer build packages for:
+
 - Windows 8
-- Windows 2012
-- Windows 2012r2
+- Windows Server 2012
+- Windows Server 2012 R2.
