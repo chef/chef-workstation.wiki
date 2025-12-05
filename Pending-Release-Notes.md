@@ -1,3 +1,4 @@
+Release Date: December 9, 2025.
 ## Component Updates
 ### Test Kitchen
 * Updated Test Kitchen to v3.9.1.
