@@ -29,6 +29,7 @@ Release Date: December 9, 2025.
 [Go](https://github.com/advisories?query=ecosystem%3Ago)
 ) to v 0.3.8 to address [CVE-2022-32149](https://github.com/advisories/GHSA-69ch-w2m2-3vjp)
 * Updated [golang.org/spf13/cobra](https://github.com/spf13/cobra) from v1.10.1 to v1.10.2.
+* Updated [golang.org/x/sys](https://github.com/golang/sys) from v0.28.0 to v0.38.0.
 * Updated the chef-zero Ruby gem to v15.0.26.
 * Updated the activesupport Ruby gem to v7.0.10.
 * Updated the kitchen-vagrant Ruby gem to v2.2.0.
