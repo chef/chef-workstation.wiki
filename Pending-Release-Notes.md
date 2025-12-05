@@ -34,7 +34,7 @@
 * Updated the license_scout Ruby gem to 1.4.1.
 * Updated the uri Ruby gem to 1.0.4.
 ## Bug Fixes
-- Updated to Test Kitchen v3.9.1 where we fixed the issue coming with test kitchen v3.9.0 fails to converge on Windows, Chef files (client.rb / dna.json / cookbooks) not found on guest
+- Updated to Test Kitchen v3.9.1, which includes a fix for the Windows convergence issue introduced in v3.9.0 where Chef files (client.rb, dna.json, cookbooks) were not being detected on the guest.
 ## Packaging
 We now build Windows packages for: 
 * macOS 13 arm64 
