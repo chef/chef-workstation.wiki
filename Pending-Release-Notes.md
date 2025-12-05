@@ -17,7 +17,7 @@ Release Date: December 9, 2025.
     * [CVE-2025-6021](https://www.cvedetails.com/cve/CVE-2025-6021/)
 * Updated git-windows from v2.47.0 to v2.48.1 to resolve the following CVE:
     * [CVE-2025-0725](https://curl.se/docs/CVE-2025-0725.html)
-* Updated REXML to v3.4.1 to address [CVE-2025-58767](https://github.com/advisories/GHSA-c2f4-jgmc-q2r5)
+* Updated REXML to v3.4.4 to address [CVE-2025-58767](https://github.com/advisories/GHSA-c2f4-jgmc-q2r5)
 * Updated google-protobuf to v3.25.5 to address [CVE-2024-7254](https://github.com/advisories/GHSA-735f-pc8j-v9w8)
 * Updated rack to v3.2.4 to address [CVE-2025-61919](https://github.com/rack/rack/security/advisories/GHSA-6xw4-3v39-52mm)
 * Updated net-imap to v0.2.5 to address [CVE-2025-43857](https://github.com/advisories/GHSA-j3g3-5qv5-52mj)
