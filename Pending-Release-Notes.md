@@ -59,10 +59,6 @@ Release Date: December 9, 2025.
 
 ## Packaging
 
-We now build macOS packages for: 
-
-- macOS 13 ARM64
-
 We no longer build packages for:
 
 - macOS 12 x86_64
