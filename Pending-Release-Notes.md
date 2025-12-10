@@ -52,11 +52,11 @@ Release Date: December 11, 2025.
 
 ## Bug Fixes
 
-- Updated Test Kitchen to v3.9.1, which includes a fix for the Windows convergence issue introduced in v3.9.0, where Chef files (client.rb, dna.json, cookbooks) were not detected on the guest.
+- Updated Test Kitchen to v3.9.1 to resolve a Windows convergence issue introduced in v3.9.0. The issue prevented Chef configuration files (client.rb, dna.json, and cookbooks) from being detected on the guest system.
 
 ## Packaging
 
 We no longer build packages for:
 
-- macOS 12 x86_64
+- macOS 12 x86-64
 - macOS 12 ARM64
