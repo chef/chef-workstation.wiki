@@ -39,9 +39,6 @@ Release Date: December 9, 2025.
 - Updated rack to v3.2.4 to address [CVE-2025-61919](https://github.com/rack/rack/security/advisories/GHSA-6xw4-3v39-52mm)
 - Updated net-imap to v0.2.5 to address [CVE-2025-43857](https://github.com/advisories/GHSA-j3g3-5qv5-52mj)
 - Updated resolv to v0.2.3 to address [CVE-2025-24294](https://github.com/advisories/GHSA-xh69-987w-hrp8)
-- Updated golang.org/x/crypto (
-[Go](https://github.com/advisories?query=ecosystem%3Ago)
-) to v0.31.0 to address [CVE-2024-45337](https://github.com/advisories/GHSA-v778-237x-gjrc)
 - Updated golang.org/x/text (
 [Go](https://github.com/advisories?query=ecosystem%3Ago)
 ) to v 0.3.8 to address [CVE-2022-32149](https://github.com/advisories/GHSA-69ch-w2m2-3vjp)
