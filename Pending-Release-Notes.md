@@ -8,7 +8,7 @@ Release Date: December 11, 2025.
 
 ### Knife
 
-- Updated Knife from v18.8.13 to v18.8.65 to address code scanning alerts.
+- Updated Knife from v18.8.13 to v18.8.68 to address code scanning alerts.
 
 ### chef-cli
 
